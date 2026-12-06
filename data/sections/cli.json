@@ -1,0 +1,52 @@
+{
+  "id": "cli",
+  "title": "命令行与终端",
+  "description": "参数解析、终端 UI、进度与交互，把脚本做成产品级命令。",
+  "items": [
+    {
+      "name": "Typer",
+      "url": "https://typer.tiangolo.com/",
+      "description": "基于类型注解的 CLI 框架，FastAPI 作者出品。"
+    },
+    {
+      "name": "Click",
+      "url": "https://click.palletsprojects.com/",
+      "description": "组合式命令行框架，子命令与参数校验成熟。"
+    },
+    {
+      "name": "Rich",
+      "url": "https://rich.readthedocs.io/",
+      "description": "终端富文本库，表格、进度条与语法高亮。"
+    },
+    {
+      "name": "Textual",
+      "url": "https://textual.textualize.io/",
+      "description": "在终端里构建 TUI 应用，CSS 式布局与组件模型。"
+    },
+    {
+      "name": "Questionary",
+      "url": "https://questionary.readthedocs.io/",
+      "description": "交互式提问组件，选择、确认与自动补全。"
+    },
+    {
+      "name": "Fire",
+      "url": "https://github.com/google/python-fire",
+      "description": "从任意 Python 对象自动生成 CLI，原型期最省事。"
+    },
+    {
+      "name": "argparse",
+      "url": "https://docs.python.org/3/library/argparse.html",
+      "description": "标准库参数解析，零依赖脚本的默认选择。"
+    },
+    {
+      "name": "prompt_toolkit",
+      "url": "https://python-prompt-toolkit.readthedocs.io/",
+      "description": "构建交互式命令行，补全、历史与快捷键齐全。"
+    },
+    {
+      "name": "tqdm",
+      "url": "https://tqdm.github.io/",
+      "description": "进度条库，循环与 pandas 都能一行接入。"
+    }
+  ]
+}

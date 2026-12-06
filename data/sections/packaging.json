@@ -1,0 +1,77 @@
+{
+  "id": "packaging",
+  "title": "包与环境",
+  "description": "装包、锁依赖、隔离环境与私有索引，项目开工的第一道地基。",
+  "items": [
+    {
+      "name": "PyPI",
+      "url": "https://pypi.org/",
+      "description": "Python 官方包索引，找库、看版本与安装量的第一站。"
+    },
+    {
+      "name": "pip",
+      "url": "https://pip.pypa.io/",
+      "description": "官方包安装器，虚拟环境里最基础的那条命令。"
+    },
+    {
+      "name": "pip-tools",
+      "url": "https://pip-tools.readthedocs.io/",
+      "description": "从 requirements 编译锁文件，保持依赖可复现。"
+    },
+    {
+      "name": "uv",
+      "url": "https://docs.astral.sh/uv/",
+      "description": "Rust 写的极速包与项目管理器，兼容 pip 工作流。"
+    },
+    {
+      "name": "Poetry",
+      "url": "https://python-poetry.org/",
+      "description": "依赖解析、锁定与打包一体，pyproject 工作流的代表。"
+    },
+    {
+      "name": "PDM",
+      "url": "https://pdm-project.org/",
+      "description": "遵循 PEP 标准的项目管理器，支持锁文件与多环境。"
+    },
+    {
+      "name": "Hatch",
+      "url": "https://hatch.pypa.io/",
+      "description": "PyPA 的项目管理器，环境、构建与发布一条龙。"
+    },
+    {
+      "name": "conda",
+      "url": "https://docs.conda.io/",
+      "description": "跨语言二进制包管理器，科学计算与非 Python 依赖常用。"
+    },
+    {
+      "name": "pixi",
+      "url": "https://pixi.sh/",
+      "description": "基于 conda 生态的现代环境与任务管理器，锁文件可复现。"
+    },
+    {
+      "name": "pyenv",
+      "url": "https://github.com/pyenv/pyenv",
+      "description": "按目录切换 Python 版本，同机维护多项目必备。"
+    },
+    {
+      "name": "pipx",
+      "url": "https://pipx.pypa.io/",
+      "description": "把 CLI 工具装进独立环境，避免污染项目依赖。"
+    },
+    {
+      "name": "virtualenv",
+      "url": "https://virtualenv.pypa.io/",
+      "description": "成熟的虚拟环境创建工具，比 venv 支持更多 Python 版本。"
+    },
+    {
+      "name": "devpi",
+      "url": "https://devpi.net/",
+      "description": "私有 PyPI 服务器与缓存代理，团队内网发布常用。"
+    },
+    {
+      "name": "TUNA PyPI 镜像",
+      "url": "https://mirrors.tuna.tsinghua.edu.cn/help/pypi/",
+      "description": "国内 PyPI 镜像配置说明，安装依赖时显著提速。"
+    }
+  ]
+}

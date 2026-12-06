@@ -1,6 +1,6 @@
 # 安全策略
 
-Magpie 是一个静态站点：清单数据在 `data/`，构建与校验脚本在 `scripts/`，产物由 GitHub Pages 托管，不接收用户输入，也不存储服务端数据。因此安全问题主要出在构建链、CI 工作流和依赖供应链上，而不是运行时。
+Magpie Python 是一个静态站点：清单数据在 `data/`，构建与校验脚本在 `scripts/`，产物由 GitHub Pages 托管，不接收用户输入，也不存储服务端数据。因此安全问题主要出在构建链、CI 工作流和依赖供应链上，而不是运行时。
 
 ## 支持范围
 
@@ -10,7 +10,7 @@ Magpie 是一个静态站点：清单数据在 `data/`，构建与校验脚本�
 
 **请不要开公开 issue。** 使用 GitHub 的私密漏洞上报：
 
-<https://github.com/ai-magpie/magpie/security/advisories/new>
+<https://github.com/ai-magpie/magpie-python/security/advisories/new>
 
 也可以在仓库的 Security 标签页里选择 Advisories → Report a vulnerability。
 

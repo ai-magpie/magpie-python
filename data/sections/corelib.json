@@ -1,0 +1,67 @@
+{
+  "id": "corelib",
+  "title": "语言核心与通用库",
+  "description": "标准库之外最常用的通用件：数据类、函数式、日期、缓存与重试。",
+  "items": [
+    {
+      "name": "dataclasses",
+      "url": "https://docs.python.org/3/library/dataclasses.html",
+      "description": "标准库的数据类装饰器，自动生成初始化、比较与 repr。"
+    },
+    {
+      "name": "attrs",
+      "url": "https://www.attrs.org/",
+      "description": "更完整的类样板库，校验、转换与槽位一并支持。"
+    },
+    {
+      "name": "more-itertools",
+      "url": "https://more-itertools.readthedocs.io/",
+      "description": "itertools 的扩展，窗口、分组、分块等迭代器工具齐全。"
+    },
+    {
+      "name": "toolz",
+      "url": "https://toolz.readthedocs.io/",
+      "description": "函数式工具箱，curry、管道与字典操作适合数据流。"
+    },
+    {
+      "name": "funcy",
+      "url": "https://funcy.readthedocs.io/",
+      "description": "更 Pythonic 的函数式工具，集合与序列操作顺手。"
+    },
+    {
+      "name": "returns",
+      "url": "https://returns.readthedocs.io/",
+      "description": "类型安全的容器与 Result/Maybe，把错误收进返回类型。"
+    },
+    {
+      "name": "python-dateutil",
+      "url": "https://dateutil.readthedocs.io/",
+      "description": "datetime 的实用扩展，解析、时区与相对时间计算。"
+    },
+    {
+      "name": "pendulum",
+      "url": "https://pendulum.eustace.io/",
+      "description": "更顺手的日期时间库，时区处理与人性化解析是卖点。"
+    },
+    {
+      "name": "whenever",
+      "url": "https://github.com/ariebovenberg/whenever",
+      "description": "现代日期时间库，类型安全且明确区分时区与本地时间。"
+    },
+    {
+      "name": "cachetools",
+      "url": "https://cachetools.readthedocs.io/",
+      "description": "带 TTL 与 LRU 的缓存容器，进程内缓存的首选小工具。"
+    },
+    {
+      "name": "tenacity",
+      "url": "https://tenacity.readthedocs.io/",
+      "description": "重试装饰器，指数退避与异常过滤开箱即用。"
+    },
+    {
+      "name": "sortedcontainers",
+      "url": "https://grantjenks.com/docs/sortedcontainers/",
+      "description": "有序容器实现，SortedList/SortedDict 补上标准库缺口。"
+    }
+  ]
+}

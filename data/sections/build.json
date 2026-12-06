@@ -1,0 +1,67 @@
+{
+  "id": "build",
+  "title": "构建与分发",
+  "description": "打成 wheel、发上 PyPI，或压成单文件与桌面安装包。",
+  "items": [
+    {
+      "name": "build",
+      "url": "https://build.pypa.io/",
+      "description": "PEP 517 标准构建前端，一条命令产出 sdist 与 wheel。"
+    },
+    {
+      "name": "twine",
+      "url": "https://twine.readthedocs.io/",
+      "description": "安全上传发行包到 PyPI，避免明文密码与误传。"
+    },
+    {
+      "name": "setuptools",
+      "url": "https://setuptools.pypa.io/",
+      "description": "历史最久、使用最广的构建后端，兼容性最好。"
+    },
+    {
+      "name": "hatchling",
+      "url": "https://hatch.pypa.io/latest/",
+      "description": "Hatch 的现代构建后端，纯 Python 项目配置简洁。"
+    },
+    {
+      "name": "maturin",
+      "url": "https://www.maturin.rs/",
+      "description": "Rust 扩展的构建与发布工具，PyO3 项目的标准搭配。"
+    },
+    {
+      "name": "scikit-build-core",
+      "url": "https://scikit-build-core.readthedocs.io/",
+      "description": "CMake 项目的构建后端，C/C++ 扩展打包更顺。"
+    },
+    {
+      "name": "cibuildwheel",
+      "url": "https://cibuildwheel.pypa.io/",
+      "description": "在 CI 里批量构建多平台 wheel，覆盖 Linux、macOS 与 Windows。"
+    },
+    {
+      "name": "PyInstaller",
+      "url": "https://pyinstaller.org/",
+      "description": "把 Python 程序打成单文件或目录，桌面交付最常用。"
+    },
+    {
+      "name": "Nuitka",
+      "url": "https://nuitka.net/",
+      "description": "把 Python 编译成 C 再打包，启动与运行性能更好。"
+    },
+    {
+      "name": "Briefcase",
+      "url": "https://briefcase.readthedocs.io/",
+      "description": "BeeWare 的打包工具，把 Python 应用变成原生安装包。"
+    },
+    {
+      "name": "shiv",
+      "url": "https://github.com/linkedin/shiv",
+      "description": "把项目打成单个可执行 zipapp，适合内部工具分发。"
+    },
+    {
+      "name": "pex",
+      "url": "https://pex.readthedocs.io/",
+      "description": "构建自包含的 Python 可执行环境，多版本部署常用。"
+    }
+  ]
+}

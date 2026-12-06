@@ -1,0 +1,77 @@
+{
+  "id": "community",
+  "title": "社区与学习",
+  "description": "社区、会议、通讯、课程与趋势数据，跟住生态脉搏。",
+  "items": [
+    {
+      "name": "Python Software Foundation",
+      "url": "https://www.python.org/psf/",
+      "description": "Python 的官方基金会，社区治理与项目资金的后盾。"
+    },
+    {
+      "name": "PyCon US",
+      "url": "https://us.pycon.org/",
+      "description": "北美 PyCon，年度社区聚会与演讲的主场。"
+    },
+    {
+      "name": "PyData",
+      "url": "https://pydata.org/",
+      "description": "数据与科学计算社区，全球本地 Meetup 与会议。"
+    },
+    {
+      "name": "Real Python",
+      "url": "https://realpython.com/",
+      "description": "高质量 Python 教程站，从入门到进阶都有。"
+    },
+    {
+      "name": "Python Morsels",
+      "url": "https://www.pythonmorsels.com/",
+      "description": "每周一个小练习，适合持续打磨语言细节。"
+    },
+    {
+      "name": "PyCoder's Weekly",
+      "url": "https://pycoders.com/",
+      "description": "每周 Python 新闻与文章精选，覆盖生态动态。"
+    },
+    {
+      "name": "Talk Python To Me",
+      "url": "https://talkpython.fm/",
+      "description": "老牌 Python 播客，访谈作者与维护者。"
+    },
+    {
+      "name": "Python Bytes",
+      "url": "https://pythonbytes.fm/",
+      "description": "每周 Python 新闻播客，短平快覆盖生态动态。"
+    },
+    {
+      "name": "Django Chat",
+      "url": "https://djangochat.com/",
+      "description": "Django 社区播客，框架实践与维护者访谈。"
+    },
+    {
+      "name": "Python Weekly",
+      "url": "https://www.pythonweekly.com/",
+      "description": "每周邮件通讯，库、教程与行业新闻。"
+    },
+    {
+      "name": "Awesome Python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "按类型整理的 Python 库清单，找库时的参考目录。"
+    },
+    {
+      "name": "Python Developers Survey",
+      "url": "https://lp.jetbrains.com/python-developers-survey-2024/",
+      "description": "JetBrains 与 PSF 的年度调查结果，看生态趋势与工具采用度。"
+    },
+    {
+      "name": "PyPI Stats",
+      "url": "https://pypistats.org/",
+      "description": "PyPI 包的下载量统计，判断库的采用度。"
+    },
+    {
+      "name": "pydevtools",
+      "url": "https://pydevtools.com/",
+      "description": "现代 Python 工具链手册，选型与配置的实践指南。"
+    }
+  ]
+}

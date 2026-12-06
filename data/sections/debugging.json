@@ -1,0 +1,62 @@
+{
+  "id": "debugging",
+  "title": "调试与性能",
+  "description": "断点、采样、内存与调用链剖析，定位慢、漏与死锁。",
+  "items": [
+    {
+      "name": "pdb",
+      "url": "https://docs.python.org/3/library/pdb.html",
+      "description": "标准库调试器，任何环境都能用的最后手段。"
+    },
+    {
+      "name": "ipdb",
+      "url": "https://github.com/gotcha/ipdb",
+      "description": "给 pdb 加上 IPython 的补全与语法高亮。"
+    },
+    {
+      "name": "py-spy",
+      "url": "https://github.com/benfred/py-spy",
+      "description": "无需改代码的采样分析器，可直接看运行中进程。"
+    },
+    {
+      "name": "Scalene",
+      "url": "https://github.com/plasma-umass/scalene",
+      "description": "CPU、GPU 与内存一体的分析器，定位热点很直观。"
+    },
+    {
+      "name": "Memray",
+      "url": "https://github.com/bloomberg/memray",
+      "description": "Python 内存分析器，能追踪 C 扩展的内存分配。"
+    },
+    {
+      "name": "VizTracer",
+      "url": "https://github.com/gaogaotiantian/viztracer",
+      "description": "低开销的调用追踪，生成可交互的时间线。"
+    },
+    {
+      "name": "pyinstrument",
+      "url": "https://github.com/joerick/pyinstrument",
+      "description": "统计型性能分析器，输出按调用栈聚合的报告。"
+    },
+    {
+      "name": "line_profiler",
+      "url": "https://github.com/pyutils/line_profiler",
+      "description": "逐行耗时分析，定位热点函数内部的慢行。"
+    },
+    {
+      "name": "SnakeViz",
+      "url": "https://jiffyclub.github.io/snakeviz/",
+      "description": "cProfile 结果的浏览器可视化，调用树与热图。"
+    },
+    {
+      "name": "objgraph",
+      "url": "https://mg.pov.lt/objgraph/",
+      "description": "对象引用图与增长统计，排查内存泄漏。"
+    },
+    {
+      "name": "memory_profiler",
+      "url": "https://github.com/pythonprofilers/memory_profiler",
+      "description": "逐行内存占用分析，配合装饰器定位内存增长点。"
+    }
+  ]
+}

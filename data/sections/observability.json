@@ -1,0 +1,37 @@
+{
+  "id": "observability",
+  "title": "日志与可观测",
+  "description": "结构化日志、指标、追踪与错误上报，生产三件套。",
+  "items": [
+    {
+      "name": "structlog",
+      "url": "https://www.structlog.org/",
+      "description": "结构化日志库，键值字段与处理器链。"
+    },
+    {
+      "name": "loguru",
+      "url": "https://github.com/Delgan/loguru",
+      "description": "开箱即用的日志库，格式、轮转与异常栈都省心。"
+    },
+    {
+      "name": "OpenTelemetry",
+      "url": "https://opentelemetry.io/",
+      "description": "厂商中立的遥测标准，traces、metrics 与 logs 统一采集。"
+    },
+    {
+      "name": "Prometheus client",
+      "url": "https://github.com/prometheus/client_python",
+      "description": "Prometheus 指标暴露，Counter/Gauge/Histogram 齐全。"
+    },
+    {
+      "name": "Sentry SDK",
+      "url": "https://docs.sentry.io/platforms/python/",
+      "description": "错误与性能监控，异常上报与堆栈聚合。"
+    },
+    {
+      "name": "Logfire",
+      "url": "https://logfire.pydantic.dev/",
+      "description": "Pydantic 出品的可观测 SDK，兼容 OpenTelemetry。"
+    }
+  ]
+}

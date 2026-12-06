@@ -1,0 +1,57 @@
+{
+  "id": "nlp",
+  "title": "自然语言处理",
+  "description": "分词、句法、向量与经典 NLP 工具链；不含 LLM 应用。",
+  "items": [
+    {
+      "name": "spaCy",
+      "url": "https://spacy.io/",
+      "description": "工业级 NLP 库，分词、实体、句法与流水线。"
+    },
+    {
+      "name": "NLTK",
+      "url": "https://www.nltk.org/",
+      "description": "教学与研究常用的 NLP 工具箱，语料与算法齐全。"
+    },
+    {
+      "name": "Gensim",
+      "url": "https://radimrehurek.com/gensim/",
+      "description": "主题建模与词向量，Word2Vec 与 LDA 的经典实现。"
+    },
+    {
+      "name": "Stanza",
+      "url": "https://stanfordnlp.github.io/stanza/",
+      "description": "Stanford 的多语言 NLP 库，分词、词性与句法标注。"
+    },
+    {
+      "name": "sentence-transformers",
+      "url": "https://sbert.net/",
+      "description": "句向量与重排模型的标准库，RAG 检索常用。"
+    },
+    {
+      "name": "tokenizers",
+      "url": "https://huggingface.co/docs/tokenizers/",
+      "description": "Hugging Face 的高性能分词器，训练与推理共用。"
+    },
+    {
+      "name": "jieba",
+      "url": "https://github.com/fxsjy/jieba",
+      "description": "中文分词的事实标准，简单、快、可自定义词典。"
+    },
+    {
+      "name": "HanLP",
+      "url": "https://hanlp.hankcs.com/",
+      "description": "中文 NLP 工具包，分词、NER 与依存句法覆盖全。"
+    },
+    {
+      "name": "fastText",
+      "url": "https://fasttext.cc/",
+      "description": "Facebook 的文本分类与词向量库，轻量高效。"
+    },
+    {
+      "name": "pypinyin",
+      "url": "https://github.com/mozillazg/python-pinyin",
+      "description": "汉字转拼音，覆盖多音字与词组读音。"
+    }
+  ]
+}

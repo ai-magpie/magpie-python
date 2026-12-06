@@ -1,0 +1,82 @@
+{
+  "id": "web",
+  "title": "Web 与 API",
+  "description": "服务端框架与 API 契约：全栈、异步、轻量与 GraphQL/RPC。",
+  "items": [
+    {
+      "name": "Django",
+      "url": "https://www.djangoproject.com/",
+      "description": "全栈框架，Admin、ORM 与认证开箱即用。"
+    },
+    {
+      "name": "Flask",
+      "url": "https://flask.palletsprojects.com/",
+      "description": "微框架，核心小、扩展生态成熟。"
+    },
+    {
+      "name": "FastAPI",
+      "url": "https://fastapi.tiangolo.com/",
+      "description": "类型注解驱动的异步 API 框架，自动生成 OpenAPI。"
+    },
+    {
+      "name": "Django REST Framework",
+      "url": "https://www.django-rest-framework.org/",
+      "description": "Django 的 REST API 工具包，序列化与权限体系成熟。"
+    },
+    {
+      "name": "Litestar",
+      "url": "https://litestar.dev/",
+      "description": "现代 ASGI 框架，依赖注入与插件体系完整。"
+    },
+    {
+      "name": "Starlette",
+      "url": "https://www.starlette.io/",
+      "description": "轻量 ASGI 工具箱，FastAPI 的底层基础。"
+    },
+    {
+      "name": "Django Ninja",
+      "url": "https://django-ninja.dev/",
+      "description": "用类型注解写 Django API，风格接近 FastAPI。"
+    },
+    {
+      "name": "Strawberry",
+      "url": "https://strawberry.rocks/",
+      "description": "代码优先的 GraphQL 库，类型注解直接生成 schema。"
+    },
+    {
+      "name": "Ariadne",
+      "url": "https://ariadnegraphql.org/",
+      "description": "schema 优先的 GraphQL 服务端，适合已有 SDL 的团队。"
+    },
+    {
+      "name": "gRPC",
+      "url": "https://grpc.io/docs/languages/python/",
+      "description": "HTTP/2 RPC 框架，跨语言服务契约与流式调用。"
+    },
+    {
+      "name": "Sanic",
+      "url": "https://sanic.dev/",
+      "description": "老牌异步 Web 框架，性能取向、API 简洁。"
+    },
+    {
+      "name": "Tornado",
+      "url": "https://www.tornadoweb.org/",
+      "description": "异步 Web 框架与网络库，长连接与 WebSocket 场景。"
+    },
+    {
+      "name": "Jinja",
+      "url": "https://jinja.palletsprojects.com/",
+      "description": "Flask 的默认模板引擎，也可独立用于其他框架。"
+    },
+    {
+      "name": "Pyramid",
+      "url": "https://trypyramid.com/",
+      "description": "可裁剪的全栈框架，适合中大型定制应用。"
+    },
+    {
+      "name": "Reflex",
+      "url": "https://reflex.dev/",
+      "description": "纯 Python 写全栈 Web 应用，前端由 React 生成。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pipeline",
+  "title": "数据管道与质量",
+  "description": "批处理编排、数据质量与可重跑，偏离线链路。",
+  "items": [
+    {
+      "name": "Apache Airflow",
+      "url": "https://airflow.apache.org/",
+      "description": "批处理编排的事实标准，DAG、调度与运维界面齐全。"
+    },
+    {
+      "name": "Prefect",
+      "url": "https://www.prefect.io/",
+      "description": "Python 原生的数据编排，动态流程与可观测性更好。"
+    },
+    {
+      "name": "Dagster",
+      "url": "https://dagster.io/",
+      "description": "以资产为中心的数据编排，开发体验与类型系统突出。"
+    },
+    {
+      "name": "Kedro",
+      "url": "https://kedro.org/",
+      "description": "面向数据科学项目的管道框架，约定目录与可复现实验。"
+    },
+    {
+      "name": "dbt",
+      "url": "https://docs.getdbt.com/",
+      "description": "SQL 转换工作流，模型、测试与文档一体化。"
+    },
+    {
+      "name": "dlt",
+      "url": "https://dlthub.com/",
+      "description": "Python 数据加载库，把 API 与数据库同步进仓库。"
+    },
+    {
+      "name": "Flyte",
+      "url": "https://flyte.org/",
+      "description": "Kubernetes 原生的数据与 ML 工作流编排。"
+    },
+    {
+      "name": "Luigi",
+      "url": "https://luigi.readthedocs.io/",
+      "description": "老牌批处理管道库，任务依赖与可视化简单直接。"
+    },
+    {
+      "name": "Great Expectations",
+      "url": "https://greatexpectations.io/",
+      "description": "数据质量校验框架，把期望写成可执行测试。"
+    },
+    {
+      "name": "Pandera",
+      "url": "https://pandera.readthedocs.io/",
+      "description": "DataFrame 的 schema 校验，pandas 与 Polars 都能用。"
+    },
+    {
+      "name": "Soda Core",
+      "url": "https://www.soda.io/",
+      "description": "用 SodaCL 写数据质量检查，SQL 数据源覆盖广。"
+    },
+    {
+      "name": "Evidently",
+      "url": "https://www.evidentlyai.com/",
+      "description": "数据漂移与模型质量监控，报告与测试都支持。"
+    }
+  ]
+}

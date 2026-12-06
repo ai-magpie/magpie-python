@@ -1,0 +1,57 @@
+{
+  "id": "docs",
+  "title": "文档与知识",
+  "description": "API 参考、教程与文档站，让库和项目能被别人用起来。",
+  "items": [
+    {
+      "name": "Sphinx",
+      "url": "https://www.sphinx-doc.org/",
+      "description": "Python 文档的事实标准，autodoc 从代码生成 API 参考。"
+    },
+    {
+      "name": "MkDocs",
+      "url": "https://www.mkdocs.org/",
+      "description": "Markdown 优先的静态文档站，配置简单、主题多。"
+    },
+    {
+      "name": "Material for MkDocs",
+      "url": "https://squidfunk.github.io/mkdocs-material/",
+      "description": "MkDocs 最流行的主题，功能完整，已进入维护模式。"
+    },
+    {
+      "name": "mkdocstrings",
+      "url": "https://mkdocstrings.github.io/",
+      "description": "MkDocs 的 API 文档插件，按语言自动抽取 docstring。"
+    },
+    {
+      "name": "pdoc",
+      "url": "https://pdoc.dev/",
+      "description": "零配置 API 文档生成器，直接读模块与类型注解。"
+    },
+    {
+      "name": "Read the Docs",
+      "url": "https://readthedocs.org/",
+      "description": "托管文档构建与版本化，开源项目常用。"
+    },
+    {
+      "name": "Diátaxis",
+      "url": "https://diataxis.fr/",
+      "description": "文档四象限方法论，教程、指南、参考与解释各司其职。"
+    },
+    {
+      "name": "Quarto",
+      "url": "https://quarto.org/",
+      "description": "面向出版的技术文档系统，支持 Python 与多种输出格式。"
+    },
+    {
+      "name": "Jupyter Book",
+      "url": "https://jupyterbook.org/",
+      "description": "把 notebook 与 Markdown 编成可出版的书或文档站。"
+    },
+    {
+      "name": "Pelican",
+      "url": "https://getpelican.com/",
+      "description": "Python 写的静态站点生成器，博客与文档都能做。"
+    }
+  ]
+}

@@ -1,302 +1,571 @@
 <!-- 本文件由 scripts/build.ts 从 data/ 自动生成，请勿直接编辑；修改 data/ 后运行 `npm run build`。 -->
 
-# Magpie
+# Magpie Python
 
-> 一份人工精选的 AI 工具清单。
+> 一份人工精选的 Python 全链路清单。
 
-**[在线浏览](https://ai-magpie.github.io/magpie/)**
+**[在线浏览](https://ai-magpie.github.io/magpie-python/)**
 
-大模型、Agent、视频、图像、语音、Agent Skills、MCP、RAG……按场景整理；每个工具一句话说清用途；官方链接定期检查，失效会替换或移除。
+从语言运行时、包管理与工程化，到 Web、数据、AI 与交付：按研发链路整理 Python 生态，每个项目一句话说清用途。
 
-收录 177 个工具 · 数据更新 2026-11-29
-
-**这是可复用的模板**：点「Use this template」创建仓库后，按 [TEMPLATE.md](TEMPLATE.md) 初始化站点。
+收录 358 个项目 · 数据更新 2026-12-06
 
 ## 目录
 
-- [大模型](#大模型)
-- [视频生成模型](#视频生成模型)
-- [图像生成模型](#图像生成模型)
-- [语音与音乐](#语音与音乐)
-- [3D 与数字人](#3d-与数字人)
-- [模型平台](#模型平台)
-- [本地模型与推理](#本地模型与推理)
-- [编程 Agent](#编程-agent)
-- [AI 编辑器](#ai-编辑器)
-- [Agent 开发框架](#agent-开发框架)
-- [Agent Skills](#agent-skills)
-- [MCP 生态](#mcp-生态)
-- [AI 搜索](#ai-搜索)
-- [知识库与 RAG](#知识库与-rag)
-- [办公与通用 Agent](#办公与通用-agent)
-- [学习资源](#学习资源)
-- [模型目录与榜单](#模型目录与榜单)
+- [语言核心与通用库](#语言核心与通用库)
+- [语言与运行时](#语言与运行时)
+- [包与环境](#包与环境)
+- [构建与分发](#构建与分发)
+- [编辑器与笔记本](#编辑器与笔记本)
+- [代码质量与类型](#代码质量与类型)
+- [测试与浏览器自动化](#测试与浏览器自动化)
+- [调试与性能](#调试与性能)
+- [文档与知识](#文档与知识)
+- [命令行与终端](#命令行与终端)
+- [Web 与 API](#web-与-api)
+- [异步与服务运行](#异步与服务运行)
+- [任务队列与消息](#任务队列与消息)
+- [网络与爬虫](#网络与爬虫)
+- [数据处理与计算](#数据处理与计算)
+- [数据库与 ORM](#数据库与-orm)
+- [校验与序列化](#校验与序列化)
+- [数据管道与质量](#数据管道与质量)
+- [可视化与数据应用](#可视化与数据应用)
+- [文件与文档处理](#文件与文档处理)
+- [科学计算](#科学计算)
+- [机器学习](#机器学习)
+- [深度学习](#深度学习)
+- [自然语言处理](#自然语言处理)
+- [LLM 与 Agent](#llm-与-agent)
+- [MLOps 与推理服务](#mlops-与推理服务)
+- [自动化与云](#自动化与云)
+- [日志与可观测](#日志与可观测)
+- [安全](#安全)
+- [桌面与 GUI](#桌面与-gui)
+- [嵌入式与硬件](#嵌入式与硬件)
+- [社区与学习](#社区与学习)
 
-## 大模型
+## 语言核心与通用库
 
-语言与多模态基座模型家族，按厂商收录官方入口，不追具体版本号。
+标准库之外最常用的通用件：数据类、函数式、日期、缓存与重试。
 
-- [OpenAI GPT](https://platform.openai.com/docs/models) — 覆盖通用对话、推理与多模态的模型家族，API 与 ChatGPT 同源。
-- [Anthropic Claude](https://docs.anthropic.com/en/docs/about-claude/models/overview) — 长上下文与工具调用见长，在编程和长程 Agent 任务中使用广泛。
-- [Google Gemini](https://deepmind.google/models/gemini/) — 原生多模态模型家族，支持超长上下文与图像、音频、视频输入。
-- [Meta Llama](https://www.llama.com/models/) — 开源权重模型家族，社区微调与本地部署生态丰富。
-- [Mistral](https://docs.mistral.ai/models/) — 欧洲厂商，提供开源权重与商用模型，覆盖文本、代码与多模态。
-- [DeepSeek](https://api-docs.deepseek.com/) — 开源权重模型，分 Pro 与 Flash 两档，长上下文与代码能力突出。
-- [阿里 Qwen](https://qwen.ai/) — 多尺寸开源权重家族，兼有闭源旗舰，中英文与代码场景覆盖广。
-- [Moonshot Kimi](https://platform.moonshot.ai/docs) — 长上下文与 Agent 能力见长，提供 API 与办公场景产品。
-- [Z.ai GLM](https://docs.z.ai/) — 智谱的 GLM 家族，以开源权重和 Agent 场景为主，提供 API 服务。
-- [MiniMax](https://platform.minimax.cn/docs/guides/models-intro) — 文本、语音与视频多模态模型，提供面向开发者的 API。
-- [xAI Grok](https://docs.x.ai/developers/models) — 强调实时信息与推理的模型家族，提供 API 与消费级产品。
-- [ByteDance Seed](https://seed.bytedance.com/) — 字节跳动的模型品牌，豆包系列覆盖文本、图像与视频生成。
+- [dataclasses](https://docs.python.org/3/library/dataclasses.html) — 标准库的数据类装饰器，自动生成初始化、比较与 repr。
+- [attrs](https://www.attrs.org/) — 更完整的类样板库，校验、转换与槽位一并支持。
+- [more-itertools](https://more-itertools.readthedocs.io/) — itertools 的扩展，窗口、分组、分块等迭代器工具齐全。
+- [toolz](https://toolz.readthedocs.io/) — 函数式工具箱，curry、管道与字典操作适合数据流。
+- [funcy](https://funcy.readthedocs.io/) — 更 Pythonic 的函数式工具，集合与序列操作顺手。
+- [returns](https://returns.readthedocs.io/) — 类型安全的容器与 Result/Maybe，把错误收进返回类型。
+- [python-dateutil](https://dateutil.readthedocs.io/) — datetime 的实用扩展，解析、时区与相对时间计算。
+- [pendulum](https://pendulum.eustace.io/) — 更顺手的日期时间库，时区处理与人性化解析是卖点。
+- [whenever](https://github.com/ariebovenberg/whenever) — 现代日期时间库，类型安全且明确区分时区与本地时间。
+- [cachetools](https://cachetools.readthedocs.io/) — 带 TTL 与 LRU 的缓存容器，进程内缓存的首选小工具。
+- [tenacity](https://tenacity.readthedocs.io/) — 重试装饰器，指数退避与异常过滤开箱即用。
+- [sortedcontainers](https://grantjenks.com/docs/sortedcontainers/) — 有序容器实现，SortedList/SortedDict 补上标准库缺口。
 
-## 视频生成模型
+## 语言与运行时
 
-文生视频与图生视频模型，兼顾闭源产品与可自部署的开源权重。
+版本、解释器与执行环境；从 CPython 到 PyPy、Pyodide，不含打包。
 
-- [OpenAI Sora](https://openai.com/sora) — 面向镜头叙事与物理一致性的视频生成产品，支持原生音频与故事板。
-- [Google Veo](https://deepmind.google/models/veo/) — 原生音视频生成，强调镜头控制与画面一致性。
-- [快手 Kling](https://klingai.com/) — 支持较长时长、多模态参考与镜头控制，面向创作者。
-- [ByteDance Seedance](https://seed.bytedance.com/en/seedance) — 支持文、图、音、视频混合参考，强调运动与主体一致性。
-- [阿里 Wan](https://wan.video/) — 开源权重与托管服务并行，覆盖文生视频与图生视频。
-- [MiniMax Hailuo](https://hailuoai.video/) — 人物表演与镜头运动见长，提供网页端与 API。
-- [Runway](https://runwayml.com/) — 面向影视与广告的创作套件，含生成、编辑与后期工具。
-- [Luma Dream Machine](https://lumalabs.ai/dream-machine) — 快速迭代的视频生成产品，强调自然运镜与一致角色。
-- [Pika](https://pika.art/) — 轻量特效与短视频生成，适合社交媒体内容。
-- [Lightricks LTX](https://huggingface.co/Lightricks/LTX-Video) — 开源权重视频模型，产品站为 ltx.studio，支持较快生成与本地部署。
-- [腾讯 HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) — 开源权重视频生成模型，支持本地推理与二次开发。
-- [Genmo Mochi](https://github.com/genmoai/mochi) — 开源权重视频模型，适合研究与自部署实验。
+- [Python.org](https://www.python.org/) — Python 语言官网，文档、下载与版本发布信息的第一入口。
+- [PEP Index](https://peps.python.org/) — Python 增强提案索引，语言特性与标准化流程都在这里。
+- [CPython](https://github.com/python/cpython) — 官方解释器源码仓库，语言行为与实现的最终依据。
+- [PyPy](https://www.pypy.org/) — 带 JIT 的 Python 实现，纯 Python 长任务通常更快。
+- [GraalPy](https://www.graalvm.org/python/) — GraalVM 上的 Python 实现，可与 JVM 生态直接互操作。
+- [RustPython](https://rustpython.github.io/) — Rust 编写的 Python 解释器，面向嵌入与 WASM 场景。
+- [Pyodide](https://pyodide.org/) — 编译到 WebAssembly 的 Python，浏览器里直接跑科学计算栈。
+- [PyScript](https://pyscript.net/) — 在 HTML 里运行 Python，底层可用 Pyodide 或 MicroPython。
+- [Python 版本支持矩阵](https://endoflife.date/python) — 各 Python 版本的发布与支持截止时间，选型前先看这张表。
 
-## 图像生成模型
+## 包与环境
 
-文生图与图像编辑模型，覆盖闭源产品与开源权重的代表家族。
+装包、锁依赖、隔离环境与私有索引，项目开工的第一道地基。
 
-- [Midjourney](https://www.midjourney.com/) — 以审美风格著称的文生图产品，支持参考图与风格控制。
-- [ChatGPT Images](https://platform.openai.com/docs/guides/image-generation) — OpenAI 的图像生成产品，API 侧以 GPT Image 提供，擅长文字渲染与指令遵循。
-- [Gemini Image](https://deepmind.google/models/gemini-image/) — Google 的 Gemini 图像模型，Nano Banana 系列以多轮编辑与角色一致性见长。
-- [ByteDance Seedream](https://seed.bytedance.com/en/seedream) — 字节跳动的图像生成模型，支持文字渲染、多图参考与批量生成。
-- [Recraft](https://www.recraft.ai/) — 面向品牌与矢量图形的生成工具，擅长图标、插画与一致风格。
-- [Ideogram](https://ideogram.ai/) — 以文字排版和海报生成为特色的图像模型。
-- [Adobe Firefly](https://www.adobe.com/products/firefly.html) — 集成在 Adobe 创意工具中的生成模型，强调商用授权与素材工作流。
-- [Krea](https://www.krea.ai/) — 面向创作者的实时生成与放大工具，支持风格参考与局部编辑。
-- [FLUX](https://bfl.ai/) — Black Forest Labs 的图像模型家族，开源权重与托管 API 并行。
-- [Stable Diffusion](https://stability.ai/) — Stability AI 的开源权重图像模型，社区微调与工具链成熟。
-- [Qwen-Image](https://github.com/QwenLM/Qwen-Image) — 阿里通义的开源图像模型，中文文字渲染与图像编辑见长。
-- [腾讯 HunyuanImage](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) — 腾讯的开源图像生成模型，支持中英文提示词与高质量出图。
+- [PyPI](https://pypi.org/) — Python 官方包索引，找库、看版本与安装量的第一站。
+- [pip](https://pip.pypa.io/) — 官方包安装器，虚拟环境里最基础的那条命令。
+- [pip-tools](https://pip-tools.readthedocs.io/) — 从 requirements 编译锁文件，保持依赖可复现。
+- [uv](https://docs.astral.sh/uv/) — Rust 写的极速包与项目管理器，兼容 pip 工作流。
+- [Poetry](https://python-poetry.org/) — 依赖解析、锁定与打包一体，pyproject 工作流的代表。
+- [PDM](https://pdm-project.org/) — 遵循 PEP 标准的项目管理器，支持锁文件与多环境。
+- [Hatch](https://hatch.pypa.io/) — PyPA 的项目管理器，环境、构建与发布一条龙。
+- [conda](https://docs.conda.io/) — 跨语言二进制包管理器，科学计算与非 Python 依赖常用。
+- [pixi](https://pixi.sh/) — 基于 conda 生态的现代环境与任务管理器，锁文件可复现。
+- [pyenv](https://github.com/pyenv/pyenv) — 按目录切换 Python 版本，同机维护多项目必备。
+- [pipx](https://pipx.pypa.io/) — 把 CLI 工具装进独立环境，避免污染项目依赖。
+- [virtualenv](https://virtualenv.pypa.io/) — 成熟的虚拟环境创建工具，比 venv 支持更多 Python 版本。
+- [devpi](https://devpi.net/) — 私有 PyPI 服务器与缓存代理，团队内网发布常用。
+- [TUNA PyPI 镜像](https://mirrors.tuna.tsinghua.edu.cn/help/pypi/) — 国内 PyPI 镜像配置说明，安装依赖时显著提速。
 
-## 语音与音乐
+## 构建与分发
 
-语音合成、语音识别与音乐生成模型，兼顾实时 API 与可自部署方案。
+打成 wheel、发上 PyPI，或压成单文件与桌面安装包。
 
-- [ElevenLabs](https://elevenlabs.io/) — 语音合成与克隆平台，支持多语言、情感控制与实时流式输出。
-- [Cartesia](https://cartesia.ai/) — 低延迟语音合成模型，面向实时对话与语音 Agent。
-- [Deepgram](https://deepgram.com/) — 语音识别与合成 API，主打低延迟与电话场景。
-- [Inworld TTS](https://inworld.ai/tts) — 面向游戏与角色对话的语音合成，强调情感与表演控制。
-- [MiniMax Audio](https://www.minimax.io/audio) — 语音合成与克隆服务，支持多语言与长文本。
-- [Fish Audio](https://fish.audio/) — 语音合成托管平台，底层开源权重为 fish-speech，支持声音克隆。
-- [OpenAI Audio](https://platform.openai.com/docs/guides/audio) — OpenAI 的音频接口总览，覆盖语音合成、转写与实时对话。
-- [Whisper](https://github.com/openai/whisper) — OpenAI 开源的语音识别模型，可本地部署与微调。
-- [Suno](https://suno.com/) — 文生音乐平台，可生成含人声与编曲的完整歌曲。
-- [Udio](https://www.udio.com/) — 文生音乐平台，强调编曲质量与分段续写。
-- [Stable Audio](https://stableaudio.com/) — Stability AI 的音频生成模型，支持音效与音乐片段。
-- [Lyria](https://deepmind.google/models/lyria/) — Google 的音乐生成模型家族，面向配乐与音效生成。
+- [build](https://build.pypa.io/) — PEP 517 标准构建前端，一条命令产出 sdist 与 wheel。
+- [twine](https://twine.readthedocs.io/) — 安全上传发行包到 PyPI，避免明文密码与误传。
+- [setuptools](https://setuptools.pypa.io/) — 历史最久、使用最广的构建后端，兼容性最好。
+- [hatchling](https://hatch.pypa.io/latest/) — Hatch 的现代构建后端，纯 Python 项目配置简洁。
+- [maturin](https://www.maturin.rs/) — Rust 扩展的构建与发布工具，PyO3 项目的标准搭配。
+- [scikit-build-core](https://scikit-build-core.readthedocs.io/) — CMake 项目的构建后端，C/C++ 扩展打包更顺。
+- [cibuildwheel](https://cibuildwheel.pypa.io/) — 在 CI 里批量构建多平台 wheel，覆盖 Linux、macOS 与 Windows。
+- [PyInstaller](https://pyinstaller.org/) — 把 Python 程序打成单文件或目录，桌面交付最常用。
+- [Nuitka](https://nuitka.net/) — 把 Python 编译成 C 再打包，启动与运行性能更好。
+- [Briefcase](https://briefcase.readthedocs.io/) — BeeWare 的打包工具，把 Python 应用变成原生安装包。
+- [shiv](https://github.com/linkedin/shiv) — 把项目打成单个可执行 zipapp，适合内部工具分发。
+- [pex](https://pex.readthedocs.io/) — 构建自包含的 Python 可执行环境，多版本部署常用。
 
-## 3D 与数字人
+## 编辑器与笔记本
 
-从文本或图片生成 3D 资产，以及数字人视频两类工具；3D 侧含开源权重方案。
+写代码与交互探索：IDE、补全、notebook 与 REPL。
 
-- [Meshy](https://www.meshy.ai/) — 文本/图片生成 3D 模型，覆盖游戏资产与 3D 打印。
-- [Hyper3D Rodin](https://hyper3d.ai/) — 高质量 3D 资产生成，支持文本与图片输入。
-- [腾讯 Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) — 腾讯的开源 3D 生成模型，支持纹理与几何生成。
-- [TRELLIS](https://github.com/microsoft/TRELLIS.2) — 微软的开源 3D 生成模型，从图片重建带纹理的资产。
-- [Tripo](https://www.tripo3d.ai/) — 面向游戏与电商的 3D 资产生成，支持文本与图片输入。
-- [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) — Stability AI 的开源图生 3D 模型，强调生成速度。
-- [HeyGen](https://www.heygen.com/) — 数字人视频平台，支持形象克隆、口型同步与多语言配音。
-- [Synthesia](https://www.synthesia.io/) — 企业级数字人视频平台，主打培训与营销场景。
+- [Visual Studio Code](https://code.visualstudio.com/) — 微软的免费编辑器，Python 扩展与 Pylance 补全体验成熟。
+- [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) — VS Code 的 Python 语言服务，类型推断与补全速度快。
+- [PyCharm](https://www.jetbrains.com/pycharm/) — JetBrains 的 Python IDE，重构、调试与数据库工具完整。
+- [Jupyter](https://jupyter.org/) — 交互式计算环境，Notebook 与 Lab 是数据探索的默认入口。
+- [marimo](https://marimo.io/) — 响应式 Python notebook，文件可版本控制、可当应用部署。
+- [IPython](https://ipython.org/) — 增强的交互式解释器，补全、历史与魔法命令。
+- [Spyder](https://www.spyder-ide.org/) — 面向科学计算的 IDE，变量浏览器与绘图面板顺手。
+- [Thonny](https://thonny.org/) — 面向初学者与教学的轻量 IDE，内置调试与变量查看。
+- [Zed](https://zed.dev/) — Rust 写的高性能编辑器，通过 LSP 支持 Python 补全与诊断。
 
-## 模型平台
+## 代码质量与类型
 
-托管 API、推理服务与云平台，按接入方式收录；此处只收平台与网关，模型本身见大模型分类。
+格式化、lint、类型检查与提交前钩子，统一风格与静态正确性。
 
-- [OpenRouter](https://openrouter.ai/) — 统一路由多家模型，按量计费，适合快速比较多模型效果。
-- [Together AI](https://www.together.ai/) — 托管开源模型与微调服务，提供兼容 OpenAI 的接口。
-- [Fireworks AI](https://fireworks.ai/) — 面向生产环境的推理服务，强调低延迟与模型微调。
-- [Groq](https://groq.com/) — 自研 LPU 推理硬件，主打低延迟的文本与语音模型服务。
-- [Cerebras](https://www.cerebras.ai/) — 晶圆级芯片推理，适合超高速生成场景。
-- [Baseten](https://www.baseten.co/) — 模型部署与推理平台，支持自定义模型与自动扩缩容。
-- [Replicate](https://replicate.com/) — 以社区模型为特色的托管推理，覆盖图像、视频与音频。
-- [fal.ai](https://fal.ai/) — 面向生成式媒体的推理平台，图像与视频模型接入快。
-- [DeepInfra](https://deepinfra.com/) — 按 token 计费的开源模型推理服务，价格透明。
-- [硅基流动 SiliconFlow](https://siliconflow.cn/) — 国内模型 API 平台，聚合开源与国产模型。
-- [Amazon Bedrock](https://aws.amazon.com/bedrock/) — AWS 的托管模型服务，统一接入多家厂商模型。
-- [Google Vertex AI](https://cloud.google.com/vertex-ai) — Google Cloud 的模型与 Agent 平台，托管 Gemini 等模型。
-- [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) — 微软的模型与 Agent 平台，托管 OpenAI 及第三方模型。
-- [Vercel AI Gateway](https://vercel.com/ai-gateway) — 统一网关，按请求路由多家模型并集中计费。
-- [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) — 边缘运行时上的模型推理，适合轻量、低延迟场景。
-- [火山方舟](https://www.volcengine.com/product/ark) — 字节跳动的模型服务平台，托管豆包与 Seed 系列。
-- [阿里百炼](https://www.aliyun.com/product/bailian) — 阿里云的模型与应用平台，托管通义与第三方模型。
-- [ModelScope 魔搭](https://modelscope.cn/) — 国内模型社区与托管平台，按在线推理平台属性归入此处；模型仓库浏览见模型目录分类。
+- [Ruff](https://docs.astral.sh/ruff/) — Rust 写的极速 linter 与格式化器，逐步替代 Flake8、isort 与 Black。
+- [Black](https://black.readthedocs.io/) — 不妥协的格式化器，风格统一、争议最少。
+- [isort](https://pycqa.github.io/isort/) — 导入排序工具，与 Black 配合良好。
+- [mypy](https://mypy-lang.org/) — 静态类型检查器，PEP 484 类型系统的参考实现。
+- [Pyright](https://github.com/microsoft/pyright) — 微软的类型检查器，VS Code/Pylance 的底层引擎。
+- [basedpyright](https://docs.basedpyright.com/) — Pyright 的社区增强版，更严格的默认检查与规则。
+- [ty](https://docs.astral.sh/ty/) — Astral 的新一代类型检查器，速度优先、仍在快速迭代。
+- [Pylint](https://pylint.readthedocs.io/) — 老牌 lint 工具，规则全、可定制性强。
+- [Flake8](https://flake8.pycqa.org/) — pycodestyle 与 pyflakes 的组合，轻量 lint 的经典选择。
+- [pre-commit](https://pre-commit.com/) — Git 提交前钩子框架，把格式化与检查固化进流程。
+- [pyupgrade](https://github.com/asottile/pyupgrade) — 自动把代码升级到新版本语法，清理过时写法。
+- [deptry](https://deptry.com/) — 检查项目里未使用、缺失或传递依赖，依赖卫生工具。
 
-## 本地模型与推理
+## 测试与浏览器自动化
 
-在自己的机器或集群上运行开源模型，兼顾隐私、成本与可控性。
+单元、属性、端到端与压测；覆盖从函数到页面的验证。
 
-- [Ollama](https://ollama.com) — 一条命令在本地运行开源模型，并提供常用 REST 接口。
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) — C/C++ 推理引擎，支持 GGUF 量化与多平台部署。
-- [vLLM](https://github.com/vllm-project/vllm) — 高吞吐推理与服务引擎，核心是 PagedAttention。
-- [SGLang](https://github.com/sgl-project/sglang) — 面向高并发服务的推理框架，提供 RadixAttention 等优化。
-- [LM Studio](https://lmstudio.ai) — 桌面端本地模型运行器，带图形界面与本地 API。
-- [llamafile](https://github.com/Mozilla-Ocho/llamafile) — 把模型与运行时打包成单个可执行文件，双击即可本地运行。
-- [Jan](https://jan.ai/) — 开源的桌面端本地 AI 客户端，兼容 OpenAI 接口并支持离线运行。
-- [KoboldCpp](https://github.com/LostRuins/koboldcpp) — 基于 llama.cpp 的单文件推理前端，面向写作与互动场景。
-- [ExLlamaV3](https://github.com/turboderp-org/exllamav3) — 面向消费级 GPU 的快速推理引擎，前代 ExLlamaV2 生态成熟。
-- [MLX](https://github.com/ml-explore/mlx) — Apple 为自家芯片设计的数组框架，支持本地训练与推理。
+- [pytest](https://pytest.org/) — 事实标准的测试框架，fixture 与插件生态最完整。
+- [Hypothesis](https://hypothesis.readthedocs.io/) — 基于属性的测试，自动生成边界数据找反例。
+- [coverage.py](https://coverage.readthedocs.io/) — 覆盖率统计工具，行覆盖与分支覆盖都支持。
+- [pytest-cov](https://pytest-cov.readthedocs.io/) — pytest 的覆盖率插件，与 coverage.py 无缝集成。
+- [tox](https://tox.wiki/) — 多环境测试编排，验证不同 Python 与依赖组合。
+- [nox](https://nox.thea.codes/) — 用 Python 写测试会话，比 tox 更灵活。
+- [pytest-xdist](https://pytest-xdist.readthedocs.io/) — pytest 的并行执行插件，多核跑测试显著提速。
+- [pytest-asyncio](https://pytest-asyncio.readthedocs.io/) — pytest 的 asyncio 支持，异步 fixture 与测试用例。
+- [pytest-benchmark](https://pytest-benchmark.readthedocs.io/) — pytest 的基准测试插件，统计耗时与抖动。
+- [Playwright](https://playwright.dev/python/) — 浏览器端到端测试，自动等待与多浏览器覆盖。
+- [Selenium](https://www.selenium.dev/) — 浏览器自动化老牌标准，网格与多语言生态成熟。
+- [Robot Framework](https://robotframework.org/) — 关键字驱动的验收测试框架，适合业务与 QA 协作。
+- [Testcontainers](https://testcontainers-python.readthedocs.io/) — 测试里临时起容器，集成测试依赖真实服务。
+- [schemathesis](https://schemathesis.readthedocs.io/) — 基于 OpenAPI 的自动化 API 测试，自动生成边界请求。
+- [Locust](https://locust.io/) — 用 Python 写压测场景，分布式压测与实时报告。
+- [mutmut](https://mutmut.readthedocs.io/) — 变异测试工具，用改动代码检验测试是否真的有效。
 
-## 编程 Agent
+## 调试与性能
 
-终端与编辑器里的自主编程代理；IDE 插件按 Agent 能力归入，完整编辑器见 AI 编辑器分类。
+断点、采样、内存与调用链剖析，定位慢、漏与死锁。
 
-- [Claude Code](https://claude.com/product/claude-code) — Anthropic 的终端编程代理，可读取仓库、执行命令并修改代码。
-- [OpenAI Codex CLI](https://github.com/openai/codex) — OpenAI 的开源终端编码代理，支持沙箱执行与审批。
-- [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek 的 Agent harness，支持 Skills、MCP、子 Agent 与插件。
-- [Aider](https://aider.chat) — 在终端里与 LLM 结对编程，自动生成并提交 Git 变更。
-- [OpenHands](https://github.com/All-Hands-AI/OpenHands) — 开源自主编程 Agent，可在沙箱中执行多步开发任务。
-- [Goose](https://github.com/block/goose) — Block 开源的本地 Agent，支持扩展与多模型接入。
-- [opencode](https://github.com/sst/opencode) — 开源的终端编程 Agent，提供 TUI 与多模型切换。
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) — Google 的终端 Agent，可调用 Gemini 并执行本地操作。
-- [Qwen Code](https://github.com/QwenLM/qwen-code) — 阿里开源的终端编程 Agent，适配 Qwen 系列模型。
-- [Cline](https://cline.bot) — VS Code 内的自主编程 Agent，可规划并执行多步任务。
-- [Amp](https://ampcode.com/) — Sourcegraph 推出的编程 Agent，强调代码库级理解。
-- [Crush](https://github.com/charmbracelet/crush) — Charm 的终端编程 Agent，界面与交互体验见长。
+- [pdb](https://docs.python.org/3/library/pdb.html) — 标准库调试器，任何环境都能用的最后手段。
+- [ipdb](https://github.com/gotcha/ipdb) — 给 pdb 加上 IPython 的补全与语法高亮。
+- [py-spy](https://github.com/benfred/py-spy) — 无需改代码的采样分析器，可直接看运行中进程。
+- [Scalene](https://github.com/plasma-umass/scalene) — CPU、GPU 与内存一体的分析器，定位热点很直观。
+- [Memray](https://github.com/bloomberg/memray) — Python 内存分析器，能追踪 C 扩展的内存分配。
+- [VizTracer](https://github.com/gaogaotiantian/viztracer) — 低开销的调用追踪，生成可交互的时间线。
+- [pyinstrument](https://github.com/joerick/pyinstrument) — 统计型性能分析器，输出按调用栈聚合的报告。
+- [line_profiler](https://github.com/pyutils/line_profiler) — 逐行耗时分析，定位热点函数内部的慢行。
+- [SnakeViz](https://jiffyclub.github.io/snakeviz/) — cProfile 结果的浏览器可视化，调用树与热图。
+- [objgraph](https://mg.pov.lt/objgraph/) — 对象引用图与增长统计，排查内存泄漏。
+- [memory_profiler](https://github.com/pythonprofilers/memory_profiler) — 逐行内存占用分析，配合装饰器定位内存增长点。
 
-## AI 编辑器
+## 文档与知识
 
-把 AI 内置到编辑器与 IDE 的产品，强调补全、对话与跨文件编辑。
+API 参考、教程与文档站，让库和项目能被别人用起来。
 
-- [Cursor](https://cursor.com) — AI 优先的代码编辑器，支持跨文件编辑与 Agent 模式。
-- [Windsurf](https://windsurf.com/) — 内置 Agent 的编辑器，强调上下文感知与多步任务。
-- [GitHub Copilot](https://github.com/features/copilot) — GitHub 的 AI 编程助手，覆盖补全、对话与代码审查。
-- [Continue](https://continue.dev) — 开源 IDE 编程助手，可接入自有模型或本地模型。
-- [Zed](https://zed.dev/) — 高性能协作编辑器，内置 AI 补全与 Agent 面板。
-- [Trae](https://www.trae.ai/) — 字节跳动的 AI IDE，提供中文场景与 Agent 模式。
-- [Kiro](https://kiro.dev/) — AWS 的 AI IDE，以规格驱动开发与任务拆解为特色。
-- [JetBrains AI](https://www.jetbrains.com/ai/) — JetBrains 系 IDE 内置的 AI 能力总览，含 AI Assistant 与 Junie 编程 Agent。
+- [Sphinx](https://www.sphinx-doc.org/) — Python 文档的事实标准，autodoc 从代码生成 API 参考。
+- [MkDocs](https://www.mkdocs.org/) — Markdown 优先的静态文档站，配置简单、主题多。
+- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) — MkDocs 最流行的主题，功能完整，已进入维护模式。
+- [mkdocstrings](https://mkdocstrings.github.io/) — MkDocs 的 API 文档插件，按语言自动抽取 docstring。
+- [pdoc](https://pdoc.dev/) — 零配置 API 文档生成器，直接读模块与类型注解。
+- [Read the Docs](https://readthedocs.org/) — 托管文档构建与版本化，开源项目常用。
+- [Diátaxis](https://diataxis.fr/) — 文档四象限方法论，教程、指南、参考与解释各司其职。
+- [Quarto](https://quarto.org/) — 面向出版的技术文档系统，支持 Python 与多种输出格式。
+- [Jupyter Book](https://jupyterbook.org/) — 把 notebook 与 Markdown 编成可出版的书或文档站。
+- [Pelican](https://getpelican.com/) — Python 写的静态站点生成器，博客与文档都能做。
 
-## Agent 开发框架
+## 命令行与终端
 
-构建、编排与部署 Agent 的库与运行时；检索/提示优化类边界工具的收录口径见各自描述。
+参数解析、终端 UI、进度与交互，把脚本做成产品级命令。
 
-- [LangGraph](https://github.com/langchain-ai/langgraph) — 以图结构编排有状态 Agent，支持持久化与人工介入。
-- [CrewAI](https://github.com/crewAIInc/crewAI) — 面向多 Agent 协作的框架，用角色与任务描述工作流。
-- [AutoGen](https://github.com/microsoft/autogen) — 微软的多 Agent 对话框架，用于构建可协作的智能体系统。
-- [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) — 微软的 Agent 开发框架，覆盖 .NET 与 Python，支持多 Agent 工作流。
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — 轻量多 Agent 框架，提供任务交接、护栏与追踪。
-- [Google ADK](https://github.com/google/adk-python) — Google 的 Agent 开发套件，支持工具、多 Agent 与部署。
-- [AWS Strands](https://github.com/strands-agents/sdk-python) — AWS 的模型驱动 Agent SDK，强调工具调用与多 Agent。
-- [PydanticAI](https://ai.pydantic.dev) — Pydantic 团队的类型安全 Agent 框架，强调结构化输出。
-- [smolagents](https://github.com/huggingface/smolagents) — Hugging Face 的轻量框架，以代码执行作为 Agent 动作。
-- [LlamaIndex](https://github.com/run-llama/llama_index) — 面向私有数据的 LLM 应用框架，按 Agent 能力（工具调用、记忆）收录；检索内核详见知识库分类。
-- [Mastra](https://mastra.ai/) — TypeScript 优先的 Agent 框架，内置工作流、记忆与评测。
-- [DSPy](https://dspy.ai/) — 用声明式程序优化提示与流程，按「可评测 Agent 管线」口径收录；提示词优化本身属学习方法。
+- [Typer](https://typer.tiangolo.com/) — 基于类型注解的 CLI 框架，FastAPI 作者出品。
+- [Click](https://click.palletsprojects.com/) — 组合式命令行框架，子命令与参数校验成熟。
+- [Rich](https://rich.readthedocs.io/) — 终端富文本库，表格、进度条与语法高亮。
+- [Textual](https://textual.textualize.io/) — 在终端里构建 TUI 应用，CSS 式布局与组件模型。
+- [Questionary](https://questionary.readthedocs.io/) — 交互式提问组件，选择、确认与自动补全。
+- [Fire](https://github.com/google/python-fire) — 从任意 Python 对象自动生成 CLI，原型期最省事。
+- [argparse](https://docs.python.org/3/library/argparse.html) — 标准库参数解析，零依赖脚本的默认选择。
+- [prompt_toolkit](https://python-prompt-toolkit.readthedocs.io/) — 构建交互式命令行，补全、历史与快捷键齐全。
+- [tqdm](https://tqdm.github.io/) — 进度条库，循环与 pandas 都能一行接入。
 
-## Agent Skills
+## Web 与 API
 
-把可复用能力封装成 SKILL.md 的规范、注册表与合集；不逐个收录技能包。
+服务端框架与 API 契约：全栈、异步、轻量与 GraphQL/RPC。
 
-- [Agent Skills 规范](https://agentskills.io/specification) — SKILL.md 的字段、目录结构与加载规则，跨工具通用的能力封装格式。
-- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic 官方技能示例与 skill-creator，可作为编写模板。
-- [Claude Code Skills 文档](https://code.claude.com/docs/en/skills) — Claude Code 中技能的位置、发现机制与调用方式。
-- [skills.sh](https://skills.sh/) — Vercel 维护的技能注册表与安装 CLI，可浏览和分发技能。
-- [awesome-claude-skills](https://github.com/Chat2AnyLLM/awesome-claude-skills) — 社区维护的技能索引，按来源仓库汇总可发现的 SKILL.md。
-- [obra/superpowers](https://github.com/obra/superpowers) — 面向工程流程的技能合集，覆盖规划、调试与协作。
-- [DSH Skills](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/docs/subsystems/skills.zh.md) — DSH 的技能子系统文档，说明技能发现、加载与调用方式。
+- [Django](https://www.djangoproject.com/) — 全栈框架，Admin、ORM 与认证开箱即用。
+- [Flask](https://flask.palletsprojects.com/) — 微框架，核心小、扩展生态成熟。
+- [FastAPI](https://fastapi.tiangolo.com/) — 类型注解驱动的异步 API 框架，自动生成 OpenAPI。
+- [Django REST Framework](https://www.django-rest-framework.org/) — Django 的 REST API 工具包，序列化与权限体系成熟。
+- [Litestar](https://litestar.dev/) — 现代 ASGI 框架，依赖注入与插件体系完整。
+- [Starlette](https://www.starlette.io/) — 轻量 ASGI 工具箱，FastAPI 的底层基础。
+- [Django Ninja](https://django-ninja.dev/) — 用类型注解写 Django API，风格接近 FastAPI。
+- [Strawberry](https://strawberry.rocks/) — 代码优先的 GraphQL 库，类型注解直接生成 schema。
+- [Ariadne](https://ariadnegraphql.org/) — schema 优先的 GraphQL 服务端，适合已有 SDL 的团队。
+- [gRPC](https://grpc.io/docs/languages/python/) — HTTP/2 RPC 框架，跨语言服务契约与流式调用。
+- [Sanic](https://sanic.dev/) — 老牌异步 Web 框架，性能取向、API 简洁。
+- [Tornado](https://www.tornadoweb.org/) — 异步 Web 框架与网络库，长连接与 WebSocket 场景。
+- [Jinja](https://jinja.palletsprojects.com/) — Flask 的默认模板引擎，也可独立用于其他框架。
+- [Pyramid](https://trypyramid.com/) — 可裁剪的全栈框架，适合中大型定制应用。
+- [Reflex](https://reflex.dev/) — 纯 Python 写全栈 Web 应用，前端由 React 生成。
 
-## MCP 生态
+## 异步与服务运行
 
-Model Context Protocol 的规范、注册表、目录与开发工具；不逐个收录 Server。
+事件循环、并发原语、ASGI/WSGI 服务器与 WebSocket。
 
-- [MCP 官方文档](https://modelcontextprotocol.io/) — 协议规范、SDK 与接入指南的入口。
-- [MCP Registry](https://registry.modelcontextprotocol.io/) — 官方 Server 注册表，可按命名空间检索与发布。
-- [Smithery](https://smithery.ai/) — MCP Server 目录与托管服务，支持一键接入客户端。
-- [mcp.so](https://mcp.so/) — 社区维护的 MCP Server 索引，按场景与客户端筛选。
-- [Glama MCP](https://glama.ai/mcp/servers) — 可检索并对比 MCP Server 的目录，提供接入信息。
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — 社区精选 Server 列表，按语言与用途分类。
-- [FastMCP](https://github.com/jlowin/fastmcp) — 用 Python 快速编写 MCP Server 的框架。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) — 调试 MCP Server 的官方工具，可查看工具与消息。
-- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — 官方 TypeScript SDK，用于实现 Server 与 Client。
-- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — 官方 Python SDK，与社区项目 FastMCP 2.x 同源，用于实现 Server 与 Client。
+- [asyncio](https://docs.python.org/3/library/asyncio.html) — 标准库异步 I/O 与事件循环，整个异步生态的地基。
+- [AnyIO](https://anyio.readthedocs.io/) — 跨 asyncio 与 Trio 的异步抽象，库作者常用。
+- [Trio](https://trio.readthedocs.io/) — 结构化并发的异步库，取消与超时语义清晰。
+- [uvloop](https://github.com/MagicStack/uvloop) — 基于 libuv 的事件循环，替换 asyncio 默认实现提速。
+- [Uvicorn](https://www.uvicorn.org/) — 轻量 ASGI 服务器，FastAPI 部署的默认选择。
+- [Granian](https://github.com/emmett-framework/granian) — Rust 写的 HTTP 服务器，支持 ASGI、WSGI 与 RSGI。
+- [Hypercorn](https://hypercorn.readthedocs.io/) — 支持 HTTP/2 与 WebSocket 的 ASGI/WSGI 服务器。
+- [Gunicorn](https://gunicorn.org/) — 老牌 WSGI 服务器，pre-fork 模型稳定。
+- [websockets](https://websockets.readthedocs.io/) — WebSocket 服务端与客户端，API 简洁、协议正确。
+- [Channels](https://channels.readthedocs.io/) — 给 Django 加 WebSocket 与后台任务支持。
+- [gevent](https://www.gevent.org/) — 基于 greenlet 的协程网络库，老牌高并发方案。
 
-## AI 搜索
+## 任务队列与消息
 
-面向 AI 的搜索与抓取 API，以及带引用的答案引擎；MCP 型检索与付费门槛见各自描述。
+后台任务、定时调度、持久化工作流与消息队列。
 
-- [Perplexity](https://www.perplexity.ai/) — 带引用的 AI 搜索与答案引擎，提供消费级产品与 API。
-- [Exa](https://exa.ai/) — 面向 AI 的语义搜索 API，支持按内容与链接检索。
-- [Tavily](https://tavily.com/) — 为 Agent 设计的搜索 API，返回可直接使用的结果摘要。
-- [Brave Search API](https://brave.com/search/api/) — 独立索引的搜索 API，适合替代通用搜索引擎接口。
-- [Jina AI](https://jina.ai/) — 网页读取、搜索与向量化工具，常用于 RAG 数据准备。
-- [Firecrawl](https://www.firecrawl.dev/) — 抓取网页并转换为 Markdown 的 API，适合喂给 LLM。
-- [Kagi](https://kagi.com/) — 付费无广告搜索引擎，提供 API 与可定制结果。
-- [Context7](https://context7.com/) — 为编程助手提供最新文档与代码示例的检索服务，可经 MCP Server 接入。
+- [Celery](https://docs.celeryq.dev/) — 成熟的分布式任务队列，重试、路由与定时任务齐全。
+- [RQ](https://python-rq.org/) — 基于 Redis 的轻量任务队列，上手快、概念少。
+- [Dramatiq](https://dramatiq.io/) — 带重试与中间件的任务队列，API 简洁。
+- [Huey](https://huey.readthedocs.io/) — 轻量任务队列，支持 Redis 与 SQLite。
+- [arq](https://arq-docs.helpmanual.io/) — 基于 asyncio 与 Redis 的任务队列，适合异步服务。
+- [Taskiq](https://taskiq-python.github.io/) — 异步任务队列，支持多种 broker 与依赖注入。
+- [APScheduler](https://apscheduler.readthedocs.io/) — 进程内定时任务调度，cron 与间隔触发都支持。
+- [Temporal Python SDK](https://docs.temporal.io/develop/python) — 持久化工作流引擎的 Python SDK，长流程可靠执行。
+- [confluent-kafka](https://docs.confluent.io/platform/current/clients/confluent-kafka-python/html/index.html) — Kafka 的高性能 Python 客户端，基于 librdkafka。
+- [aio-pika](https://aio-pika.readthedocs.io/) — asyncio 版 RabbitMQ 客户端，AMQP 语义完整。
+- [paho-mqtt](https://eclipse.dev/paho/index.php?page=clients/python/index.php) — MQTT 客户端，IoT 与轻量消息场景常用。
 
-## 知识库与 RAG
+## 网络与爬虫
 
-搭建知识库与 RAG 的工具链，从文档解析到检索与编排。
+HTTP 客户端、HTML 解析、抓取框架与正文抽取。
 
-- [Dify](https://dify.ai/) — 开源的低代码 Agent 与 RAG 平台，支持可视化工作流。
-- [RAGFlow](https://ragflow.io/) — 开源的 RAG 引擎，擅长复杂文档解析与检索。
-- [FastGPT](https://fastgpt.io/) — 轻量的知识库与 Agent 平台，部署简单、接口兼容 OpenAI。
-- [Haystack](https://haystack.deepset.ai/) — deepset 的 RAG 编排框架，支持检索、生成与评测。
-- [GraphRAG](https://github.com/microsoft/graphrag) — 微软的图谱增强检索方案，适合全局性问题的知识组织。
-- [R2R](https://github.com/SciPhi-AI/R2R) — 开源的 RAG 引擎与 API，支持多模态文档与 Agent 检索。
-- [Qdrant](https://github.com/qdrant/qdrant) — 开源向量数据库，支持过滤、混合检索与分布式部署。
-- [Milvus](https://github.com/milvus-io/milvus) — 云原生分布式向量数据库，适合十亿级向量检索。
-- [pgvector](https://github.com/pgvector/pgvector) — Postgres 的向量检索扩展，复用现有数据库栈即可上手。
-- [Unstructured](https://unstructured.io/) — 文档解析与切分工具，把 PDF、HTML 等转成结构化数据。
+- [requests](https://requests.readthedocs.io/) — 最常用的同步 HTTP 客户端，API 直观、生态最大。
+- [HTTPX](https://www.python-httpx.org/) — 支持同步与异步的现代 HTTP 客户端，HTTP/2 可用。
+- [aiohttp](https://docs.aiohttp.org/) — 异步 HTTP 客户端与服务端，高并发抓取常用。
+- [urllib3](https://urllib3.readthedocs.io/) — 底层 HTTP 库，连接池与重试机制成熟。
+- [Scrapy](https://scrapy.org/) — 爬虫框架，调度、去重、管道与中间件齐全。
+- [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) — HTML/XML 解析库，容错强、上手快。
+- [lxml](https://lxml.de/) — 高性能 XML/HTML 解析，XPath 与 CSS 选择器都支持。
+- [parsel](https://parsel.readthedocs.io/) — Scrapy 的 HTML/XML 选择器，XPath 与 CSS 都支持。
+- [selectolax](https://github.com/rushter/selectolax) — 基于 Lexbor 的高速 HTML 解析器，适合大文档。
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) — 带浏览器 TLS 指纹的 HTTP 客户端，反爬场景常用。
+- [trafilatura](https://trafilatura.readthedocs.io/) — 网页正文抽取，自动去掉导航与广告。
 
-## 办公与通用 Agent
+## 数据处理与计算
 
-日常工作 AI 产品与通用 Agent；设计工具仅在 AI 深度集成时收录，生成模型见图像生成分类。
+表格数据的读、算、拼：单机、多引擎与分布式。
 
-- [NotebookLM](https://notebooklm.google.com/) — 基于资料的 AI 笔记与研究助手，可生成摘要、问答与音频概览。
-- [Notion AI](https://www.notion.com/product/ai) — Notion 内置的 AI 写作、检索与数据库助手。
-- [Gamma](https://gamma.app/) — 用提示词生成演示文稿、文档与网页，支持模板与品牌样式。
-- [Canva](https://www.canva.com/) — 在线设计平台，内置文生图、抠图与版式生成等 AI 能力。
-- [Manus](https://manus.im/) — 通用 Agent 产品，可分解任务并调用工具完成多步工作。
-- [Orkas](https://orkas.ai/?lang=zh) — 开源、本地优先的桌面 AI 工作台，可协调多个智能体，把项目资料整理成调研简报、文档等交付物。
-- [Genspark](https://www.genspark.ai/) — 通用 Agent 与搜索产品，可生成报告、幻灯片与网页。
-- [Granola](https://www.granola.ai/) — 面向会议的 AI 笔记工具，结合本地音频与手写笔记生成纪要。
-- [Otter](https://otter.ai/) — 会议转写与纪要工具，支持实时字幕与行动项提取。
-- [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot) — Office 应用与 Teams 中的 AI 助手，覆盖文档、邮件与会议。
-- [Google Workspace Gemini](https://workspace.google.com/solutions/ai/) — Gmail、Docs、Meet 等 Workspace 应用中的 Gemini 助手。
+- [pandas](https://pandas.pydata.org/) — DataFrame 的事实标准，读写、清洗与聚合生态最全。
+- [Polars](https://pola.rs/) — Rust 写的列式 DataFrame，惰性执行与多核性能突出。
+- [DuckDB](https://duckdb.org/) — 进程内分析型数据库，直接对 Parquet/CSV 跑 SQL。
+- [PyArrow](https://arrow.apache.org/docs/python/) — Arrow 内存格式的 Python 绑定，跨引擎零拷贝交换。
+- [Dask](https://www.dask.org/) — 并行计算与分布式 DataFrame，按 pandas 接口扩展。
+- [PySpark](https://spark.apache.org/docs/latest/api/python/) — Spark 的 Python API，大规模批处理与 SQL 分析。
+- [Modin](https://modin.readthedocs.io/) — 用并行后端加速 pandas，接口基本不变。
+- [Ibis](https://ibis-project.org/) — 统一的多后端 DataFrame API，一份代码跑多种 SQL 引擎。
+- [cuDF](https://docs.rapids.ai/api/cudf/stable/) — GPU 加速的 DataFrame，pandas 接口、RAPIDS 生态。
 
-## 学习资源
+## 数据库与 ORM
 
-系统学习大模型与 Agent 的课程、论文、博客与通讯，偏长期价值而非工具。
+ORM、迁移与驱动；关系型、文档型、KV 与列式都在这。
 
-- [DeepLearning.AI](https://www.deeplearning.ai/) — 吴恩达团队的 AI 课程平台，覆盖 LLM、Agent 与工程实践。
-- [Hugging Face Learn](https://huggingface.co/learn) — Hugging Face 的免费课程与教程，覆盖 NLP、Agent 与模型部署。
-- [fast.ai](https://www.fast.ai/) — 面向实践者的免费深度学习课程，强调自顶向下学习。
-- [Karpathy Zero to Hero](https://karpathy.ai/zero-to-hero.html) — 从零实现语言模型的系列课程，适合理解 LLM 原理。
-- [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) — 计算语言学子分类的预印本列表，是追踪模型与 Agent 进展的最快来源。
-- [simonwillison.net](https://simonwillison.net/) — Simon Willison 的博客，LLM 应用与工具链的一手实践笔记，信噪比极高。
-- [Latent Space](https://www.latent.space/) — 面向 AI 工程师的播客与通讯，关注工程实践与产品落地。
+- [SQLAlchemy](https://www.sqlalchemy.org/) — Python 最成熟的关系型 ORM 与 SQL 工具包。
+- [Django ORM](https://docs.djangoproject.com/en/stable/topics/db/) — Django 自带的 ORM，与 Admin、迁移深度集成。
+- [SQLModel](https://sqlmodel.tiangolo.com/) — SQLAlchemy 与 Pydantic 的结合，模型即校验。
+- [Peewee](https://docs.peewee-orm.com/) — 轻量 ORM，API 简单、学习成本低。
+- [Tortoise ORM](https://tortoise.github.io/) — 原生异步 ORM，适合 asyncio 服务。
+- [Alembic](https://alembic.sqlalchemy.org/) — SQLAlchemy 的数据库迁移工具，版本化 schema 变更。
+- [psycopg](https://www.psycopg.org/) — PostgreSQL 的现代驱动，支持同步与异步。
+- [asyncpg](https://magicstack.github.io/asyncpg/) — 高性能异步 PostgreSQL 驱动，绕过 libpq。
+- [PyMongo](https://pymongo.readthedocs.io/) — MongoDB 官方 Python 驱动，同步与异步 API 都有。
+- [redis-py](https://redis-py.readthedocs.io/) — Redis 官方 Python 客户端，集群与管道支持完整。
+- [ClickHouse Connect](https://clickhouse.com/docs/integrations/python) — ClickHouse 官方 Python 驱动，批量写入与查询。
 
-## 模型目录与榜单
+## 校验与序列化
 
-查询模型能力、价格与排名的评测基准与上游数据源，用来校准清单而非替代清单。
+入参校验、数据模型、序列化与配置解析，守住边界。
 
-- [LMArena](https://lmarena.ai/) — 基于人类对战投票的模型排名，偏主观体验。
-- [Artificial Analysis](https://artificialanalysis.ai/) — 对比模型质量、速度与价格，适合选型。
-- [models.dev](https://models.dev/) — 开源的模型与提供商元数据库，含上下文、价格与能力标记。
-- [Hugging Face Models](https://huggingface.co/models) — 开源模型仓库，可查权重、许可与下载量。
-- [Ollama Library](https://ollama.com/library) — 可直接 ollama run 的模型清单，适合本地试跑。
-- [OpenCompass](https://github.com/open-compass/OpenCompass) — 上海 AI Lab 的开源评测体系，覆盖语言与多模态基准。
-- [HELM](https://crfm.stanford.edu/helm/) — 斯坦福 CRFM 的全景式模型评测，强调透明与可复现。
-- [SWE-bench](https://www.swebench.com/) — 真实仓库 Issue 的编程评测，衡量 Agent 修 bug 能力。
+- [Pydantic](https://docs.pydantic.dev/) — 基于类型注解的数据校验与序列化，FastAPI 的默认模型层。
+- [cattrs](https://catt.rs/) — attrs 与 dataclasses 的结构化/反结构化工具。
+- [marshmallow](https://marshmallow.readthedocs.io/) — 成熟的序列化与校验库，schema 显式、生态广。
+- [msgspec](https://msgspec.dev/) — 高性能序列化与校验，JSON 与 MessagePack 都支持。
+- [orjson](https://github.com/ijl/orjson) — 极快的 JSON 库，正确处理 datetime 与 numpy。
+- [jsonschema](https://python-jsonschema.readthedocs.io/) — JSON Schema 校验，配置文件与 API 契约常用。
+- [Cerberus](https://docs.python-cerberus.org/) — 轻量 schema 校验库，规则声明式、依赖少。
+- [pydantic-settings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) — 用 Pydantic 管理配置，环境变量与密钥文件都能读。
+- [typeguard](https://typeguard.readthedocs.io/) — 运行时类型检查，给函数与数据结构加断言。
+
+## 数据管道与质量
+
+批处理编排、数据质量与可重跑，偏离线链路。
+
+- [Apache Airflow](https://airflow.apache.org/) — 批处理编排的事实标准，DAG、调度与运维界面齐全。
+- [Prefect](https://www.prefect.io/) — Python 原生的数据编排，动态流程与可观测性更好。
+- [Dagster](https://dagster.io/) — 以资产为中心的数据编排，开发体验与类型系统突出。
+- [Kedro](https://kedro.org/) — 面向数据科学项目的管道框架，约定目录与可复现实验。
+- [dbt](https://docs.getdbt.com/) — SQL 转换工作流，模型、测试与文档一体化。
+- [dlt](https://dlthub.com/) — Python 数据加载库，把 API 与数据库同步进仓库。
+- [Flyte](https://flyte.org/) — Kubernetes 原生的数据与 ML 工作流编排。
+- [Luigi](https://luigi.readthedocs.io/) — 老牌批处理管道库，任务依赖与可视化简单直接。
+- [Great Expectations](https://greatexpectations.io/) — 数据质量校验框架，把期望写成可执行测试。
+- [Pandera](https://pandera.readthedocs.io/) — DataFrame 的 schema 校验，pandas 与 Polars 都能用。
+- [Soda Core](https://www.soda.io/) — 用 SodaCL 写数据质量检查，SQL 数据源覆盖广。
+- [Evidently](https://www.evidentlyai.com/) — 数据漂移与模型质量监控，报告与测试都支持。
+
+## 可视化与数据应用
+
+静态图、交互图、仪表盘与快速数据应用。
+
+- [Matplotlib](https://matplotlib.org/) — 最基础的绘图库，几乎一切 Python 图表的底座。
+- [Seaborn](https://seaborn.pydata.org/) — 统计图表高层封装，默认样式与分布图好用。
+- [Plotnine](https://plotnine.org/) — Python 版的 ggplot2，图形语法声明式绘图。
+- [Plotly](https://plotly.com/python/) — 交互式图表库，网页与 notebook 都能嵌入。
+- [Altair](https://altair-viz.github.io/) — 声明式统计可视化，基于 Vega-Lite。
+- [Bokeh](https://bokeh.org/) — 面向浏览器的交互可视化，大数据量流式更新。
+- [HoloViz Panel](https://panel.holoviz.org/) — 把 notebook 分析变成可交互的数据应用。
+- [Dash](https://dash.plotly.com/) — Plotly 的仪表盘框架，回调驱动、部署简单。
+- [Streamlit](https://streamlit.io/) — 脚本式数据应用，几行代码起一个内部工具。
+- [Gradio](https://www.gradio.app/) — 快速给模型搭 Web demo，输入输出组件齐全。
+- [Shiny for Python](https://shiny.posit.co/py/) — 响应式数据应用框架，R Shiny 的 Python 版本。
+- [PyGWalker](https://github.com/Kanaries/pygwalker) — 把 DataFrame 变成 Tableau 式拖拽分析界面。
+
+## 文件与文档处理
+
+Excel、Word、PPT、PDF 的读写、抽取与格式转换。
+
+- [openpyxl](https://openpyxl.readthedocs.io/) — 读写 xlsx/xlsm，公式、样式与图表都支持。
+- [XlsxWriter](https://xlsxwriter.readthedocs.io/) — 只写 Excel，格式、图表与条件格式能力强。
+- [python-docx](https://python-docx.readthedocs.io/) — 创建与修改 Word 文档，段落、表格与样式。
+- [python-pptx](https://python-pptx.readthedocs.io/) — 生成与编辑 PowerPoint，幻灯片与占位符可编程。
+- [pypdf](https://pypdf.readthedocs.io/) — PDF 拆分、合并、旋转与元数据操作。
+- [pdfplumber](https://github.com/jsvine/pdfplumber) — PDF 文本与表格抽取，带坐标信息。
+- [PyMuPDF](https://pymupdf.readthedocs.io/) — 高性能 PDF 渲染、解析与编辑。
+- [ReportLab](https://docs.reportlab.com/) — 程序化生成 PDF，报表、发票与排版都可控。
+- [Unstructured](https://unstructured.io/) — 把 PDF、HTML、DOCX 等拆成结构化片段，RAG 预处理常用。
+- [Docling](https://docling-project.github.io/docling/) — IBM 的文档解析工具，版面、表格与阅读顺序识别。
+- [MarkItDown](https://github.com/microsoft/markitdown) — 把 Office、PDF 等转成 Markdown，喂给 LLM 之前常用。
+
+## 科学计算
+
+数值、符号、并行与领域科学；Python 的起家地盘。
+
+- [NumPy](https://numpy.org/) — 多维数组与数值计算的基础，科学栈的共同依赖。
+- [SciPy](https://scipy.org/) — 基于 NumPy 的科学计算库，优化、信号与统计齐全。
+- [SymPy](https://www.sympy.org/) — 符号数学库，代数、微积分与公式推导。
+- [Numba](https://numba.pydata.org/) — 用 JIT 加速数值函数，@njit 一行起飞。
+- [CuPy](https://cupy.dev/) — NumPy 的 GPU 实现，接口兼容、迁移成本低。
+- [numexpr](https://github.com/pydata/numexpr) — 加速 NumPy 表达式的求值，减少临时数组。
+- [mpi4py](https://mpi4py.readthedocs.io/) — MPI 的 Python 绑定，多机并行计算。
+- [joblib](https://joblib.readthedocs.io/) — 轻量并行与模型持久化，scikit-learn 的默认搭档。
+- [Ray](https://www.ray.io/) — 分布式计算框架，任务、Actor 与 ML 训练都能扩。
+- [xarray](https://xarray.dev/) — 带标签的多维数组，气候与地球科学常用。
+- [Pint](https://pint.readthedocs.io/) — 物理单位与量纲计算，避免单位换算错误。
+- [Astropy](https://www.astropy.org/) — 天文与天体物理核心库，坐标、单位与 FITS 处理。
+- [NetworkX](https://networkx.org/) — 图与网络分析，图算法、生成器与可视化接口。
+
+## 机器学习
+
+经典模型、统计建模、调参与可解释性；不含深度学习。
+
+- [scikit-learn](https://scikit-learn.org/) — 经典机器学习的事实标准，API 统一、文档优秀。
+- [XGBoost](https://xgboost.readthedocs.io/) — 梯度提升树的高性能实现，表格数据常胜选手。
+- [LightGBM](https://lightgbm.readthedocs.io/) — 微软的梯度提升框架，训练快、内存省。
+- [CatBoost](https://catboost.ai/) — Yandex 的梯度提升库，类别特征处理省心。
+- [statsmodels](https://www.statsmodels.org/) — 统计建模与假设检验，回归、时间序列都覆盖。
+- [PyMC](https://www.pymc.io/) — 贝叶斯建模与概率编程，MCMC 与变分推断。
+- [Prophet](https://facebook.github.io/prophet/) — 可解释的时间序列预测，趋势与季节性自动拆解。
+- [Optuna](https://optuna.org/) — 超参数优化框架，剪枝与分布式搜索好用。
+- [SHAP](https://shap.readthedocs.io/) — 模型解释工具，特征贡献可视化。
+- [imbalanced-learn](https://imbalanced-learn.org/) — 类别不平衡的采样与集成方法，兼容 sklearn。
+
+## 深度学习
+
+训练框架、分布式、预训练模型与微调工具链。
+
+- [PyTorch](https://pytorch.org/) — 动态图深度学习框架，研究与工业界的主流选择。
+- [TensorFlow](https://www.tensorflow.org/) — Google 的深度学习平台，部署与生产工具链完整。
+- [JAX](https://jax.readthedocs.io/) — 函数式数值计算与自动微分，TPU 与编译优化见长。
+- [Keras](https://keras.io/) — 高层深度学习 API，可跑在 JAX、TensorFlow 与 PyTorch 上。
+- [Lightning](https://lightning.ai/) — PyTorch 的训练脚手架，把工程细节收进 Trainer。
+- [Transformers](https://huggingface.co/docs/transformers/) — 预训练模型的事实标准库，NLP、视觉与语音都覆盖。
+- [Accelerate](https://huggingface.co/docs/accelerate/) — 几行代码把 PyTorch 训练搬到多卡与混合精度。
+- [DeepSpeed](https://www.deepspeed.ai/) — 微软的大模型训练优化库，ZeRO 与推理加速。
+- [PEFT](https://huggingface.co/docs/peft/) — 参数高效微调，LoRA 等方法的统一接口。
+- [TRL](https://huggingface.co/docs/trl/) — LLM 后训练工具，SFT、DPO 与 GRPO 都有。
+- [timm](https://github.com/huggingface/pytorch-image-models) — PyTorch 视觉模型与预训练权重集合。
+- [Ultralytics](https://docs.ultralytics.com/) — YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。
+
+## 自然语言处理
+
+分词、句法、向量与经典 NLP 工具链；不含 LLM 应用。
+
+- [spaCy](https://spacy.io/) — 工业级 NLP 库，分词、实体、句法与流水线。
+- [NLTK](https://www.nltk.org/) — 教学与研究常用的 NLP 工具箱，语料与算法齐全。
+- [Gensim](https://radimrehurek.com/gensim/) — 主题建模与词向量，Word2Vec 与 LDA 的经典实现。
+- [Stanza](https://stanfordnlp.github.io/stanza/) — Stanford 的多语言 NLP 库，分词、词性与句法标注。
+- [sentence-transformers](https://sbert.net/) — 句向量与重排模型的标准库，RAG 检索常用。
+- [tokenizers](https://huggingface.co/docs/tokenizers/) — Hugging Face 的高性能分词器，训练与推理共用。
+- [jieba](https://github.com/fxsjy/jieba) — 中文分词的事实标准，简单、快、可自定义词典。
+- [HanLP](https://hanlp.hankcs.com/) — 中文 NLP 工具包，分词、NER 与依存句法覆盖全。
+- [fastText](https://fasttext.cc/) — Facebook 的文本分类与词向量库，轻量高效。
+- [pypinyin](https://github.com/mozillazg/python-pinyin) — 汉字转拼音，覆盖多音字与词组读音。
+
+## LLM 与 Agent
+
+LLM 应用、RAG、Agent 编排与结构化输出，最活跃的前沿。
+
+- [LangChain](https://www.langchain.com/) — LLM 应用编排的主流框架，模型、工具与记忆抽象齐全。
+- [LangGraph](https://www.langchain.com/langgraph) — 有状态 Agent 编排，图结构适合长流程与人工介入。
+- [LlamaIndex](https://www.llamaindex.ai/) — 面向 RAG 的数据框架，索引、检索与查询引擎。
+- [DSPy](https://dspy.ai/) — 用程序化方式优化 LLM 提示与流水线。
+- [Pydantic AI](https://ai.pydantic.dev/) — 类型安全的 Agent 框架，结构化输出与依赖注入。
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) — OpenAI 官方的多 Agent 编排 SDK，轻量、可追踪。
+- [LiteLLM](https://docs.litellm.ai/) — 多供应商 LLM 统一调用与代理层，成本与限流可统一管理。
+- [Agno](https://www.agno.com/) — 轻量多 Agent 框架，强调记忆、知识与工具集成。
+- [CrewAI](https://www.crewai.com/) — 角色化多 Agent 协作框架，任务分工与流程直观。
+- [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/overview/) — 微软的 LLM 编排 SDK，插件、记忆与规划器齐全。
+- [smolagents](https://huggingface.co/docs/smolagents/) — Hugging Face 的轻量 Agent 框架，代码即动作。
+- [Haystack](https://haystack.deepset.ai/) — 生产级 RAG 与搜索框架，组件化流水线。
+- [Instructor](https://python.useinstructor.com/) — 用 Pydantic 从 LLM 抽取结构化数据，重试与校验内置。
+- [Outlines](https://dottxt-ai.github.io/outlines/) — 约束 LLM 输出格式，保证 JSON、正则与语法合法。
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — Model Context Protocol 的官方 Python SDK，接工具与数据源。
+
+## MLOps 与推理服务
+
+实验追踪、特征、部署与高性能推理，把模型送上线。
+
+- [MLflow](https://mlflow.org/) — 实验追踪、模型注册与部署，开源 MLOps 的默认起点。
+- [Weights & Biases](https://wandb.ai/) — 实验追踪与可视化，团队协作与报告好用。
+- [DVC](https://dvc.org/) — 数据与模型版本控制，Git 之外的实验管理。
+- [ClearML](https://clear.ml/) — 实验管理、编排与模型部署一体的 MLOps 平台。
+- [Feast](https://feast.dev/) — 特征存储，训练与线上推理共用同一份特征定义。
+- [Hydra](https://hydra.cc/) — 层次化配置管理，实验参数组合与覆盖。
+- [BentoML](https://www.bentoml.com/) — 把模型打包成可部署的服务，支持多框架。
+- [vLLM](https://docs.vllm.ai/) — 高吞吐 LLM 推理引擎，PagedAttention 管理显存。
+- [SGLang](https://docs.sglang.ai/) — 高性能 LLM 服务框架，结构化输出与多模态支持。
+- [LMDeploy](https://github.com/InternLM/lmdeploy) — InternLM 的推理部署工具，量化、批处理与服务化一体。
+- [ONNX Runtime](https://onnxruntime.ai/) — 跨框架推理运行时，CPU/GPU 与多平台部署。
+- [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) — llama.cpp 的 Python 绑定，本地跑 GGUF 模型。
+
+## 自动化与云
+
+配置管理、云 SDK、容器与 K8s，运维侧的 Python。
+
+- [Ansible](https://www.ansible.com/) — 无 Agent 的配置管理与编排，Python 生态的运维标准。
+- [Fabric](https://www.fabfile.org/) — 基于 SSH 的远程执行与部署脚本库。
+- [Invoke](https://www.pyinvoke.org/) — 用 Python 写任务脚本，Makefile 的现代替代。
+- [Paramiko](https://www.paramiko.org/) — SSHv2 协议库，Fabric 与大量运维工具的底层。
+- [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html) — AWS 官方 SDK，几乎所有 AWS 服务都有客户端。
+- [Pulumi](https://www.pulumi.com/) — 用 Python 写基础设施即代码，多云资源统一编排。
+- [Docker SDK for Python](https://docker-py.readthedocs.io/) — Docker Engine API 的 Python 客户端，容器操作脚本化。
+- [Kubernetes client](https://github.com/kubernetes-client/python) — Kubernetes 官方 Python 客户端，集群操作自动化。
+- [psutil](https://github.com/giampaolo/psutil) — 系统与进程信息采集，监控脚本的基础件。
+
+## 日志与可观测
+
+结构化日志、指标、追踪与错误上报，生产三件套。
+
+- [structlog](https://www.structlog.org/) — 结构化日志库，键值字段与处理器链。
+- [loguru](https://github.com/Delgan/loguru) — 开箱即用的日志库，格式、轮转与异常栈都省心。
+- [OpenTelemetry](https://opentelemetry.io/) — 厂商中立的遥测标准，traces、metrics 与 logs 统一采集。
+- [Prometheus client](https://github.com/prometheus/client_python) — Prometheus 指标暴露，Counter/Gauge/Histogram 齐全。
+- [Sentry SDK](https://docs.sentry.io/platforms/python/) — 错误与性能监控，异常上报与堆栈聚合。
+- [Logfire](https://logfire.pydantic.dev/) — Pydantic 出品的可观测 SDK，兼容 OpenTelemetry。
+
+## 安全
+
+依赖审计、密钥、加密、鉴权与供应链安全。
+
+- [Bandit](https://bandit.readthedocs.io/) — 静态扫描 Python 代码中的常见安全问题。
+- [Semgrep](https://semgrep.dev/) — 多语言静态分析，规则可定制、CI 集成方便。
+- [pip-audit](https://pypi.org/project/pip-audit/) — 审计依赖漏洞，基于 OSV 与 PyPA 公告库。
+- [Safety](https://safetycli.com/) — 依赖漏洞扫描与许可证检查，CLI 与 CI 都可用。
+- [detect-secrets](https://github.com/Yelp/detect-secrets) — 检测代码与配置中的密钥泄漏，提交前拦截。
+- [cryptography](https://cryptography.io/) — 加密原语与证书处理，Python 安全库的地基。
+- [PyNaCl](https://pynacl.readthedocs.io/) — libsodium 的绑定，签名、加密与密钥交换。
+- [argon2-cffi](https://argon2-cffi.readthedocs.io/) — Argon2 密码哈希的主流 Python 绑定，现代密码存储常用。
+- [Authlib](https://authlib.org/) — OAuth、OIDC 与 JWT 的完整实现，服务端与客户端都覆盖。
+- [PyJWT](https://pyjwt.readthedocs.io/) — JWT 编解码的轻量实现，Authlib 之外的常用选择。
+- [python-jose](https://python-jose.readthedocs.io/) — JOSE、JWT、JWS 与 JWE 的 Python 实现。
+- [keyring](https://keyring.readthedocs.io/) — 把密钥交给系统钥匙串，避免明文存储。
+
+## 桌面与 GUI
+
+本地桌面应用：跨平台 UI、原生控件与打包交付。
+
+- [PySide6](https://doc.qt.io/qtforpython-6/) — Qt 官方 Python 绑定，LGPL 许可、控件完整。
+- [PyQt6](https://www.riverbankcomputing.com/software/pyqt/) — Qt 的成熟 Python 绑定，商业项目常见。
+- [wxPython](https://wxpython.org/) — 原生控件封装的跨平台 GUI 库。
+- [Kivy](https://kivy.org/) — 面向触控与移动端的跨平台 UI 框架。
+- [Flet](https://flet.dev/) — 用 Python 写 Flutter 风格界面，桌面与 Web 都能跑。
+- [NiceGUI](https://nicegui.io/) — 基于浏览器的 Python UI，本地与远程部署都简单。
+- [Dear PyGui](https://github.com/hoffstadt/DearPyGui) — GPU 加速的即时模式 GUI，适合工具与可视化面板。
+- [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) — 给 Tkinter 换现代外观，学习成本低。
+- [Toga](https://toga.readthedocs.io/) — BeeWare 的原生控件抽象，一套代码多平台。
+- [pywebview](https://pywebview.flowrl.com/) — 用系统 WebView 包一个 Python 桌面应用。
+- [Tkinter](https://docs.python.org/3/library/tkinter.html) — 标准库自带的 GUI 工具包，零依赖做小工具最快。
+
+## 嵌入式与硬件
+
+MicroPython、CircuitPython 与硬件外设，跑在板子上。
+
+- [MicroPython](https://micropython.org/) — 为微控制器裁剪的 Python，ESP32 与 STM32 都能跑。
+- [CircuitPython](https://circuitpython.org/) — Adafruit 维护的 MicroPython 分支，教学与硬件上手快。
+- [gpiozero](https://gpiozero.readthedocs.io/) — 树莓派 GPIO 的高层封装，传感器与电机控制简单。
+- [pyserial](https://pyserial.readthedocs.io/) — 串口通信库，跨平台访问 COM 与 USB 串口。
+- [Bleak](https://bleak.readthedocs.io/) — 跨平台 BLE 客户端，异步 API。
+- [pyusb](https://pyusb.github.io/pyusb/) — USB 设备访问库，基于 libusb。
+- [RPi.GPIO](https://pypi.org/project/RPi.GPIO/) — 树莓派 GPIO 的经典库，老项目仍在用。
+- [esptool](https://docs.espressif.com/projects/esptool/) — ESP 芯片的烧录与串口工具，MicroPython 部署常用。
+
+## 社区与学习
+
+社区、会议、通讯、课程与趋势数据，跟住生态脉搏。
+
+- [Python Software Foundation](https://www.python.org/psf/) — Python 的官方基金会，社区治理与项目资金的后盾。
+- [PyCon US](https://us.pycon.org/) — 北美 PyCon，年度社区聚会与演讲的主场。
+- [PyData](https://pydata.org/) — 数据与科学计算社区，全球本地 Meetup 与会议。
+- [Real Python](https://realpython.com/) — 高质量 Python 教程站，从入门到进阶都有。
+- [Python Morsels](https://www.pythonmorsels.com/) — 每周一个小练习，适合持续打磨语言细节。
+- [PyCoder's Weekly](https://pycoders.com/) — 每周 Python 新闻与文章精选，覆盖生态动态。
+- [Talk Python To Me](https://talkpython.fm/) — 老牌 Python 播客，访谈作者与维护者。
+- [Python Bytes](https://pythonbytes.fm/) — 每周 Python 新闻播客，短平快覆盖生态动态。
+- [Django Chat](https://djangochat.com/) — Django 社区播客，框架实践与维护者访谈。
+- [Python Weekly](https://www.pythonweekly.com/) — 每周邮件通讯，库、教程与行业新闻。
+- [Awesome Python](https://github.com/vinta/awesome-python) — 按类型整理的 Python 库清单，找库时的参考目录。
+- [Python Developers Survey](https://lp.jetbrains.com/python-developers-survey-2024/) — JetBrains 与 PSF 的年度调查结果，看生态趋势与工具采用度。
+- [PyPI Stats](https://pypistats.org/) — PyPI 包的下载量统计，判断库的采用度。
+- [pydevtools](https://pydevtools.com/) — 现代 Python 工具链手册，选型与配置的实践指南。
 
 ## 贡献
 
-发现遗漏或失效的工具，欢迎提交 PR。请按分类收录，每个工具附一句话说明它解决什么问题。提交前运行 `npm run format` 统一格式。
+发现遗漏或失效的项目，欢迎提交 PR。请按分类收录，每个项目附一句话说明它解决什么问题；提交前运行 `npm run format` 统一格式。
 
 编辑 `data/sections/` 下的 JSON 文件后运行 `npm run build` 重新生成 README，不要直接修改本文件。
 

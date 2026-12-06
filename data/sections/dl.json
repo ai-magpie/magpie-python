@@ -1,0 +1,67 @@
+{
+  "id": "dl",
+  "title": "深度学习",
+  "description": "训练框架、分布式、预训练模型与微调工具链。",
+  "items": [
+    {
+      "name": "PyTorch",
+      "url": "https://pytorch.org/",
+      "description": "动态图深度学习框架，研究与工业界的主流选择。"
+    },
+    {
+      "name": "TensorFlow",
+      "url": "https://www.tensorflow.org/",
+      "description": "Google 的深度学习平台，部署与生产工具链完整。"
+    },
+    {
+      "name": "JAX",
+      "url": "https://jax.readthedocs.io/",
+      "description": "函数式数值计算与自动微分，TPU 与编译优化见长。"
+    },
+    {
+      "name": "Keras",
+      "url": "https://keras.io/",
+      "description": "高层深度学习 API，可跑在 JAX、TensorFlow 与 PyTorch 上。"
+    },
+    {
+      "name": "Lightning",
+      "url": "https://lightning.ai/",
+      "description": "PyTorch 的训练脚手架，把工程细节收进 Trainer。"
+    },
+    {
+      "name": "Transformers",
+      "url": "https://huggingface.co/docs/transformers/",
+      "description": "预训练模型的事实标准库，NLP、视觉与语音都覆盖。"
+    },
+    {
+      "name": "Accelerate",
+      "url": "https://huggingface.co/docs/accelerate/",
+      "description": "几行代码把 PyTorch 训练搬到多卡与混合精度。"
+    },
+    {
+      "name": "DeepSpeed",
+      "url": "https://www.deepspeed.ai/",
+      "description": "微软的大模型训练优化库，ZeRO 与推理加速。"
+    },
+    {
+      "name": "PEFT",
+      "url": "https://huggingface.co/docs/peft/",
+      "description": "参数高效微调，LoRA 等方法的统一接口。"
+    },
+    {
+      "name": "TRL",
+      "url": "https://huggingface.co/docs/trl/",
+      "description": "LLM 后训练工具，SFT、DPO 与 GRPO 都有。"
+    },
+    {
+      "name": "timm",
+      "url": "https://github.com/huggingface/pytorch-image-models",
+      "description": "PyTorch 视觉模型与预训练权重集合。"
+    },
+    {
+      "name": "Ultralytics",
+      "url": "https://docs.ultralytics.com/",
+      "description": "YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。"
+    }
+  ]
+}

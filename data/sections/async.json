@@ -1,0 +1,62 @@
+{
+  "id": "async",
+  "title": "异步与服务运行",
+  "description": "事件循环、并发原语、ASGI/WSGI 服务器与 WebSocket。",
+  "items": [
+    {
+      "name": "asyncio",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "description": "标准库异步 I/O 与事件循环，整个异步生态的地基。"
+    },
+    {
+      "name": "AnyIO",
+      "url": "https://anyio.readthedocs.io/",
+      "description": "跨 asyncio 与 Trio 的异步抽象，库作者常用。"
+    },
+    {
+      "name": "Trio",
+      "url": "https://trio.readthedocs.io/",
+      "description": "结构化并发的异步库，取消与超时语义清晰。"
+    },
+    {
+      "name": "uvloop",
+      "url": "https://github.com/MagicStack/uvloop",
+      "description": "基于 libuv 的事件循环，替换 asyncio 默认实现提速。"
+    },
+    {
+      "name": "Uvicorn",
+      "url": "https://www.uvicorn.org/",
+      "description": "轻量 ASGI 服务器，FastAPI 部署的默认选择。"
+    },
+    {
+      "name": "Granian",
+      "url": "https://github.com/emmett-framework/granian",
+      "description": "Rust 写的 HTTP 服务器，支持 ASGI、WSGI 与 RSGI。"
+    },
+    {
+      "name": "Hypercorn",
+      "url": "https://hypercorn.readthedocs.io/",
+      "description": "支持 HTTP/2 与 WebSocket 的 ASGI/WSGI 服务器。"
+    },
+    {
+      "name": "Gunicorn",
+      "url": "https://gunicorn.org/",
+      "description": "老牌 WSGI 服务器，pre-fork 模型稳定。"
+    },
+    {
+      "name": "websockets",
+      "url": "https://websockets.readthedocs.io/",
+      "description": "WebSocket 服务端与客户端，API 简洁、协议正确。"
+    },
+    {
+      "name": "Channels",
+      "url": "https://channels.readthedocs.io/",
+      "description": "给 Django 加 WebSocket 与后台任务支持。"
+    },
+    {
+      "name": "gevent",
+      "url": "https://www.gevent.org/",
+      "description": "基于 greenlet 的协程网络库，老牌高并发方案。"
+    }
+  ]
+}

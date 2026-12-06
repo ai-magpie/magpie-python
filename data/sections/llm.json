@@ -1,67 +1,82 @@
 {
   "id": "llm",
-  "title": "大模型",
-  "description": "语言与多模态基座模型家族，按厂商收录官方入口，不追具体版本号。",
+  "title": "LLM 与 Agent",
+  "description": "LLM 应用、RAG、Agent 编排与结构化输出，最活跃的前沿。",
   "items": [
     {
-      "name": "OpenAI GPT",
-      "url": "https://platform.openai.com/docs/models",
-      "description": "覆盖通用对话、推理与多模态的模型家族，API 与 ChatGPT 同源。"
+      "name": "LangChain",
+      "url": "https://www.langchain.com/",
+      "description": "LLM 应用编排的主流框架，模型、工具与记忆抽象齐全。"
     },
     {
-      "name": "Anthropic Claude",
-      "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
-      "description": "长上下文与工具调用见长，在编程和长程 Agent 任务中使用广泛。"
+      "name": "LangGraph",
+      "url": "https://www.langchain.com/langgraph",
+      "description": "有状态 Agent 编排，图结构适合长流程与人工介入。"
     },
     {
-      "name": "Google Gemini",
-      "url": "https://deepmind.google/models/gemini/",
-      "description": "原生多模态模型家族，支持超长上下文与图像、音频、视频输入。"
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai/",
+      "description": "面向 RAG 的数据框架，索引、检索与查询引擎。"
     },
     {
-      "name": "Meta Llama",
-      "url": "https://www.llama.com/models/",
-      "description": "开源权重模型家族，社区微调与本地部署生态丰富。"
+      "name": "DSPy",
+      "url": "https://dspy.ai/",
+      "description": "用程序化方式优化 LLM 提示与流水线。"
     },
     {
-      "name": "Mistral",
-      "url": "https://docs.mistral.ai/models/",
-      "description": "欧洲厂商，提供开源权重与商用模型，覆盖文本、代码与多模态。"
+      "name": "Pydantic AI",
+      "url": "https://ai.pydantic.dev/",
+      "description": "类型安全的 Agent 框架，结构化输出与依赖注入。"
     },
     {
-      "name": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/",
-      "description": "开源权重模型，分 Pro 与 Flash 两档，长上下文与代码能力突出。"
+      "name": "OpenAI Agents SDK",
+      "url": "https://openai.github.io/openai-agents-python/",
+      "description": "OpenAI 官方的多 Agent 编排 SDK，轻量、可追踪。"
     },
     {
-      "name": "阿里 Qwen",
-      "url": "https://qwen.ai/",
-      "description": "多尺寸开源权重家族，兼有闭源旗舰，中英文与代码场景覆盖广。"
+      "name": "LiteLLM",
+      "url": "https://docs.litellm.ai/",
+      "description": "多供应商 LLM 统一调用与代理层，成本与限流可统一管理。"
     },
     {
-      "name": "Moonshot Kimi",
-      "url": "https://platform.moonshot.ai/docs",
-      "description": "长上下文与 Agent 能力见长，提供 API 与办公场景产品。"
+      "name": "Agno",
+      "url": "https://www.agno.com/",
+      "description": "轻量多 Agent 框架，强调记忆、知识与工具集成。"
     },
     {
-      "name": "Z.ai GLM",
-      "url": "https://docs.z.ai/",
-      "description": "智谱的 GLM 家族，以开源权重和 Agent 场景为主，提供 API 服务。"
+      "name": "CrewAI",
+      "url": "https://www.crewai.com/",
+      "description": "角色化多 Agent 协作框架，任务分工与流程直观。"
     },
     {
-      "name": "MiniMax",
-      "url": "https://platform.minimax.cn/docs/guides/models-intro",
-      "description": "文本、语音与视频多模态模型，提供面向开发者的 API。"
+      "name": "Semantic Kernel",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "description": "微软的 LLM 编排 SDK，插件、记忆与规划器齐全。"
     },
     {
-      "name": "xAI Grok",
-      "url": "https://docs.x.ai/developers/models",
-      "description": "强调实时信息与推理的模型家族，提供 API 与消费级产品。"
+      "name": "smolagents",
+      "url": "https://huggingface.co/docs/smolagents/",
+      "description": "Hugging Face 的轻量 Agent 框架，代码即动作。"
     },
     {
-      "name": "ByteDance Seed",
-      "url": "https://seed.bytedance.com/",
-      "description": "字节跳动的模型品牌，豆包系列覆盖文本、图像与视频生成。"
+      "name": "Haystack",
+      "url": "https://haystack.deepset.ai/",
+      "description": "生产级 RAG 与搜索框架，组件化流水线。"
+    },
+    {
+      "name": "Instructor",
+      "url": "https://python.useinstructor.com/",
+      "description": "用 Pydantic 从 LLM 抽取结构化数据，重试与校验内置。"
+    },
+    {
+      "name": "Outlines",
+      "url": "https://dottxt-ai.github.io/outlines/",
+      "description": "约束 LLM 输出格式，保证 JSON、正则与语法合法。"
+    },
+    {
+      "name": "MCP Python SDK",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "description": "Model Context Protocol 的官方 Python SDK，接工具与数据源。"
     }
   ]
 }

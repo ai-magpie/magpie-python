@@ -1,0 +1,57 @@
+{
+  "id": "ml",
+  "title": "机器学习",
+  "description": "经典模型、统计建模、调参与可解释性；不含深度学习。",
+  "items": [
+    {
+      "name": "scikit-learn",
+      "url": "https://scikit-learn.org/",
+      "description": "经典机器学习的事实标准，API 统一、文档优秀。"
+    },
+    {
+      "name": "XGBoost",
+      "url": "https://xgboost.readthedocs.io/",
+      "description": "梯度提升树的高性能实现，表格数据常胜选手。"
+    },
+    {
+      "name": "LightGBM",
+      "url": "https://lightgbm.readthedocs.io/",
+      "description": "微软的梯度提升框架，训练快、内存省。"
+    },
+    {
+      "name": "CatBoost",
+      "url": "https://catboost.ai/",
+      "description": "Yandex 的梯度提升库，类别特征处理省心。"
+    },
+    {
+      "name": "statsmodels",
+      "url": "https://www.statsmodels.org/",
+      "description": "统计建模与假设检验，回归、时间序列都覆盖。"
+    },
+    {
+      "name": "PyMC",
+      "url": "https://www.pymc.io/",
+      "description": "贝叶斯建模与概率编程，MCMC 与变分推断。"
+    },
+    {
+      "name": "Prophet",
+      "url": "https://facebook.github.io/prophet/",
+      "description": "可解释的时间序列预测，趋势与季节性自动拆解。"
+    },
+    {
+      "name": "Optuna",
+      "url": "https://optuna.org/",
+      "description": "超参数优化框架，剪枝与分布式搜索好用。"
+    },
+    {
+      "name": "SHAP",
+      "url": "https://shap.readthedocs.io/",
+      "description": "模型解释工具，特征贡献可视化。"
+    },
+    {
+      "name": "imbalanced-learn",
+      "url": "https://imbalanced-learn.org/",
+      "description": "类别不平衡的采样与集成方法，兼容 sklearn。"
+    }
+  ]
+}

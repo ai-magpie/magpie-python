@@ -1,0 +1,52 @@
+{
+  "id": "devops",
+  "title": "自动化与云",
+  "description": "配置管理、云 SDK、容器与 K8s，运维侧的 Python。",
+  "items": [
+    {
+      "name": "Ansible",
+      "url": "https://www.ansible.com/",
+      "description": "无 Agent 的配置管理与编排，Python 生态的运维标准。"
+    },
+    {
+      "name": "Fabric",
+      "url": "https://www.fabfile.org/",
+      "description": "基于 SSH 的远程执行与部署脚本库。"
+    },
+    {
+      "name": "Invoke",
+      "url": "https://www.pyinvoke.org/",
+      "description": "用 Python 写任务脚本，Makefile 的现代替代。"
+    },
+    {
+      "name": "Paramiko",
+      "url": "https://www.paramiko.org/",
+      "description": "SSHv2 协议库，Fabric 与大量运维工具的底层。"
+    },
+    {
+      "name": "boto3",
+      "url": "https://boto3.amazonaws.com/v1/documentation/api/latest/index.html",
+      "description": "AWS 官方 SDK，几乎所有 AWS 服务都有客户端。"
+    },
+    {
+      "name": "Pulumi",
+      "url": "https://www.pulumi.com/",
+      "description": "用 Python 写基础设施即代码，多云资源统一编排。"
+    },
+    {
+      "name": "Docker SDK for Python",
+      "url": "https://docker-py.readthedocs.io/",
+      "description": "Docker Engine API 的 Python 客户端，容器操作脚本化。"
+    },
+    {
+      "name": "Kubernetes client",
+      "url": "https://github.com/kubernetes-client/python",
+      "description": "Kubernetes 官方 Python 客户端，集群操作自动化。"
+    },
+    {
+      "name": "psutil",
+      "url": "https://github.com/giampaolo/psutil",
+      "description": "系统与进程信息采集，监控脚本的基础件。"
+    }
+  ]
+}

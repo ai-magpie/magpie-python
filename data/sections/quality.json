@@ -1,0 +1,67 @@
+{
+  "id": "quality",
+  "title": "代码质量与类型",
+  "description": "格式化、lint、类型检查与提交前钩子，统一风格与静态正确性。",
+  "items": [
+    {
+      "name": "Ruff",
+      "url": "https://docs.astral.sh/ruff/",
+      "description": "Rust 写的极速 linter 与格式化器，逐步替代 Flake8、isort 与 Black。"
+    },
+    {
+      "name": "Black",
+      "url": "https://black.readthedocs.io/",
+      "description": "不妥协的格式化器，风格统一、争议最少。"
+    },
+    {
+      "name": "isort",
+      "url": "https://pycqa.github.io/isort/",
+      "description": "导入排序工具，与 Black 配合良好。"
+    },
+    {
+      "name": "mypy",
+      "url": "https://mypy-lang.org/",
+      "description": "静态类型检查器，PEP 484 类型系统的参考实现。"
+    },
+    {
+      "name": "Pyright",
+      "url": "https://github.com/microsoft/pyright",
+      "description": "微软的类型检查器，VS Code/Pylance 的底层引擎。"
+    },
+    {
+      "name": "basedpyright",
+      "url": "https://docs.basedpyright.com/",
+      "description": "Pyright 的社区增强版，更严格的默认检查与规则。"
+    },
+    {
+      "name": "ty",
+      "url": "https://docs.astral.sh/ty/",
+      "description": "Astral 的新一代类型检查器，速度优先、仍在快速迭代。"
+    },
+    {
+      "name": "Pylint",
+      "url": "https://pylint.readthedocs.io/",
+      "description": "老牌 lint 工具，规则全、可定制性强。"
+    },
+    {
+      "name": "Flake8",
+      "url": "https://flake8.pycqa.org/",
+      "description": "pycodestyle 与 pyflakes 的组合，轻量 lint 的经典选择。"
+    },
+    {
+      "name": "pre-commit",
+      "url": "https://pre-commit.com/",
+      "description": "Git 提交前钩子框架，把格式化与检查固化进流程。"
+    },
+    {
+      "name": "pyupgrade",
+      "url": "https://github.com/asottile/pyupgrade",
+      "description": "自动把代码升级到新版本语法，清理过时写法。"
+    },
+    {
+      "name": "deptry",
+      "url": "https://deptry.com/",
+      "description": "检查项目里未使用、缺失或传递依赖，依赖卫生工具。"
+    }
+  ]
+}

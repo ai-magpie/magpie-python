@@ -1,0 +1,62 @@
+{
+  "id": "database",
+  "title": "数据库与 ORM",
+  "description": "ORM、迁移与驱动；关系型、文档型、KV 与列式都在这。",
+  "items": [
+    {
+      "name": "SQLAlchemy",
+      "url": "https://www.sqlalchemy.org/",
+      "description": "Python 最成熟的关系型 ORM 与 SQL 工具包。"
+    },
+    {
+      "name": "Django ORM",
+      "url": "https://docs.djangoproject.com/en/stable/topics/db/",
+      "description": "Django 自带的 ORM，与 Admin、迁移深度集成。"
+    },
+    {
+      "name": "SQLModel",
+      "url": "https://sqlmodel.tiangolo.com/",
+      "description": "SQLAlchemy 与 Pydantic 的结合，模型即校验。"
+    },
+    {
+      "name": "Peewee",
+      "url": "https://docs.peewee-orm.com/",
+      "description": "轻量 ORM，API 简单、学习成本低。"
+    },
+    {
+      "name": "Tortoise ORM",
+      "url": "https://tortoise.github.io/",
+      "description": "原生异步 ORM，适合 asyncio 服务。"
+    },
+    {
+      "name": "Alembic",
+      "url": "https://alembic.sqlalchemy.org/",
+      "description": "SQLAlchemy 的数据库迁移工具，版本化 schema 变更。"
+    },
+    {
+      "name": "psycopg",
+      "url": "https://www.psycopg.org/",
+      "description": "PostgreSQL 的现代驱动，支持同步与异步。"
+    },
+    {
+      "name": "asyncpg",
+      "url": "https://magicstack.github.io/asyncpg/",
+      "description": "高性能异步 PostgreSQL 驱动，绕过 libpq。"
+    },
+    {
+      "name": "PyMongo",
+      "url": "https://pymongo.readthedocs.io/",
+      "description": "MongoDB 官方 Python 驱动，同步与异步 API 都有。"
+    },
+    {
+      "name": "redis-py",
+      "url": "https://redis-py.readthedocs.io/",
+      "description": "Redis 官方 Python 客户端，集群与管道支持完整。"
+    },
+    {
+      "name": "ClickHouse Connect",
+      "url": "https://clickhouse.com/docs/integrations/python",
+      "description": "ClickHouse 官方 Python 驱动，批量写入与查询。"
+    }
+  ]
+}

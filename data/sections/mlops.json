@@ -1,0 +1,67 @@
+{
+  "id": "mlops",
+  "title": "MLOps 与推理服务",
+  "description": "实验追踪、特征、部署与高性能推理，把模型送上线。",
+  "items": [
+    {
+      "name": "MLflow",
+      "url": "https://mlflow.org/",
+      "description": "实验追踪、模型注册与部署，开源 MLOps 的默认起点。"
+    },
+    {
+      "name": "Weights & Biases",
+      "url": "https://wandb.ai/",
+      "description": "实验追踪与可视化，团队协作与报告好用。"
+    },
+    {
+      "name": "DVC",
+      "url": "https://dvc.org/",
+      "description": "数据与模型版本控制，Git 之外的实验管理。"
+    },
+    {
+      "name": "ClearML",
+      "url": "https://clear.ml/",
+      "description": "实验管理、编排与模型部署一体的 MLOps 平台。"
+    },
+    {
+      "name": "Feast",
+      "url": "https://feast.dev/",
+      "description": "特征存储，训练与线上推理共用同一份特征定义。"
+    },
+    {
+      "name": "Hydra",
+      "url": "https://hydra.cc/",
+      "description": "层次化配置管理，实验参数组合与覆盖。"
+    },
+    {
+      "name": "BentoML",
+      "url": "https://www.bentoml.com/",
+      "description": "把模型打包成可部署的服务，支持多框架。"
+    },
+    {
+      "name": "vLLM",
+      "url": "https://docs.vllm.ai/",
+      "description": "高吞吐 LLM 推理引擎，PagedAttention 管理显存。"
+    },
+    {
+      "name": "SGLang",
+      "url": "https://docs.sglang.ai/",
+      "description": "高性能 LLM 服务框架，结构化输出与多模态支持。"
+    },
+    {
+      "name": "LMDeploy",
+      "url": "https://github.com/InternLM/lmdeploy",
+      "description": "InternLM 的推理部署工具，量化、批处理与服务化一体。"
+    },
+    {
+      "name": "ONNX Runtime",
+      "url": "https://onnxruntime.ai/",
+      "description": "跨框架推理运行时，CPU/GPU 与多平台部署。"
+    },
+    {
+      "name": "llama-cpp-python",
+      "url": "https://github.com/abetlen/llama-cpp-python",
+      "description": "llama.cpp 的 Python 绑定，本地跑 GGUF 模型。"
+    }
+  ]
+}

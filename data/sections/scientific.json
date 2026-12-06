@@ -1,0 +1,72 @@
+{
+  "id": "scientific",
+  "title": "科学计算",
+  "description": "数值、符号、并行与领域科学；Python 的起家地盘。",
+  "items": [
+    {
+      "name": "NumPy",
+      "url": "https://numpy.org/",
+      "description": "多维数组与数值计算的基础，科学栈的共同依赖。"
+    },
+    {
+      "name": "SciPy",
+      "url": "https://scipy.org/",
+      "description": "基于 NumPy 的科学计算库，优化、信号与统计齐全。"
+    },
+    {
+      "name": "SymPy",
+      "url": "https://www.sympy.org/",
+      "description": "符号数学库，代数、微积分与公式推导。"
+    },
+    {
+      "name": "Numba",
+      "url": "https://numba.pydata.org/",
+      "description": "用 JIT 加速数值函数，@njit 一行起飞。"
+    },
+    {
+      "name": "CuPy",
+      "url": "https://cupy.dev/",
+      "description": "NumPy 的 GPU 实现，接口兼容、迁移成本低。"
+    },
+    {
+      "name": "numexpr",
+      "url": "https://github.com/pydata/numexpr",
+      "description": "加速 NumPy 表达式的求值，减少临时数组。"
+    },
+    {
+      "name": "mpi4py",
+      "url": "https://mpi4py.readthedocs.io/",
+      "description": "MPI 的 Python 绑定，多机并行计算。"
+    },
+    {
+      "name": "joblib",
+      "url": "https://joblib.readthedocs.io/",
+      "description": "轻量并行与模型持久化，scikit-learn 的默认搭档。"
+    },
+    {
+      "name": "Ray",
+      "url": "https://www.ray.io/",
+      "description": "分布式计算框架，任务、Actor 与 ML 训练都能扩。"
+    },
+    {
+      "name": "xarray",
+      "url": "https://xarray.dev/",
+      "description": "带标签的多维数组，气候与地球科学常用。"
+    },
+    {
+      "name": "Pint",
+      "url": "https://pint.readthedocs.io/",
+      "description": "物理单位与量纲计算，避免单位换算错误。"
+    },
+    {
+      "name": "Astropy",
+      "url": "https://www.astropy.org/",
+      "description": "天文与天体物理核心库，坐标、单位与 FITS 处理。"
+    },
+    {
+      "name": "NetworkX",
+      "url": "https://networkx.org/",
+      "description": "图与网络分析，图算法、生成器与可视化接口。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "security",
+  "title": "安全",
+  "description": "依赖审计、密钥、加密、鉴权与供应链安全。",
+  "items": [
+    {
+      "name": "Bandit",
+      "url": "https://bandit.readthedocs.io/",
+      "description": "静态扫描 Python 代码中的常见安全问题。"
+    },
+    {
+      "name": "Semgrep",
+      "url": "https://semgrep.dev/",
+      "description": "多语言静态分析，规则可定制、CI 集成方便。"
+    },
+    {
+      "name": "pip-audit",
+      "url": "https://pypi.org/project/pip-audit/",
+      "description": "审计依赖漏洞，基于 OSV 与 PyPA 公告库。"
+    },
+    {
+      "name": "Safety",
+      "url": "https://safetycli.com/",
+      "description": "依赖漏洞扫描与许可证检查，CLI 与 CI 都可用。"
+    },
+    {
+      "name": "detect-secrets",
+      "url": "https://github.com/Yelp/detect-secrets",
+      "description": "检测代码与配置中的密钥泄漏，提交前拦截。"
+    },
+    {
+      "name": "cryptography",
+      "url": "https://cryptography.io/",
+      "description": "加密原语与证书处理，Python 安全库的地基。"
+    },
+    {
+      "name": "PyNaCl",
+      "url": "https://pynacl.readthedocs.io/",
+      "description": "libsodium 的绑定，签名、加密与密钥交换。"
+    },
+    {
+      "name": "argon2-cffi",
+      "url": "https://argon2-cffi.readthedocs.io/",
+      "description": "Argon2 密码哈希的主流 Python 绑定，现代密码存储常用。"
+    },
+    {
+      "name": "Authlib",
+      "url": "https://authlib.org/",
+      "description": "OAuth、OIDC 与 JWT 的完整实现，服务端与客户端都覆盖。"
+    },
+    {
+      "name": "PyJWT",
+      "url": "https://pyjwt.readthedocs.io/",
+      "description": "JWT 编解码的轻量实现，Authlib 之外的常用选择。"
+    },
+    {
+      "name": "python-jose",
+      "url": "https://python-jose.readthedocs.io/",
+      "description": "JOSE、JWT、JWS 与 JWE 的 Python 实现。"
+    },
+    {
+      "name": "keyring",
+      "url": "https://keyring.readthedocs.io/",
+      "description": "把密钥交给系统钥匙串，避免明文存储。"
+    }
+  ]
+}

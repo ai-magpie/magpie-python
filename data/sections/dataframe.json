@@ -1,0 +1,52 @@
+{
+  "id": "dataframe",
+  "title": "数据处理与计算",
+  "description": "表格数据的读、算、拼：单机、多引擎与分布式。",
+  "items": [
+    {
+      "name": "pandas",
+      "url": "https://pandas.pydata.org/",
+      "description": "DataFrame 的事实标准，读写、清洗与聚合生态最全。"
+    },
+    {
+      "name": "Polars",
+      "url": "https://pola.rs/",
+      "description": "Rust 写的列式 DataFrame，惰性执行与多核性能突出。"
+    },
+    {
+      "name": "DuckDB",
+      "url": "https://duckdb.org/",
+      "description": "进程内分析型数据库，直接对 Parquet/CSV 跑 SQL。"
+    },
+    {
+      "name": "PyArrow",
+      "url": "https://arrow.apache.org/docs/python/",
+      "description": "Arrow 内存格式的 Python 绑定，跨引擎零拷贝交换。"
+    },
+    {
+      "name": "Dask",
+      "url": "https://www.dask.org/",
+      "description": "并行计算与分布式 DataFrame，按 pandas 接口扩展。"
+    },
+    {
+      "name": "PySpark",
+      "url": "https://spark.apache.org/docs/latest/api/python/",
+      "description": "Spark 的 Python API，大规模批处理与 SQL 分析。"
+    },
+    {
+      "name": "Modin",
+      "url": "https://modin.readthedocs.io/",
+      "description": "用并行后端加速 pandas，接口基本不变。"
+    },
+    {
+      "name": "Ibis",
+      "url": "https://ibis-project.org/",
+      "description": "统一的多后端 DataFrame API，一份代码跑多种 SQL 引擎。"
+    },
+    {
+      "name": "cuDF",
+      "url": "https://docs.rapids.ai/api/cudf/stable/",
+      "description": "GPU 加速的 DataFrame，pandas 接口、RAPIDS 生态。"
+    }
+  ]
+}

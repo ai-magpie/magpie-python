@@ -1,0 +1,62 @@
+{
+  "id": "files",
+  "title": "文件与文档处理",
+  "description": "Excel、Word、PPT、PDF 的读写、抽取与格式转换。",
+  "items": [
+    {
+      "name": "openpyxl",
+      "url": "https://openpyxl.readthedocs.io/",
+      "description": "读写 xlsx/xlsm，公式、样式与图表都支持。"
+    },
+    {
+      "name": "XlsxWriter",
+      "url": "https://xlsxwriter.readthedocs.io/",
+      "description": "只写 Excel，格式、图表与条件格式能力强。"
+    },
+    {
+      "name": "python-docx",
+      "url": "https://python-docx.readthedocs.io/",
+      "description": "创建与修改 Word 文档，段落、表格与样式。"
+    },
+    {
+      "name": "python-pptx",
+      "url": "https://python-pptx.readthedocs.io/",
+      "description": "生成与编辑 PowerPoint，幻灯片与占位符可编程。"
+    },
+    {
+      "name": "pypdf",
+      "url": "https://pypdf.readthedocs.io/",
+      "description": "PDF 拆分、合并、旋转与元数据操作。"
+    },
+    {
+      "name": "pdfplumber",
+      "url": "https://github.com/jsvine/pdfplumber",
+      "description": "PDF 文本与表格抽取，带坐标信息。"
+    },
+    {
+      "name": "PyMuPDF",
+      "url": "https://pymupdf.readthedocs.io/",
+      "description": "高性能 PDF 渲染、解析与编辑。"
+    },
+    {
+      "name": "ReportLab",
+      "url": "https://docs.reportlab.com/",
+      "description": "程序化生成 PDF，报表、发票与排版都可控。"
+    },
+    {
+      "name": "Unstructured",
+      "url": "https://unstructured.io/",
+      "description": "把 PDF、HTML、DOCX 等拆成结构化片段，RAG 预处理常用。"
+    },
+    {
+      "name": "Docling",
+      "url": "https://docling-project.github.io/docling/",
+      "description": "IBM 的文档解析工具，版面、表格与阅读顺序识别。"
+    },
+    {
+      "name": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "把 Office、PDF 等转成 Markdown，喂给 LLM 之前常用。"
+    }
+  ]
+}

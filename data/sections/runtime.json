@@ -1,0 +1,52 @@
+{
+  "id": "runtime",
+  "title": "语言与运行时",
+  "description": "版本、解释器与执行环境；从 CPython 到 PyPy、Pyodide，不含打包。",
+  "items": [
+    {
+      "name": "Python.org",
+      "url": "https://www.python.org/",
+      "description": "Python 语言官网，文档、下载与版本发布信息的第一入口。"
+    },
+    {
+      "name": "PEP Index",
+      "url": "https://peps.python.org/",
+      "description": "Python 增强提案索引，语言特性与标准化流程都在这里。"
+    },
+    {
+      "name": "CPython",
+      "url": "https://github.com/python/cpython",
+      "description": "官方解释器源码仓库，语言行为与实现的最终依据。"
+    },
+    {
+      "name": "PyPy",
+      "url": "https://www.pypy.org/",
+      "description": "带 JIT 的 Python 实现，纯 Python 长任务通常更快。"
+    },
+    {
+      "name": "GraalPy",
+      "url": "https://www.graalvm.org/python/",
+      "description": "GraalVM 上的 Python 实现，可与 JVM 生态直接互操作。"
+    },
+    {
+      "name": "RustPython",
+      "url": "https://rustpython.github.io/",
+      "description": "Rust 编写的 Python 解释器，面向嵌入与 WASM 场景。"
+    },
+    {
+      "name": "Pyodide",
+      "url": "https://pyodide.org/",
+      "description": "编译到 WebAssembly 的 Python，浏览器里直接跑科学计算栈。"
+    },
+    {
+      "name": "PyScript",
+      "url": "https://pyscript.net/",
+      "description": "在 HTML 里运行 Python，底层可用 Pyodide 或 MicroPython。"
+    },
+    {
+      "name": "Python 版本支持矩阵",
+      "url": "https://endoflife.date/python",
+      "description": "各 Python 版本的发布与支持截止时间，选型前先看这张表。"
+    }
+  ]
+}

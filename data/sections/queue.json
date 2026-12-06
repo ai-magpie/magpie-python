@@ -1,0 +1,62 @@
+{
+  "id": "queue",
+  "title": "任务队列与消息",
+  "description": "后台任务、定时调度、持久化工作流与消息队列。",
+  "items": [
+    {
+      "name": "Celery",
+      "url": "https://docs.celeryq.dev/",
+      "description": "成熟的分布式任务队列，重试、路由与定时任务齐全。"
+    },
+    {
+      "name": "RQ",
+      "url": "https://python-rq.org/",
+      "description": "基于 Redis 的轻量任务队列，上手快、概念少。"
+    },
+    {
+      "name": "Dramatiq",
+      "url": "https://dramatiq.io/",
+      "description": "带重试与中间件的任务队列，API 简洁。"
+    },
+    {
+      "name": "Huey",
+      "url": "https://huey.readthedocs.io/",
+      "description": "轻量任务队列，支持 Redis 与 SQLite。"
+    },
+    {
+      "name": "arq",
+      "url": "https://arq-docs.helpmanual.io/",
+      "description": "基于 asyncio 与 Redis 的任务队列，适合异步服务。"
+    },
+    {
+      "name": "Taskiq",
+      "url": "https://taskiq-python.github.io/",
+      "description": "异步任务队列，支持多种 broker 与依赖注入。"
+    },
+    {
+      "name": "APScheduler",
+      "url": "https://apscheduler.readthedocs.io/",
+      "description": "进程内定时任务调度，cron 与间隔触发都支持。"
+    },
+    {
+      "name": "Temporal Python SDK",
+      "url": "https://docs.temporal.io/develop/python",
+      "description": "持久化工作流引擎的 Python SDK，长流程可靠执行。"
+    },
+    {
+      "name": "confluent-kafka",
+      "url": "https://docs.confluent.io/platform/current/clients/confluent-kafka-python/html/index.html",
+      "description": "Kafka 的高性能 Python 客户端，基于 librdkafka。"
+    },
+    {
+      "name": "aio-pika",
+      "url": "https://aio-pika.readthedocs.io/",
+      "description": "asyncio 版 RabbitMQ 客户端，AMQP 语义完整。"
+    },
+    {
+      "name": "paho-mqtt",
+      "url": "https://eclipse.dev/paho/index.php?page=clients/python/index.php",
+      "description": "MQTT 客户端，IoT 与轻量消息场景常用。"
+    }
+  ]
+}

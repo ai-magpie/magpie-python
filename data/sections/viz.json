@@ -1,0 +1,67 @@
+{
+  "id": "viz",
+  "title": "可视化与数据应用",
+  "description": "静态图、交互图、仪表盘与快速数据应用。",
+  "items": [
+    {
+      "name": "Matplotlib",
+      "url": "https://matplotlib.org/",
+      "description": "最基础的绘图库，几乎一切 Python 图表的底座。"
+    },
+    {
+      "name": "Seaborn",
+      "url": "https://seaborn.pydata.org/",
+      "description": "统计图表高层封装，默认样式与分布图好用。"
+    },
+    {
+      "name": "Plotnine",
+      "url": "https://plotnine.org/",
+      "description": "Python 版的 ggplot2，图形语法声明式绘图。"
+    },
+    {
+      "name": "Plotly",
+      "url": "https://plotly.com/python/",
+      "description": "交互式图表库，网页与 notebook 都能嵌入。"
+    },
+    {
+      "name": "Altair",
+      "url": "https://altair-viz.github.io/",
+      "description": "声明式统计可视化，基于 Vega-Lite。"
+    },
+    {
+      "name": "Bokeh",
+      "url": "https://bokeh.org/",
+      "description": "面向浏览器的交互可视化，大数据量流式更新。"
+    },
+    {
+      "name": "HoloViz Panel",
+      "url": "https://panel.holoviz.org/",
+      "description": "把 notebook 分析变成可交互的数据应用。"
+    },
+    {
+      "name": "Dash",
+      "url": "https://dash.plotly.com/",
+      "description": "Plotly 的仪表盘框架，回调驱动、部署简单。"
+    },
+    {
+      "name": "Streamlit",
+      "url": "https://streamlit.io/",
+      "description": "脚本式数据应用，几行代码起一个内部工具。"
+    },
+    {
+      "name": "Gradio",
+      "url": "https://www.gradio.app/",
+      "description": "快速给模型搭 Web demo，输入输出组件齐全。"
+    },
+    {
+      "name": "Shiny for Python",
+      "url": "https://shiny.posit.co/py/",
+      "description": "响应式数据应用框架，R Shiny 的 Python 版本。"
+    },
+    {
+      "name": "PyGWalker",
+      "url": "https://github.com/Kanaries/pygwalker",
+      "description": "把 DataFrame 变成 Tableau 式拖拽分析界面。"
+    }
+  ]
+}

@@ -12,8 +12,8 @@ body:
     id: entry
     attributes:
       label: 条目名称
-      description: 清单里显示的名称，例如「Claude Code」。
-      placeholder: Claude Code
+      description: 清单里显示的名称，例如「uv」。
+      placeholder: uv
     validations:
       required: true
 

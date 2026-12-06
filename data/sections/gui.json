@@ -1,0 +1,62 @@
+{
+  "id": "gui",
+  "title": "桌面与 GUI",
+  "description": "本地桌面应用：跨平台 UI、原生控件与打包交付。",
+  "items": [
+    {
+      "name": "PySide6",
+      "url": "https://doc.qt.io/qtforpython-6/",
+      "description": "Qt 官方 Python 绑定，LGPL 许可、控件完整。"
+    },
+    {
+      "name": "PyQt6",
+      "url": "https://www.riverbankcomputing.com/software/pyqt/",
+      "description": "Qt 的成熟 Python 绑定，商业项目常见。"
+    },
+    {
+      "name": "wxPython",
+      "url": "https://wxpython.org/",
+      "description": "原生控件封装的跨平台 GUI 库。"
+    },
+    {
+      "name": "Kivy",
+      "url": "https://kivy.org/",
+      "description": "面向触控与移动端的跨平台 UI 框架。"
+    },
+    {
+      "name": "Flet",
+      "url": "https://flet.dev/",
+      "description": "用 Python 写 Flutter 风格界面，桌面与 Web 都能跑。"
+    },
+    {
+      "name": "NiceGUI",
+      "url": "https://nicegui.io/",
+      "description": "基于浏览器的 Python UI，本地与远程部署都简单。"
+    },
+    {
+      "name": "Dear PyGui",
+      "url": "https://github.com/hoffstadt/DearPyGui",
+      "description": "GPU 加速的即时模式 GUI，适合工具与可视化面板。"
+    },
+    {
+      "name": "CustomTkinter",
+      "url": "https://github.com/TomSchimansky/CustomTkinter",
+      "description": "给 Tkinter 换现代外观，学习成本低。"
+    },
+    {
+      "name": "Toga",
+      "url": "https://toga.readthedocs.io/",
+      "description": "BeeWare 的原生控件抽象，一套代码多平台。"
+    },
+    {
+      "name": "pywebview",
+      "url": "https://pywebview.flowrl.com/",
+      "description": "用系统 WebView 包一个 Python 桌面应用。"
+    },
+    {
+      "name": "Tkinter",
+      "url": "https://docs.python.org/3/library/tkinter.html",
+      "description": "标准库自带的 GUI 工具包，零依赖做小工具最快。"
+    }
+  ]
+}

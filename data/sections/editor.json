@@ -1,0 +1,52 @@
+{
+  "id": "editor",
+  "title": "编辑器与笔记本",
+  "description": "写代码与交互探索：IDE、补全、notebook 与 REPL。",
+  "items": [
+    {
+      "name": "Visual Studio Code",
+      "url": "https://code.visualstudio.com/",
+      "description": "微软的免费编辑器，Python 扩展与 Pylance 补全体验成熟。"
+    },
+    {
+      "name": "Pylance",
+      "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance",
+      "description": "VS Code 的 Python 语言服务，类型推断与补全速度快。"
+    },
+    {
+      "name": "PyCharm",
+      "url": "https://www.jetbrains.com/pycharm/",
+      "description": "JetBrains 的 Python IDE，重构、调试与数据库工具完整。"
+    },
+    {
+      "name": "Jupyter",
+      "url": "https://jupyter.org/",
+      "description": "交互式计算环境，Notebook 与 Lab 是数据探索的默认入口。"
+    },
+    {
+      "name": "marimo",
+      "url": "https://marimo.io/",
+      "description": "响应式 Python notebook，文件可版本控制、可当应用部署。"
+    },
+    {
+      "name": "IPython",
+      "url": "https://ipython.org/",
+      "description": "增强的交互式解释器，补全、历史与魔法命令。"
+    },
+    {
+      "name": "Spyder",
+      "url": "https://www.spyder-ide.org/",
+      "description": "面向科学计算的 IDE，变量浏览器与绘图面板顺手。"
+    },
+    {
+      "name": "Thonny",
+      "url": "https://thonny.org/",
+      "description": "面向初学者与教学的轻量 IDE，内置调试与变量查看。"
+    },
+    {
+      "name": "Zed",
+      "url": "https://zed.dev/",
+      "description": "Rust 写的高性能编辑器，通过 LSP 支持 Python 补全与诊断。"
+    }
+  ]
+}

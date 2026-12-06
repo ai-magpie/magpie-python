@@ -1,0 +1,62 @@
+{
+  "id": "crawler",
+  "title": "网络与爬虫",
+  "description": "HTTP 客户端、HTML 解析、抓取框架与正文抽取。",
+  "items": [
+    {
+      "name": "requests",
+      "url": "https://requests.readthedocs.io/",
+      "description": "最常用的同步 HTTP 客户端，API 直观、生态最大。"
+    },
+    {
+      "name": "HTTPX",
+      "url": "https://www.python-httpx.org/",
+      "description": "支持同步与异步的现代 HTTP 客户端，HTTP/2 可用。"
+    },
+    {
+      "name": "aiohttp",
+      "url": "https://docs.aiohttp.org/",
+      "description": "异步 HTTP 客户端与服务端，高并发抓取常用。"
+    },
+    {
+      "name": "urllib3",
+      "url": "https://urllib3.readthedocs.io/",
+      "description": "底层 HTTP 库，连接池与重试机制成熟。"
+    },
+    {
+      "name": "Scrapy",
+      "url": "https://scrapy.org/",
+      "description": "爬虫框架，调度、去重、管道与中间件齐全。"
+    },
+    {
+      "name": "Beautiful Soup",
+      "url": "https://www.crummy.com/software/BeautifulSoup/",
+      "description": "HTML/XML 解析库，容错强、上手快。"
+    },
+    {
+      "name": "lxml",
+      "url": "https://lxml.de/",
+      "description": "高性能 XML/HTML 解析，XPath 与 CSS 选择器都支持。"
+    },
+    {
+      "name": "parsel",
+      "url": "https://parsel.readthedocs.io/",
+      "description": "Scrapy 的 HTML/XML 选择器，XPath 与 CSS 都支持。"
+    },
+    {
+      "name": "selectolax",
+      "url": "https://github.com/rushter/selectolax",
+      "description": "基于 Lexbor 的高速 HTML 解析器，适合大文档。"
+    },
+    {
+      "name": "curl_cffi",
+      "url": "https://github.com/lexiforest/curl_cffi",
+      "description": "带浏览器 TLS 指纹的 HTTP 客户端，反爬场景常用。"
+    },
+    {
+      "name": "trafilatura",
+      "url": "https://trafilatura.readthedocs.io/",
+      "description": "网页正文抽取，自动去掉导航与广告。"
+    }
+  ]
+}

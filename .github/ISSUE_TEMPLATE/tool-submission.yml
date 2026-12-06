@@ -1,21 +1,21 @@
-name: 提交工具
-description: 推荐一个值得收录的 AI 工具，维护者会据此在 data/sections/ 里加一条
-title: "[工具] "
+name: 提交项目
+description: 推荐一个值得收录的 Python 项目，维护者会据此在 data/sections/ 里加一条
+title: "[项目] "
 labels: ["submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        提交前请先在[站点](https://ai-magpie.github.io/magpie/)的搜索框里查一下，避免重复。
+        提交前请先在[站点](https://ai-magpie.github.io/magpie-python/)的搜索框里查一下，避免重复。
 
         收录标准：官方入口、https 链接可访问、能用一句话说清用途（不超过 160 字）。维护者会把这条 issue 转成 `data/sections/<分类>.json` 里的一个条目。
 
   - type: input
     id: name
     attributes:
-      label: 工具名称
+      label: 项目名称
       description: 用官方名称，不要加营销修饰，不超过 60 个字符。
-      placeholder: Claude Code
+      placeholder: uv
     validations:
       required: true
 
@@ -35,23 +35,38 @@ body:
       description: 选一个最贴切的；不确定就选最后一项。
       options:
         # BEGIN GENERATED: sections（由 scripts/build.ts 从 data/sections.json 生成，勿手改）
-        - "大模型（llm）"
-        - "视频生成模型（video-models）"
-        - "图像生成模型（image-models）"
-        - "语音与音乐（audio-models）"
-        - "3D 与数字人（3d-models）"
-        - "模型平台（model-platforms）"
-        - "本地模型与推理（local-inference）"
-        - "编程 Agent（coding-agents）"
-        - "AI 编辑器（ai-ide）"
-        - "Agent 开发框架（agent-frameworks）"
-        - "Agent Skills（skills）"
-        - "MCP 生态（mcp）"
-        - "AI 搜索（ai-search）"
-        - "知识库与 RAG（knowledge-base）"
-        - "办公与通用 Agent（productivity）"
-        - "学习资源（learning）"
-        - "模型目录与榜单（model-catalogs）"
+        - "语言核心与通用库（corelib）"
+        - "语言与运行时（runtime）"
+        - "包与环境（packaging）"
+        - "构建与分发（build）"
+        - "编辑器与笔记本（editor）"
+        - "代码质量与类型（quality）"
+        - "测试与浏览器自动化（testing）"
+        - "调试与性能（debugging）"
+        - "文档与知识（docs）"
+        - "命令行与终端（cli）"
+        - "Web 与 API（web）"
+        - "异步与服务运行（async）"
+        - "任务队列与消息（queue）"
+        - "网络与爬虫（crawler）"
+        - "数据处理与计算（dataframe）"
+        - "数据库与 ORM（database）"
+        - "校验与序列化（validation）"
+        - "数据管道与质量（pipeline）"
+        - "可视化与数据应用（viz）"
+        - "文件与文档处理（files）"
+        - "科学计算（scientific）"
+        - "机器学习（ml）"
+        - "深度学习（dl）"
+        - "自然语言处理（nlp）"
+        - "LLM 与 Agent（llm）"
+        - "MLOps 与推理服务（mlops）"
+        - "自动化与云（devops）"
+        - "日志与可观测（observability）"
+        - "安全（security）"
+        - "桌面与 GUI（gui）"
+        - "嵌入式与硬件（embedded）"
+        - "社区与学习（community）"
         # END GENERATED: sections
         - 不确定，请维护者判断
     validations:
@@ -80,7 +95,7 @@ body:
     attributes:
       label: 提交前确认
       options:
-        - label: 我已确认这个工具还没有出现在清单里
+        - label: 我已确认这个项目还没有出现在清单里
           required: true
         - label: 链接可公开访问，且指向官方入口
           required: true

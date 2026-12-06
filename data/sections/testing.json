@@ -1,0 +1,87 @@
+{
+  "id": "testing",
+  "title": "测试与浏览器自动化",
+  "description": "单元、属性、端到端与压测；覆盖从函数到页面的验证。",
+  "items": [
+    {
+      "name": "pytest",
+      "url": "https://pytest.org/",
+      "description": "事实标准的测试框架，fixture 与插件生态最完整。"
+    },
+    {
+      "name": "Hypothesis",
+      "url": "https://hypothesis.readthedocs.io/",
+      "description": "基于属性的测试，自动生成边界数据找反例。"
+    },
+    {
+      "name": "coverage.py",
+      "url": "https://coverage.readthedocs.io/",
+      "description": "覆盖率统计工具，行覆盖与分支覆盖都支持。"
+    },
+    {
+      "name": "pytest-cov",
+      "url": "https://pytest-cov.readthedocs.io/",
+      "description": "pytest 的覆盖率插件，与 coverage.py 无缝集成。"
+    },
+    {
+      "name": "tox",
+      "url": "https://tox.wiki/",
+      "description": "多环境测试编排，验证不同 Python 与依赖组合。"
+    },
+    {
+      "name": "nox",
+      "url": "https://nox.thea.codes/",
+      "description": "用 Python 写测试会话，比 tox 更灵活。"
+    },
+    {
+      "name": "pytest-xdist",
+      "url": "https://pytest-xdist.readthedocs.io/",
+      "description": "pytest 的并行执行插件，多核跑测试显著提速。"
+    },
+    {
+      "name": "pytest-asyncio",
+      "url": "https://pytest-asyncio.readthedocs.io/",
+      "description": "pytest 的 asyncio 支持，异步 fixture 与测试用例。"
+    },
+    {
+      "name": "pytest-benchmark",
+      "url": "https://pytest-benchmark.readthedocs.io/",
+      "description": "pytest 的基准测试插件，统计耗时与抖动。"
+    },
+    {
+      "name": "Playwright",
+      "url": "https://playwright.dev/python/",
+      "description": "浏览器端到端测试，自动等待与多浏览器覆盖。"
+    },
+    {
+      "name": "Selenium",
+      "url": "https://www.selenium.dev/",
+      "description": "浏览器自动化老牌标准，网格与多语言生态成熟。"
+    },
+    {
+      "name": "Robot Framework",
+      "url": "https://robotframework.org/",
+      "description": "关键字驱动的验收测试框架，适合业务与 QA 协作。"
+    },
+    {
+      "name": "Testcontainers",
+      "url": "https://testcontainers-python.readthedocs.io/",
+      "description": "测试里临时起容器，集成测试依赖真实服务。"
+    },
+    {
+      "name": "schemathesis",
+      "url": "https://schemathesis.readthedocs.io/",
+      "description": "基于 OpenAPI 的自动化 API 测试，自动生成边界请求。"
+    },
+    {
+      "name": "Locust",
+      "url": "https://locust.io/",
+      "description": "用 Python 写压测场景，分布式压测与实时报告。"
+    },
+    {
+      "name": "mutmut",
+      "url": "https://mutmut.readthedocs.io/",
+      "description": "变异测试工具，用改动代码检验测试是否真的有效。"
+    }
+  ]
+}

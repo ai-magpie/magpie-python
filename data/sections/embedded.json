@@ -1,0 +1,47 @@
+{
+  "id": "embedded",
+  "title": "嵌入式与硬件",
+  "description": "MicroPython、CircuitPython 与硬件外设，跑在板子上。",
+  "items": [
+    {
+      "name": "MicroPython",
+      "url": "https://micropython.org/",
+      "description": "为微控制器裁剪的 Python，ESP32 与 STM32 都能跑。"
+    },
+    {
+      "name": "CircuitPython",
+      "url": "https://circuitpython.org/",
+      "description": "Adafruit 维护的 MicroPython 分支，教学与硬件上手快。"
+    },
+    {
+      "name": "gpiozero",
+      "url": "https://gpiozero.readthedocs.io/",
+      "description": "树莓派 GPIO 的高层封装，传感器与电机控制简单。"
+    },
+    {
+      "name": "pyserial",
+      "url": "https://pyserial.readthedocs.io/",
+      "description": "串口通信库，跨平台访问 COM 与 USB 串口。"
+    },
+    {
+      "name": "Bleak",
+      "url": "https://bleak.readthedocs.io/",
+      "description": "跨平台 BLE 客户端，异步 API。"
+    },
+    {
+      "name": "pyusb",
+      "url": "https://pyusb.github.io/pyusb/",
+      "description": "USB 设备访问库，基于 libusb。"
+    },
+    {
+      "name": "RPi.GPIO",
+      "url": "https://pypi.org/project/RPi.GPIO/",
+      "description": "树莓派 GPIO 的经典库，老项目仍在用。"
+    },
+    {
+      "name": "esptool",
+      "url": "https://docs.espressif.com/projects/esptool/",
+      "description": "ESP 芯片的烧录与串口工具，MicroPython 部署常用。"
+    }
+  ]
+}
