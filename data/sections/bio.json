@@ -1,0 +1,67 @@
+{
+  "id": "bio",
+  "title": "生物信息",
+  "description": "序列、结构、组学与单细胞分析，生命科学的 Python 栈。",
+  "items": [
+    {
+      "name": "Biopython",
+      "url": "https://biopython.org/",
+      "description": "序列、结构、比对与 PubMed 访问，生物信息的基础库。"
+    },
+    {
+      "name": "PySAM",
+      "url": "https://pysam.readthedocs.io/",
+      "description": "SAM/BAM/CRAM 文件读写，测序数据处理常用。"
+    },
+    {
+      "name": "pyfaidx",
+      "url": "https://github.com/mdshw5/pyfaidx",
+      "description": "FASTA 索引与随机访问，大基因组文件读取快。"
+    },
+    {
+      "name": "scikit-bio",
+      "url": "https://scikit.bio/",
+      "description": "生物信息学的算法与数据结构，序列与多样性分析。"
+    },
+    {
+      "name": "Scanpy",
+      "url": "https://scanpy.readthedocs.io/",
+      "description": "单细胞 RNA 测序分析，预处理、聚类与可视化。"
+    },
+    {
+      "name": "AnnData",
+      "url": "https://anndata.readthedocs.io/",
+      "description": "单细胞数据的标准容器，X/obs/var 结构清晰。"
+    },
+    {
+      "name": "Biotite",
+      "url": "https://www.biotite-python.org/",
+      "description": "分子结构与序列分析，生物信息学的现代工具包。"
+    },
+    {
+      "name": "MDAnalysis",
+      "url": "https://www.mdanalysis.org/",
+      "description": "分子动力学轨迹分析，蛋白与膜体系常用。"
+    },
+    {
+      "name": "RDKit",
+      "url": "https://www.rdkit.org/",
+      "description": "化学信息学工具包，分子描述符、指纹与子结构检索。"
+    },
+    {
+      "name": "DeepChem",
+      "url": "https://deepchem.io/",
+      "description": "面向药物发现的深度学习库，分子性质预测。"
+    },
+    {
+      "name": "PyMOL",
+      "url": "https://pymol.org/",
+      "description": "分子可视化与结构分析，脚本化渲染常用。"
+    },
+    {
+      "name": "Snakemake",
+      "url": "https://snakemake.readthedocs.io/",
+      "description": "生信流水线编排，规则式工作流与集群调度。"
+    }
+  ]
+}

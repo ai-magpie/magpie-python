@@ -1,0 +1,72 @@
+{
+  "id": "quant",
+  "title": "量化金融",
+  "description": "行情、回测、组合与衍生品定价，金融数据的 Python 工具。",
+  "items": [
+    {
+      "name": "backtrader",
+      "url": "https://www.backtrader.com/",
+      "description": "老牌回测框架，策略、指标与经纪商接口齐全。"
+    },
+    {
+      "name": "backtesting.py",
+      "url": "https://kernc.github.io/backtesting.py/",
+      "description": "轻量回测框架，单文件策略与交互式结果图。"
+    },
+    {
+      "name": "vectorbt",
+      "url": "https://vectorbt.dev/",
+      "description": "向量化回测与参数扫描，大批量策略实验快。"
+    },
+    {
+      "name": "zipline-reloaded",
+      "url": "https://zipline.ml4trading.io/",
+      "description": "Zipline 的维护分支，事件驱动回测与因子研究。"
+    },
+    {
+      "name": "QuantLib",
+      "url": "https://www.quantlib.org/",
+      "description": "衍生品定价与风险模型，量化金融的参考库。"
+    },
+    {
+      "name": "ccxt",
+      "url": "https://ccxt.com/",
+      "description": "统一加密货币交易所 API，行情与交易对接。"
+    },
+    {
+      "name": "yfinance",
+      "url": "https://ranaroussi.github.io/yfinance/",
+      "description": "Yahoo Finance 行情下载，快速取日线与基本面。"
+    },
+    {
+      "name": "pandas-ta-classic",
+      "url": "https://xgboosted.github.io/pandas-ta-classic/",
+      "description": "pandas 技术指标库的社区维护版，内置 200 多个指标。"
+    },
+    {
+      "name": "TA-Lib",
+      "url": "https://ta-lib.org/",
+      "description": "技术分析指标的 C 库绑定，计算速度快。"
+    },
+    {
+      "name": "PyPortfolioOpt",
+      "url": "https://pyportfolioopt.readthedocs.io/",
+      "description": "组合优化，均值方差、风险平价与 Black-Litterman。"
+    },
+    {
+      "name": "riskfolio-lib",
+      "url": "https://riskfolio-lib.readthedocs.io/",
+      "description": "风险与组合优化库，CVaR、层次风险平价等模型。"
+    },
+    {
+      "name": "arch",
+      "url": "https://arch.readthedocs.io/",
+      "description": "金融时间序列的 ARCH/GARCH 模型与波动率分析。"
+    },
+    {
+      "name": "QuantStats",
+      "url": "https://github.com/ranaroussi/quantstats",
+      "description": "策略绩效报告，收益、回撤与风险指标一键出图。"
+    }
+  ]
+}

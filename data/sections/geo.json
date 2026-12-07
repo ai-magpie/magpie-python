@@ -1,0 +1,67 @@
+{
+  "id": "geo",
+  "title": "地理空间",
+  "description": "矢量、栅格、投影与地图可视化，处理地理数据的 Python 栈。",
+  "items": [
+    {
+      "name": "GeoPandas",
+      "url": "https://geopandas.org/",
+      "description": "在 pandas 上扩展地理数据类型与空间操作。"
+    },
+    {
+      "name": "Shapely",
+      "url": "https://shapely.readthedocs.io/",
+      "description": "平面几何对象与谓词运算，空间分析的基础库。"
+    },
+    {
+      "name": "rasterio",
+      "url": "https://rasterio.readthedocs.io/",
+      "description": "栅格数据的读写与重投影，GeoTIFF 处理常用。"
+    },
+    {
+      "name": "Fiona",
+      "url": "https://fiona.readthedocs.io/",
+      "description": "矢量数据格式的读写，GeoJSON 与 Shapefile 都支持。"
+    },
+    {
+      "name": "pyproj",
+      "url": "https://pyproj4.github.io/pyproj/stable/",
+      "description": "坐标参考系与投影转换，PROJ 的 Python 接口。"
+    },
+    {
+      "name": "rioxarray",
+      "url": "https://github.com/corteva/rioxarray",
+      "description": "xarray 的栅格扩展，带地理坐标的多维数组。"
+    },
+    {
+      "name": "OSMnx",
+      "url": "https://osmnx.readthedocs.io/",
+      "description": "下载与分析 OpenStreetMap 路网，城市网络研究常用。"
+    },
+    {
+      "name": "Folium",
+      "url": "https://python-visualization.github.io/folium/",
+      "description": "用 Leaflet 做交互地图，notebook 里直接出图。"
+    },
+    {
+      "name": "Cartopy",
+      "url": "https://scitools.org.uk/cartopy/docs/latest/",
+      "description": "地图投影与地理特征绘制，Matplotlib 的地图扩展。"
+    },
+    {
+      "name": "contextily",
+      "url": "https://contextily.readthedocs.io/",
+      "description": "给静态地图加底图，Web 瓦片直接铺到 Matplotlib。"
+    },
+    {
+      "name": "geopy",
+      "url": "https://geopy.readthedocs.io/",
+      "description": "地理编码与距离计算，Nominatim 等服务的客户端。"
+    },
+    {
+      "name": "MovingPandas",
+      "url": "https://movingpandas.org/",
+      "description": "轨迹数据的清洗、分段与移动分析。"
+    }
+  ]
+}

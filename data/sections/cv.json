@@ -1,0 +1,67 @@
+{
+  "id": "cv",
+  "title": "计算机视觉",
+  "description": "图像处理、检测分割、OCR 与视觉工具链，不含训练框架。",
+  "items": [
+    {
+      "name": "OpenCV",
+      "url": "https://opencv.org/",
+      "description": "计算机视觉基础库，图像处理、检测与视频分析。"
+    },
+    {
+      "name": "Pillow",
+      "url": "https://python-pillow.org/",
+      "description": "图像读写与基础处理，Python 图像栈的通用底座。"
+    },
+    {
+      "name": "scikit-image",
+      "url": "https://scikit-image.org/",
+      "description": "面向科学图像的算法库，分割、滤波与形态学。"
+    },
+    {
+      "name": "Albumentations",
+      "url": "https://albumentations.ai/",
+      "description": "视觉数据增强，检测与分割任务的标注同步变换。"
+    },
+    {
+      "name": "Kornia",
+      "url": "https://kornia.github.io/",
+      "description": "基于 PyTorch 的可微视觉算子，训练管线内直接用。"
+    },
+    {
+      "name": "Ultralytics",
+      "url": "https://docs.ultralytics.com/",
+      "description": "YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。"
+    },
+    {
+      "name": "Detectron2",
+      "url": "https://detectron2.readthedocs.io/",
+      "description": "Facebook 的检测与分割框架，模型库与训练流程完整。"
+    },
+    {
+      "name": "EasyOCR",
+      "url": "https://github.com/JaidedAI/EasyOCR",
+      "description": "开箱即用的 OCR，支持 80 多种语言。"
+    },
+    {
+      "name": "PaddleOCR",
+      "url": "https://www.paddleocr.ai/",
+      "description": "飞桨的 OCR 与文档解析工具，中文场景常用。"
+    },
+    {
+      "name": "Supervision",
+      "url": "https://supervision.roboflow.com/",
+      "description": "检测与分割结果的标注和追踪工具，可视化省事。"
+    },
+    {
+      "name": "FiftyOne",
+      "url": "https://docs.voxel51.com/",
+      "description": "视觉数据集管理与模型分析，bad case 排查常用。"
+    },
+    {
+      "name": "Wand",
+      "url": "https://docs.wand-py.org/",
+      "description": "ImageMagick 的 Python 绑定，批量图像转换与处理。"
+    }
+  ]
+}
