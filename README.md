@@ -6,9 +6,9 @@
 
 **[在线浏览](https://ai-magpie.github.io/magpie-python/)**
 
-从语言运行时、包管理与工程化，到 Web、数据、AI 与交付：按研发链路整理 Python 生态，每个项目一句话说清用途。
+从语言运行时、包管理与工程化，到 Web、数据、AI、视觉、地理、量化、生信与交付：按研发链路整理 Python 生态，每个项目一句话说清用途。
 
-收录 358 个项目 · 数据更新 2026-12-06
+收录 429 个项目 · 数据更新 2026-12-07
 
 ## 目录
 
@@ -28,13 +28,18 @@
 - [网络与爬虫](#网络与爬虫)
 - [数据处理与计算](#数据处理与计算)
 - [数据库与 ORM](#数据库与-orm)
+- [搜索与检索](#搜索与检索)
 - [校验与序列化](#校验与序列化)
 - [数据管道与质量](#数据管道与质量)
 - [可视化与数据应用](#可视化与数据应用)
 - [文件与文档处理](#文件与文档处理)
+- [地理空间](#地理空间)
 - [科学计算](#科学计算)
+- [生物信息](#生物信息)
 - [机器学习](#机器学习)
+- [量化金融](#量化金融)
 - [深度学习](#深度学习)
+- [计算机视觉](#计算机视觉)
 - [自然语言处理](#自然语言处理)
 - [LLM 与 Agent](#llm-与-agent)
 - [MLOps 与推理服务](#mlops-与推理服务)
@@ -42,6 +47,7 @@
 - [日志与可观测](#日志与可观测)
 - [安全](#安全)
 - [桌面与 GUI](#桌面与-gui)
+- [图形与多媒体](#图形与多媒体)
 - [嵌入式与硬件](#嵌入式与硬件)
 - [社区与学习](#社区与学习)
 
@@ -307,6 +313,22 @@ ORM、迁移与驱动；关系型、文档型、KV 与列式都在这。
 - [redis-py](https://redis-py.readthedocs.io/) — Redis 官方 Python 客户端，集群与管道支持完整。
 - [ClickHouse Connect](https://clickhouse.com/docs/integrations/python) — ClickHouse 官方 Python 驱动，批量写入与查询。
 
+## 搜索与检索
+
+全文与向量检索：搜索引擎客户端、嵌入式索引与向量库。
+
+- [Elasticsearch Python client](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/index.html) — Elasticsearch 官方客户端，查询、聚合与索引管理。
+- [OpenSearch Python client](https://opensearch.org/docs/latest/clients/python-low-level/) — OpenSearch 官方低层客户端，兼容 Elasticsearch API。
+- [Meilisearch Python](https://github.com/meilisearch/meilisearch-python) — Meilisearch 官方客户端，轻量全文搜索接入。
+- [Typesense Python](https://typesense.org/docs/latest/api/) — Typesense 官方客户端，即时搜索与向量检索。
+- [Whoosh](https://whoosh.readthedocs.io/) — 纯 Python 全文索引库，嵌入式搜索、无需外部服务。
+- [tantivy-py](https://github.com/quickwit-oss/tantivy-py) — Tantivy 的 Python 绑定，Rust 实现的高性能全文索引。
+- [Qdrant client](https://github.com/qdrant/qdrant-client) — Qdrant 官方客户端，向量相似度检索与过滤。
+- [Chroma](https://docs.trychroma.com/) — 嵌入式向量数据库，RAG 原型与本地检索常用。
+- [LanceDB](https://lancedb.github.io/lancedb/) — 面向多模态数据的嵌入式向量库，底层用 Lance 列式存储。
+- [txtai](https://github.com/neuml/txtai) — 把向量索引、检索与工作流打包的嵌入式搜索框架。
+- [pyvespa](https://docs.vespa.ai/en/pyvespa/pyvespa.html) — Vespa 的 Python 客户端，搜索与排序服务可编程。
+
 ## 校验与序列化
 
 入参校验、数据模型、序列化与配置解析，守住边界。
@@ -371,6 +393,23 @@ Excel、Word、PPT、PDF 的读写、抽取与格式转换。
 - [Docling](https://docling-project.github.io/docling/) — IBM 的文档解析工具，版面、表格与阅读顺序识别。
 - [MarkItDown](https://github.com/microsoft/markitdown) — 把 Office、PDF 等转成 Markdown，喂给 LLM 之前常用。
 
+## 地理空间
+
+矢量、栅格、投影与地图可视化，处理地理数据的 Python 栈。
+
+- [GeoPandas](https://geopandas.org/) — 在 pandas 上扩展地理数据类型与空间操作。
+- [Shapely](https://shapely.readthedocs.io/) — 平面几何对象与谓词运算，空间分析的基础库。
+- [rasterio](https://rasterio.readthedocs.io/) — 栅格数据的读写与重投影，GeoTIFF 处理常用。
+- [Fiona](https://fiona.readthedocs.io/) — 矢量数据格式的读写，GeoJSON 与 Shapefile 都支持。
+- [pyproj](https://pyproj4.github.io/pyproj/stable/) — 坐标参考系与投影转换，PROJ 的 Python 接口。
+- [rioxarray](https://github.com/corteva/rioxarray) — xarray 的栅格扩展，带地理坐标的多维数组。
+- [OSMnx](https://osmnx.readthedocs.io/) — 下载与分析 OpenStreetMap 路网，城市网络研究常用。
+- [Folium](https://python-visualization.github.io/folium/) — 用 Leaflet 做交互地图，notebook 里直接出图。
+- [Cartopy](https://scitools.org.uk/cartopy/docs/latest/) — 地图投影与地理特征绘制，Matplotlib 的地图扩展。
+- [contextily](https://contextily.readthedocs.io/) — 给静态地图加底图，Web 瓦片直接铺到 Matplotlib。
+- [geopy](https://geopy.readthedocs.io/) — 地理编码与距离计算，Nominatim 等服务的客户端。
+- [MovingPandas](https://movingpandas.org/) — 轨迹数据的清洗、分段与移动分析。
+
 ## 科学计算
 
 数值、符号、并行与领域科学；Python 的起家地盘。
@@ -389,6 +428,23 @@ Excel、Word、PPT、PDF 的读写、抽取与格式转换。
 - [Astropy](https://www.astropy.org/) — 天文与天体物理核心库，坐标、单位与 FITS 处理。
 - [NetworkX](https://networkx.org/) — 图与网络分析，图算法、生成器与可视化接口。
 
+## 生物信息
+
+序列、结构、组学与单细胞分析，生命科学的 Python 栈。
+
+- [Biopython](https://biopython.org/) — 序列、结构、比对与 PubMed 访问，生物信息的基础库。
+- [PySAM](https://pysam.readthedocs.io/) — SAM/BAM/CRAM 文件读写，测序数据处理常用。
+- [pyfaidx](https://github.com/mdshw5/pyfaidx) — FASTA 索引与随机访问，大基因组文件读取快。
+- [scikit-bio](https://scikit.bio/) — 生物信息学的算法与数据结构，序列与多样性分析。
+- [Scanpy](https://scanpy.readthedocs.io/) — 单细胞 RNA 测序分析，预处理、聚类与可视化。
+- [AnnData](https://anndata.readthedocs.io/) — 单细胞数据的标准容器，X/obs/var 结构清晰。
+- [Biotite](https://www.biotite-python.org/) — 分子结构与序列分析，生物信息学的现代工具包。
+- [MDAnalysis](https://www.mdanalysis.org/) — 分子动力学轨迹分析，蛋白与膜体系常用。
+- [RDKit](https://www.rdkit.org/) — 化学信息学工具包，分子描述符、指纹与子结构检索。
+- [DeepChem](https://deepchem.io/) — 面向药物发现的深度学习库，分子性质预测。
+- [PyMOL](https://pymol.org/) — 分子可视化与结构分析，脚本化渲染常用。
+- [Snakemake](https://snakemake.readthedocs.io/) — 生信流水线编排，规则式工作流与集群调度。
+
 ## 机器学习
 
 经典模型、统计建模、调参与可解释性；不含深度学习。
@@ -403,6 +459,24 @@ Excel、Word、PPT、PDF 的读写、抽取与格式转换。
 - [Optuna](https://optuna.org/) — 超参数优化框架，剪枝与分布式搜索好用。
 - [SHAP](https://shap.readthedocs.io/) — 模型解释工具，特征贡献可视化。
 - [imbalanced-learn](https://imbalanced-learn.org/) — 类别不平衡的采样与集成方法，兼容 sklearn。
+
+## 量化金融
+
+行情、回测、组合与衍生品定价，金融数据的 Python 工具。
+
+- [backtrader](https://www.backtrader.com/) — 老牌回测框架，策略、指标与经纪商接口齐全。
+- [backtesting.py](https://kernc.github.io/backtesting.py/) — 轻量回测框架，单文件策略与交互式结果图。
+- [vectorbt](https://vectorbt.dev/) — 向量化回测与参数扫描，大批量策略实验快。
+- [zipline-reloaded](https://zipline.ml4trading.io/) — Zipline 的维护分支，事件驱动回测与因子研究。
+- [QuantLib](https://www.quantlib.org/) — 衍生品定价与风险模型，量化金融的参考库。
+- [ccxt](https://ccxt.com/) — 统一加密货币交易所 API，行情与交易对接。
+- [yfinance](https://ranaroussi.github.io/yfinance/) — Yahoo Finance 行情下载，快速取日线与基本面。
+- [pandas-ta-classic](https://xgboosted.github.io/pandas-ta-classic/) — pandas 技术指标库的社区维护版，内置 200 多个指标。
+- [TA-Lib](https://ta-lib.org/) — 技术分析指标的 C 库绑定，计算速度快。
+- [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) — 组合优化，均值方差、风险平价与 Black-Litterman。
+- [riskfolio-lib](https://riskfolio-lib.readthedocs.io/) — 风险与组合优化库，CVaR、层次风险平价等模型。
+- [arch](https://arch.readthedocs.io/) — 金融时间序列的 ARCH/GARCH 模型与波动率分析。
+- [QuantStats](https://github.com/ranaroussi/quantstats) — 策略绩效报告，收益、回撤与风险指标一键出图。
 
 ## 深度学习
 
@@ -419,7 +493,23 @@ Excel、Word、PPT、PDF 的读写、抽取与格式转换。
 - [PEFT](https://huggingface.co/docs/peft/) — 参数高效微调，LoRA 等方法的统一接口。
 - [TRL](https://huggingface.co/docs/trl/) — LLM 后训练工具，SFT、DPO 与 GRPO 都有。
 - [timm](https://github.com/huggingface/pytorch-image-models) — PyTorch 视觉模型与预训练权重集合。
+
+## 计算机视觉
+
+图像处理、检测分割、OCR 与视觉工具链，不含训练框架。
+
+- [OpenCV](https://opencv.org/) — 计算机视觉基础库，图像处理、检测与视频分析。
+- [Pillow](https://python-pillow.org/) — 图像读写与基础处理，Python 图像栈的通用底座。
+- [scikit-image](https://scikit-image.org/) — 面向科学图像的算法库，分割、滤波与形态学。
+- [Albumentations](https://albumentations.ai/) — 视觉数据增强，检测与分割任务的标注同步变换。
+- [Kornia](https://kornia.github.io/) — 基于 PyTorch 的可微视觉算子，训练管线内直接用。
 - [Ultralytics](https://docs.ultralytics.com/) — YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。
+- [Detectron2](https://detectron2.readthedocs.io/) — Facebook 的检测与分割框架，模型库与训练流程完整。
+- [EasyOCR](https://github.com/JaidedAI/EasyOCR) — 开箱即用的 OCR，支持 80 多种语言。
+- [PaddleOCR](https://www.paddleocr.ai/) — 飞桨的 OCR 与文档解析工具，中文场景常用。
+- [Supervision](https://supervision.roboflow.com/) — 检测与分割结果的标注和追踪工具，可视化省事。
+- [FiftyOne](https://docs.voxel51.com/) — 视觉数据集管理与模型分析，bad case 排查常用。
+- [Wand](https://docs.wand-py.org/) — ImageMagick 的 Python 绑定，批量图像转换与处理。
 
 ## 自然语言处理
 
@@ -530,6 +620,23 @@ LLM 应用、RAG、Agent 编排与结构化输出，最活跃的前沿。
 - [Toga](https://toga.readthedocs.io/) — BeeWare 的原生控件抽象，一套代码多平台。
 - [pywebview](https://pywebview.flowrl.com/) — 用系统 WebView 包一个 Python 桌面应用。
 - [Tkinter](https://docs.python.org/3/library/tkinter.html) — 标准库自带的 GUI 工具包，零依赖做小工具最快。
+
+## 图形与多媒体
+
+2D/3D 图形、游戏引擎、动画与音视频处理。
+
+- [pygame-ce](https://pyga.me/) — pygame 的社区维护版，2D 游戏与多媒体原型。
+- [Panda3D](https://www.panda3d.org/) — 迪士尼开源的 3D 引擎，Python 脚本直接驱动。
+- [moderngl](https://moderngl.readthedocs.io/) — 现代 OpenGL 的 Python 封装，GPU 渲染与计算。
+- [Arcade](https://api.arcade.academy/) — 面向教学的 2D 游戏框架，API 简单、上手快。
+- [Manim](https://www.manim.community/) — 程序化数学动画，3Blue1Brown 视频的引擎。
+- [MoviePy](https://zulko.github.io/moviepy/) — 脚本化视频剪辑，剪切、拼接与特效。
+- [PyAV](https://pyav.org/) — FFmpeg 的 Python 绑定，音视频编解码与帧处理。
+- [pydub](https://github.com/jiaaro/pydub) — 高层音频处理，切片、拼接与格式转换。
+- [librosa](https://librosa.org/) — 音频与音乐分析，特征提取与节奏检测。
+- [PyOpenGL](https://pyopengl.sourceforge.net/) — OpenGL 的 Python 绑定，底层图形编程。
+- [Ren'Py](https://www.renpy.org/) — 视觉小说引擎，剧本、立绘与分支叙事。
+- [pyglet](https://pyglet.readthedocs.io/) — 跨平台窗口与多媒体库，轻量游戏与可视化。
 
 ## 嵌入式与硬件
 

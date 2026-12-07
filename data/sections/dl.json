@@ -57,11 +57,6 @@
       "name": "timm",
       "url": "https://github.com/huggingface/pytorch-image-models",
       "description": "PyTorch 视觉模型与预训练权重集合。"
-    },
-    {
-      "name": "Ultralytics",
-      "url": "https://docs.ultralytics.com/",
-      "description": "YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。"
     }
   ]
 }

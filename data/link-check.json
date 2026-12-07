@@ -16,6 +16,18 @@
     {
       "host": "www.pythonweekly.com",
       "reason": "反爬限流，浏览器可正常访问"
+    },
+    {
+      "host": "opencv.org",
+      "reason": "对脚本返回 403，浏览器可正常访问"
+    },
+    {
+      "host": "api.arcade.academy",
+      "reason": "对脚本返回 429 限流，浏览器可正常访问"
+    },
+    {
+      "host": "pyopengl.sourceforge.net",
+      "reason": "对脚本返回 403，浏览器可正常访问"
     }
   ]
 }

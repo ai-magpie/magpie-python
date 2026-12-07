@@ -1,0 +1,62 @@
+{
+  "id": "search",
+  "title": "搜索与检索",
+  "description": "全文与向量检索：搜索引擎客户端、嵌入式索引与向量库。",
+  "items": [
+    {
+      "name": "Elasticsearch Python client",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/index.html",
+      "description": "Elasticsearch 官方客户端，查询、聚合与索引管理。"
+    },
+    {
+      "name": "OpenSearch Python client",
+      "url": "https://opensearch.org/docs/latest/clients/python-low-level/",
+      "description": "OpenSearch 官方低层客户端，兼容 Elasticsearch API。"
+    },
+    {
+      "name": "Meilisearch Python",
+      "url": "https://github.com/meilisearch/meilisearch-python",
+      "description": "Meilisearch 官方客户端，轻量全文搜索接入。"
+    },
+    {
+      "name": "Typesense Python",
+      "url": "https://typesense.org/docs/latest/api/",
+      "description": "Typesense 官方客户端，即时搜索与向量检索。"
+    },
+    {
+      "name": "Whoosh",
+      "url": "https://whoosh.readthedocs.io/",
+      "description": "纯 Python 全文索引库，嵌入式搜索、无需外部服务。"
+    },
+    {
+      "name": "tantivy-py",
+      "url": "https://github.com/quickwit-oss/tantivy-py",
+      "description": "Tantivy 的 Python 绑定，Rust 实现的高性能全文索引。"
+    },
+    {
+      "name": "Qdrant client",
+      "url": "https://github.com/qdrant/qdrant-client",
+      "description": "Qdrant 官方客户端，向量相似度检索与过滤。"
+    },
+    {
+      "name": "Chroma",
+      "url": "https://docs.trychroma.com/",
+      "description": "嵌入式向量数据库，RAG 原型与本地检索常用。"
+    },
+    {
+      "name": "LanceDB",
+      "url": "https://lancedb.github.io/lancedb/",
+      "description": "面向多模态数据的嵌入式向量库，底层用 Lance 列式存储。"
+    },
+    {
+      "name": "txtai",
+      "url": "https://github.com/neuml/txtai",
+      "description": "把向量索引、检索与工作流打包的嵌入式搜索框架。"
+    },
+    {
+      "name": "pyvespa",
+      "url": "https://docs.vespa.ai/en/pyvespa/pyvespa.html",
+      "description": "Vespa 的 Python 客户端，搜索与排序服务可编程。"
+    }
+  ]
+}

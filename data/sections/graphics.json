@@ -1,0 +1,67 @@
+{
+  "id": "graphics",
+  "title": "图形与多媒体",
+  "description": "2D/3D 图形、游戏引擎、动画与音视频处理。",
+  "items": [
+    {
+      "name": "pygame-ce",
+      "url": "https://pyga.me/",
+      "description": "pygame 的社区维护版，2D 游戏与多媒体原型。"
+    },
+    {
+      "name": "Panda3D",
+      "url": "https://www.panda3d.org/",
+      "description": "迪士尼开源的 3D 引擎，Python 脚本直接驱动。"
+    },
+    {
+      "name": "moderngl",
+      "url": "https://moderngl.readthedocs.io/",
+      "description": "现代 OpenGL 的 Python 封装，GPU 渲染与计算。"
+    },
+    {
+      "name": "Arcade",
+      "url": "https://api.arcade.academy/",
+      "description": "面向教学的 2D 游戏框架，API 简单、上手快。"
+    },
+    {
+      "name": "Manim",
+      "url": "https://www.manim.community/",
+      "description": "程序化数学动画，3Blue1Brown 视频的引擎。"
+    },
+    {
+      "name": "MoviePy",
+      "url": "https://zulko.github.io/moviepy/",
+      "description": "脚本化视频剪辑，剪切、拼接与特效。"
+    },
+    {
+      "name": "PyAV",
+      "url": "https://pyav.org/",
+      "description": "FFmpeg 的 Python 绑定，音视频编解码与帧处理。"
+    },
+    {
+      "name": "pydub",
+      "url": "https://github.com/jiaaro/pydub",
+      "description": "高层音频处理，切片、拼接与格式转换。"
+    },
+    {
+      "name": "librosa",
+      "url": "https://librosa.org/",
+      "description": "音频与音乐分析，特征提取与节奏检测。"
+    },
+    {
+      "name": "PyOpenGL",
+      "url": "https://pyopengl.sourceforge.net/",
+      "description": "OpenGL 的 Python 绑定，底层图形编程。"
+    },
+    {
+      "name": "Ren'Py",
+      "url": "https://www.renpy.org/",
+      "description": "视觉小说引擎，剧本、立绘与分支叙事。"
+    },
+    {
+      "name": "pyglet",
+      "url": "https://pyglet.readthedocs.io/",
+      "description": "跨平台窗口与多媒体库，轻量游戏与可视化。"
+    }
+  ]
+}
