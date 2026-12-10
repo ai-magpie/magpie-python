@@ -24,6 +24,31 @@
       "description": "pytest 的覆盖率插件，与 coverage.py 无缝集成。"
     },
     {
+      "name": "pytest-mock",
+      "url": "https://pytest-mock.readthedocs.io/",
+      "description": "pytest 的 mock 封装，用 fixture 管理打桩与断言。"
+    },
+    {
+      "name": "responses",
+      "url": "https://pypi.org/project/responses/",
+      "description": "requests 的 HTTP 模拟库，测试里替换真实请求。"
+    },
+    {
+      "name": "Faker",
+      "url": "https://faker.readthedocs.io/",
+      "description": "生成测试用假数据，姓名、地址与时间等字段可本地化。"
+    },
+    {
+      "name": "factory-boy",
+      "url": "https://factoryboy.readthedocs.io/",
+      "description": "测试对象工厂，声明式构造模型与关联数据。"
+    },
+    {
+      "name": "freezegun",
+      "url": "https://github.com/spulec/freezegun",
+      "description": "冻结时间，稳定测试日期、超时与调度逻辑。"
+    },
+    {
       "name": "tox",
       "url": "https://tox.wiki/",
       "description": "多环境测试编排，验证不同 Python 与依赖组合。"

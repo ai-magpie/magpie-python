@@ -34,6 +34,16 @@
       "description": "Tantivy 的 Python 绑定，Rust 实现的高性能全文索引。"
     },
     {
+      "name": "rank-bm25",
+      "url": "https://pypi.org/project/rank-bm25/",
+      "description": "轻量 BM25 实现，纯 Python 的关键词检索基线。"
+    },
+    {
+      "name": "FAISS",
+      "url": "https://faiss.ai/",
+      "description": "Facebook 的向量相似度检索库，CPU/GPU 索引齐全。"
+    },
+    {
       "name": "Qdrant client",
       "url": "https://github.com/qdrant/qdrant-client",
       "description": "Qdrant 官方客户端，向量相似度检索与过滤。"
@@ -47,6 +57,21 @@
       "name": "LanceDB",
       "url": "https://lancedb.github.io/lancedb/",
       "description": "面向多模态数据的嵌入式向量库，底层用 Lance 列式存储。"
+    },
+    {
+      "name": "pymilvus",
+      "url": "https://pypi.org/project/pymilvus/",
+      "description": "Milvus 官方客户端，集群化向量检索与标量过滤。"
+    },
+    {
+      "name": "Weaviate client",
+      "url": "https://weaviate.io/developers/weaviate/client-libraries/python",
+      "description": "Weaviate 官方 Python 客户端，向量与混合检索。"
+    },
+    {
+      "name": "pgvector",
+      "url": "https://pypi.org/project/pgvector/",
+      "description": "PostgreSQL 的向量扩展与 Python 绑定，SQL 里做相似度检索。"
     },
     {
       "name": "txtai",

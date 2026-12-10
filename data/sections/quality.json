@@ -39,6 +39,11 @@
       "description": "Astral 的新一代类型检查器，速度优先、仍在快速迭代。"
     },
     {
+      "name": "Pyrefly",
+      "url": "https://pyrefly.org/",
+      "description": "Meta 开源的类型检查器与语言服务器，Rust 实现、推断与速度见长。"
+    },
+    {
       "name": "Pylint",
       "url": "https://pylint.readthedocs.io/",
       "description": "老牌 lint 工具，规则全、可定制性强。"
@@ -47,6 +52,11 @@
       "name": "Flake8",
       "url": "https://flake8.pycqa.org/",
       "description": "pycodestyle 与 pyflakes 的组合，轻量 lint 的经典选择。"
+    },
+    {
+      "name": "codespell",
+      "url": "https://github.com/codespell-project/codespell",
+      "description": "检查代码与注释里的拼写错误，pre-commit 流水线常客。"
     },
     {
       "name": "pre-commit",
@@ -62,6 +72,16 @@
       "name": "deptry",
       "url": "https://deptry.com/",
       "description": "检查项目里未使用、缺失或传递依赖，依赖卫生工具。"
+    },
+    {
+      "name": "import-linter",
+      "url": "https://import-linter.readthedocs.io/",
+      "description": "约束模块依赖方向，把架构规则写进 CI。"
+    },
+    {
+      "name": "vulture",
+      "url": "https://github.com/jendrikseipp/vulture",
+      "description": "找出未使用的代码、变量与导入，清理死代码。"
     }
   ]
 }

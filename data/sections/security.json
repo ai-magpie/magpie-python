@@ -39,6 +39,11 @@
       "description": "libsodium 的绑定，签名、加密与密钥交换。"
     },
     {
+      "name": "bcrypt",
+      "url": "https://pypi.org/project/bcrypt/",
+      "description": "bcrypt 密码哈希的常用实现，老系统与兼容场景仍在用。"
+    },
+    {
       "name": "argon2-cffi",
       "url": "https://argon2-cffi.readthedocs.io/",
       "description": "Argon2 密码哈希的主流 Python 绑定，现代密码存储常用。"
@@ -59,9 +64,34 @@
       "description": "JOSE、JWT、JWS 与 JWE 的 Python 实现。"
     },
     {
+      "name": "itsdangerous",
+      "url": "https://itsdangerous.palletsprojects.com/",
+      "description": "签名与限时令牌，安全地传递不可信数据。"
+    },
+    {
+      "name": "fido2",
+      "url": "https://pypi.org/project/fido2/",
+      "description": "FIDO2/WebAuthn 客户端与服务端实现，Passkey 登录常用。"
+    },
+    {
+      "name": "pyotp",
+      "url": "https://pyauth.github.io/pyotp/",
+      "description": "TOTP/HOTP 一次性密码，双因素认证的常用实现。"
+    },
+    {
       "name": "keyring",
       "url": "https://keyring.readthedocs.io/",
       "description": "把密钥交给系统钥匙串，避免明文存储。"
+    },
+    {
+      "name": "hvac",
+      "url": "https://hvac.readthedocs.io/",
+      "description": "HashiCorp Vault 客户端，集中管理密钥与动态凭证。"
+    },
+    {
+      "name": "nh3",
+      "url": "https://nh3.readthedocs.io/",
+      "description": "HTML 消毒库，渲染用户内容前清掉危险标签。"
     }
   ]
 }

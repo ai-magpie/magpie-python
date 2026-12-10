@@ -9,6 +9,11 @@
       "description": "Python 文档的事实标准，autodoc 从代码生成 API 参考。"
     },
     {
+      "name": "myst-parser",
+      "url": "https://myst-parser.readthedocs.io/",
+      "description": "让 Sphinx 直接解析 MyST Markdown，与 reST 可混写。"
+    },
+    {
       "name": "MkDocs",
       "url": "https://www.mkdocs.org/",
       "description": "Markdown 优先的静态文档站，配置简单、主题多。"
@@ -17,6 +22,11 @@
       "name": "Material for MkDocs",
       "url": "https://squidfunk.github.io/mkdocs-material/",
       "description": "MkDocs 最流行的主题，功能完整，已进入维护模式。"
+    },
+    {
+      "name": "Zensical",
+      "url": "https://zensical.org/",
+      "description": "Material for MkDocs 团队的新一代文档站生成器，兼容现有 mkdocs.yml。"
     },
     {
       "name": "mkdocstrings",

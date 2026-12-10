@@ -3,8 +3,8 @@
     "name": "Magpie Python",
     "slug": "magpie-python",
     "locale": "zh-CN",
-    "tagline": "一份人工精选的 Python 全链路清单。",
-    "description": "从语言运行时、包管理与工程化，到 Web、数据、AI、视觉、地理、量化、生信与交付：按研发链路整理 Python 生态，每个项目一句话说清用途。",
+    "tagline": "一份有观点的 Python 工具指南。",
+    "description": "框架、库、CLI、数据与 AI，按研发环节整理；每个分类讲清边界，每个项目一句话说清用途。",
     "repo": "ai-magpie/magpie-python",
     "branch": "main",
     "site": "https://ai-magpie.github.io/magpie-python/",
@@ -12,8 +12,8 @@
     "author": "ai-magpie",
     "contributing": "发现遗漏或失效的项目，欢迎提交 PR。请按分类收录，每个项目附一句话说明它解决什么问题；提交前运行 `npm run format` 统一格式。",
     "template": false,
-    "seoDescription": "38 个分类收录 429 个 Python 项目，覆盖运行时、包管理、工程化、Web、数据、AI、视觉、地理、量化、生信与交付：每个分类一段边界说明，每个项目一句话讲清用途，外链定期巡检。",
-    "updated": "2026-12-07"
+    "seoDescription": "一份有观点的 Python 工具指南：按研发环节整理框架、库、数据与 AI，每个分类讲边界，每个项目一句话说清用途，站点可搜索。",
+    "updated": "2026-12-10"
   },
   "brand": {
     "accent": {
@@ -66,7 +66,7 @@
     "footer.links": "相关链接",
     "footer.repo": "GitHub 仓库 {repo}",
     "footer.disclaimer": "本站仅作索引，链接指向各项目的官方页面；内容、价格与可用性以原站点为准。",
-    "page.title": "Python 生态清单：{count} 个，人工挑的 · {name}",
+    "page.title": "Python 生态清单：{count} 个，人工精选 · {name}",
     "page.printFooter": "{name} · {repoUrl}",
     "notfound.title": "页面不存在 · {name}",
     "notfound.eyebrow": "NOT FOUND",

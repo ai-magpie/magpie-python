@@ -19,6 +19,11 @@
       "description": "官方解释器源码仓库，语言行为与实现的最终依据。"
     },
     {
+      "name": "Free-threaded CPython",
+      "url": "https://docs.python.org/3/howto/free-threading-python.html",
+      "description": "3.13 起可选的自由线程构建，关闭 GIL 后多线程可真正并行。"
+    },
+    {
       "name": "PyPy",
       "url": "https://www.pypy.org/",
       "description": "带 JIT 的 Python 实现，纯 Python 长任务通常更快。"
@@ -42,6 +47,11 @@
       "name": "PyScript",
       "url": "https://pyscript.net/",
       "description": "在 HTML 里运行 Python，底层可用 Pyodide 或 MicroPython。"
+    },
+    {
+      "name": "python-build-standalone",
+      "url": "https://github.com/astral-sh/python-build-standalone",
+      "description": "Astral 维护的可重定位 CPython 发行版，uv 等工具直接取用。"
     },
     {
       "name": "Python 版本支持矩阵",

@@ -14,9 +14,19 @@
       "description": "微框架，核心小、扩展生态成熟。"
     },
     {
+      "name": "Quart",
+      "url": "https://quart.palletsprojects.com/",
+      "description": "Flask 风格的 ASGI 框架，异步视图与 WebSocket 支持。"
+    },
+    {
       "name": "FastAPI",
       "url": "https://fastapi.tiangolo.com/",
       "description": "类型注解驱动的异步 API 框架，自动生成 OpenAPI。"
+    },
+    {
+      "name": "Connexion",
+      "url": "https://connexion.readthedocs.io/",
+      "description": "OpenAPI 契约优先的框架，先写 spec 再生成路由与校验。"
     },
     {
       "name": "Django REST Framework",

@@ -24,6 +24,16 @@
       "description": "Zipline 的维护分支，事件驱动回测与因子研究。"
     },
     {
+      "name": "NautilusTrader",
+      "url": "https://nautilustrader.io/",
+      "description": "高性能交易与回测平台，事件驱动、支持实盘。"
+    },
+    {
+      "name": "vnpy",
+      "url": "https://www.vnpy.com/",
+      "description": "中文量化交易平台，行情、交易网关与策略引擎一体。"
+    },
+    {
       "name": "QuantLib",
       "url": "https://www.quantlib.org/",
       "description": "衍生品定价与风险模型，量化金融的参考库。"
@@ -37,6 +47,16 @@
       "name": "yfinance",
       "url": "https://ranaroussi.github.io/yfinance/",
       "description": "Yahoo Finance 行情下载，快速取日线与基本面。"
+    },
+    {
+      "name": "akshare",
+      "url": "https://akshare.akfamily.xyz/",
+      "description": "中文金融数据接口，A 股、期货、宏观与另类数据。"
+    },
+    {
+      "name": "OpenBB",
+      "url": "https://openbb.co/",
+      "description": "开源投资研究平台，行情、基本面与宏观数据统一入口。"
     },
     {
       "name": "pandas-ta-classic",

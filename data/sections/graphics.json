@@ -9,9 +9,24 @@
       "description": "pygame 的社区维护版，2D 游戏与多媒体原型。"
     },
     {
+      "name": "Arcade",
+      "url": "https://api.arcade.academy/",
+      "description": "面向教学的 2D 游戏框架，API 简单、上手快。"
+    },
+    {
+      "name": "pyglet",
+      "url": "https://pyglet.readthedocs.io/",
+      "description": "跨平台窗口与多媒体库，轻量游戏与可视化。"
+    },
+    {
       "name": "Panda3D",
       "url": "https://www.panda3d.org/",
       "description": "迪士尼开源的 3D 引擎，Python 脚本直接驱动。"
+    },
+    {
+      "name": "Ren'Py",
+      "url": "https://www.renpy.org/",
+      "description": "视觉小说引擎，剧本、立绘与分支叙事。"
     },
     {
       "name": "moderngl",
@@ -19,14 +34,24 @@
       "description": "现代 OpenGL 的 Python 封装，GPU 渲染与计算。"
     },
     {
-      "name": "Arcade",
-      "url": "https://api.arcade.academy/",
-      "description": "面向教学的 2D 游戏框架，API 简单、上手快。"
+      "name": "PyOpenGL",
+      "url": "https://pyopengl.sourceforge.net/",
+      "description": "OpenGL 的 Python 绑定，底层图形编程。"
+    },
+    {
+      "name": "pycairo",
+      "url": "https://pycairo.readthedocs.io/",
+      "description": "Cairo 的 Python 绑定，2D 矢量绘图与 PDF/SVG 输出。"
     },
     {
       "name": "Manim",
       "url": "https://www.manim.community/",
-      "description": "程序化数学动画，3Blue1Brown 视频的引擎。"
+      "description": "源自 3Blue1Brown 的数学动画引擎，用代码生成讲解视频。"
+    },
+    {
+      "name": "trimesh",
+      "url": "https://trimesh.org/",
+      "description": "三角网格的读写与几何处理，STL、OBJ、GLTF 等格式。"
     },
     {
       "name": "MoviePy",
@@ -39,9 +64,24 @@
       "description": "FFmpeg 的 Python 绑定，音视频编解码与帧处理。"
     },
     {
+      "name": "imageio",
+      "url": "https://imageio.readthedocs.io/",
+      "description": "图像、视频与 GIF 的统一读写接口，底层可接 FFmpeg 与 Pillow。"
+    },
+    {
       "name": "pydub",
       "url": "https://github.com/jiaaro/pydub",
       "description": "高层音频处理，切片、拼接与格式转换。"
+    },
+    {
+      "name": "soundfile",
+      "url": "https://python-soundfile.readthedocs.io/",
+      "description": "基于 libsndfile 的音频读写，WAV/FLAC/OGG 与 NumPy 数组直通。"
+    },
+    {
+      "name": "sounddevice",
+      "url": "https://python-sounddevice.readthedocs.io/",
+      "description": "PortAudio 的 NumPy 接口，实时录音与播放。"
     },
     {
       "name": "librosa",
@@ -49,19 +89,9 @@
       "description": "音频与音乐分析，特征提取与节奏检测。"
     },
     {
-      "name": "PyOpenGL",
-      "url": "https://pyopengl.sourceforge.net/",
-      "description": "OpenGL 的 Python 绑定，底层图形编程。"
-    },
-    {
-      "name": "Ren'Py",
-      "url": "https://www.renpy.org/",
-      "description": "视觉小说引擎，剧本、立绘与分支叙事。"
-    },
-    {
-      "name": "pyglet",
-      "url": "https://pyglet.readthedocs.io/",
-      "description": "跨平台窗口与多媒体库，轻量游戏与可视化。"
+      "name": "faster-whisper",
+      "url": "https://pypi.org/project/faster-whisper/",
+      "description": "Whisper 的快速重实现，语音转文字更快、显存更省。"
     }
   ]
 }

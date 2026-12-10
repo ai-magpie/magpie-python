@@ -19,6 +19,11 @@
       "description": "FASTA 索引与随机访问，大基因组文件读取快。"
     },
     {
+      "name": "PyRanges",
+      "url": "https://pyranges.readthedocs.io/",
+      "description": "基因组区间操作，类似 pandas 的区间连接与重叠计算。"
+    },
+    {
       "name": "scikit-bio",
       "url": "https://scikit.bio/",
       "description": "生物信息学的算法与数据结构，序列与多样性分析。"
@@ -32,6 +37,21 @@
       "name": "AnnData",
       "url": "https://anndata.readthedocs.io/",
       "description": "单细胞数据的标准容器，X/obs/var 结构清晰。"
+    },
+    {
+      "name": "scvi-tools",
+      "url": "https://scvi-tools.org/",
+      "description": "单细胞深度生成模型，降维、整合与差异分析。"
+    },
+    {
+      "name": "PyDESeq2",
+      "url": "https://pydeseq2.readthedocs.io/",
+      "description": "RNA-seq 差异表达分析，DESeq2 的 Python 实现。"
+    },
+    {
+      "name": "GSEApy",
+      "url": "https://gseapy.readthedocs.io/",
+      "description": "基因集富集分析，GO/KEGG 与 GSEA 都支持。"
     },
     {
       "name": "Biotite",

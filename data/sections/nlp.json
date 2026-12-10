@@ -14,14 +14,24 @@
       "description": "教学与研究常用的 NLP 工具箱，语料与算法齐全。"
     },
     {
+      "name": "Stanza",
+      "url": "https://stanfordnlp.github.io/stanza/",
+      "description": "Stanford 的多语言 NLP 库，分词、词性与句法标注。"
+    },
+    {
+      "name": "Flair",
+      "url": "https://flairnlp.github.io/",
+      "description": "NLP 框架，序列标注、NER 与预训练嵌入上手快。"
+    },
+    {
       "name": "Gensim",
       "url": "https://radimrehurek.com/gensim/",
       "description": "主题建模与词向量，Word2Vec 与 LDA 的经典实现。"
     },
     {
-      "name": "Stanza",
-      "url": "https://stanfordnlp.github.io/stanza/",
-      "description": "Stanford 的多语言 NLP 库，分词、词性与句法标注。"
+      "name": "BERTopic",
+      "url": "https://maartengr.github.io/BERTopic/",
+      "description": "基于嵌入与聚类的主题建模，保留主题词与层次结构。"
     },
     {
       "name": "sentence-transformers",
@@ -34,6 +44,16 @@
       "description": "Hugging Face 的高性能分词器，训练与推理共用。"
     },
     {
+      "name": "SentencePiece",
+      "url": "https://pypi.org/project/sentencepiece/",
+      "description": "无监督子词分词，T5、LLaMA 等模型的常用分词器。"
+    },
+    {
+      "name": "fastText",
+      "url": "https://fasttext.cc/",
+      "description": "Facebook 的文本分类与词向量库，轻量高效。"
+    },
+    {
       "name": "jieba",
       "url": "https://github.com/fxsjy/jieba",
       "description": "中文分词的事实标准，简单、快、可自定义词典。"
@@ -44,9 +64,9 @@
       "description": "中文 NLP 工具包，分词、NER 与依存句法覆盖全。"
     },
     {
-      "name": "fastText",
-      "url": "https://fasttext.cc/",
-      "description": "Facebook 的文本分类与词向量库，轻量高效。"
+      "name": "OpenCC",
+      "url": "https://pypi.org/project/OpenCC/",
+      "description": "简繁转换与异体字处理，中文文本预处理常用。"
     },
     {
       "name": "pypinyin",
