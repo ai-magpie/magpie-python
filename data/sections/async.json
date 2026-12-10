@@ -25,7 +25,7 @@
     },
     {
       "name": "Uvicorn",
-      "url": "https://www.uvicorn.org/",
+      "url": "https://uvicorn.dev/",
       "description": "轻量 ASGI 服务器，FastAPI 部署的默认选择。"
     },
     {
