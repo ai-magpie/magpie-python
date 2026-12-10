@@ -14,9 +14,19 @@
       "description": "Qt 的成熟 Python 绑定，商业项目常见。"
     },
     {
+      "name": "QtPy",
+      "url": "https://pypi.org/project/QtPy/",
+      "description": "统一 PyQt 与 PySide 的薄封装，库和工具切换 Qt 绑定更方便。"
+    },
+    {
       "name": "wxPython",
       "url": "https://wxpython.org/",
       "description": "原生控件封装的跨平台 GUI 库。"
+    },
+    {
+      "name": "PyGObject",
+      "url": "https://pygobject.gnome.org/",
+      "description": "GTK 的 Python 绑定，GNOME 桌面与原生控件。"
     },
     {
       "name": "Kivy",
@@ -29,9 +39,19 @@
       "description": "用 Python 写 Flutter 风格界面，桌面与 Web 都能跑。"
     },
     {
+      "name": "Toga",
+      "url": "https://toga.readthedocs.io/",
+      "description": "BeeWare 的原生控件抽象，一套代码多平台。"
+    },
+    {
       "name": "NiceGUI",
       "url": "https://nicegui.io/",
       "description": "基于浏览器的 Python UI，本地与远程部署都简单。"
+    },
+    {
+      "name": "pywebview",
+      "url": "https://pywebview.flowrl.com/",
+      "description": "用系统 WebView 包一个 Python 桌面应用。"
     },
     {
       "name": "Dear PyGui",
@@ -42,16 +62,6 @@
       "name": "CustomTkinter",
       "url": "https://github.com/TomSchimansky/CustomTkinter",
       "description": "给 Tkinter 换现代外观，学习成本低。"
-    },
-    {
-      "name": "Toga",
-      "url": "https://toga.readthedocs.io/",
-      "description": "BeeWare 的原生控件抽象，一套代码多平台。"
-    },
-    {
-      "name": "pywebview",
-      "url": "https://pywebview.flowrl.com/",
-      "description": "用系统 WebView 包一个 Python 桌面应用。"
     },
     {
       "name": "Tkinter",

@@ -9,6 +9,11 @@
       "description": "无 Agent 的配置管理与编排，Python 生态的运维标准。"
     },
     {
+      "name": "Molecule",
+      "url": "https://ansible.readthedocs.io/projects/molecule/",
+      "description": "Ansible 角色的开发与测试框架，多驱动验证 playbook。"
+    },
+    {
       "name": "Fabric",
       "url": "https://www.fabfile.org/",
       "description": "基于 SSH 的远程执行与部署脚本库。"
@@ -24,9 +29,29 @@
       "description": "SSHv2 协议库，Fabric 与大量运维工具的底层。"
     },
     {
+      "name": "Netmiko",
+      "url": "https://github.com/ktbyers/netmiko",
+      "description": "多厂商网络设备的 SSH 自动化，批量下发配置。"
+    },
+    {
       "name": "boto3",
       "url": "https://boto3.amazonaws.com/v1/documentation/api/latest/index.html",
       "description": "AWS 官方 SDK，几乎所有 AWS 服务都有客户端。"
+    },
+    {
+      "name": "AWS CDK",
+      "url": "https://aws.amazon.com/cdk/",
+      "description": "用 Python 定义 AWS 基础设施，合成 CloudFormation 部署。"
+    },
+    {
+      "name": "Azure SDK for Python",
+      "url": "https://learn.microsoft.com/en-us/azure/developer/python/",
+      "description": "Azure 官方 SDK，覆盖存储、身份与云资源管理。"
+    },
+    {
+      "name": "Google Cloud Storage",
+      "url": "https://pypi.org/project/google-cloud-storage/",
+      "description": "GCP 对象存储客户端，配合 boto3 覆盖多云场景。"
     },
     {
       "name": "Pulumi",
@@ -42,6 +67,11 @@
       "name": "Kubernetes client",
       "url": "https://github.com/kubernetes-client/python",
       "description": "Kubernetes 官方 Python 客户端，集群操作自动化。"
+    },
+    {
+      "name": "Kopf",
+      "url": "https://kopf.readthedocs.io/",
+      "description": "Kubernetes Operator 的 Python 框架，用 CRD 扩展集群。"
     },
     {
       "name": "psutil",

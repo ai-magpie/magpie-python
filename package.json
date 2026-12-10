@@ -2,7 +2,7 @@
   "name": "magpie-python",
   "version": "0.1.0",
   "private": true,
-  "description": "从语言运行时、包管理与工程化，到 Web、数据、AI 与交付：按研发链路整理 Python 生态，每个项目一句话说清用途。",
+  "description": "框架、库、CLI、数据与 AI，按研发环节整理；每个分类讲清边界，每个项目一句话说清用途。",
   "type": "module",
   "license": "MIT",
   "author": "ai-magpie",

@@ -32,6 +32,16 @@
       "name": "Logfire",
       "url": "https://logfire.pydantic.dev/",
       "description": "Pydantic 出品的可观测 SDK，兼容 OpenTelemetry。"
+    },
+    {
+      "name": "ddtrace",
+      "url": "https://docs.datadoghq.com/tracing/trace_collection/dd_libraries/python/",
+      "description": "Datadog 的 APM 探针，自动追踪、指标与性能分析。"
+    },
+    {
+      "name": "Pyroscope",
+      "url": "https://grafana.com/oss/pyroscope/",
+      "description": "持续性能剖析，火焰图定位 CPU 热点。"
     }
   ]
 }

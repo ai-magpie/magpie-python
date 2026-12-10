@@ -6,7 +6,7 @@
     {
       "name": "MicroPython",
       "url": "https://micropython.org/",
-      "description": "为微控制器裁剪的 Python，ESP32 与 STM32 都能跑。"
+      "description": "为微控制器裁剪的 Python，ESP32、RP2040 与 STM32 都能跑。"
     },
     {
       "name": "CircuitPython",
@@ -14,9 +14,44 @@
       "description": "Adafruit 维护的 MicroPython 分支，教学与硬件上手快。"
     },
     {
+      "name": "Adafruit Blinka",
+      "url": "https://github.com/adafruit/Adafruit_Blinka",
+      "description": "在树莓派等 Linux 单板机上运行 CircuitPython 硬件库的兼容层。"
+    },
+    {
+      "name": "mpremote",
+      "url": "https://docs.micropython.org/en/latest/reference/mpremote.html",
+      "description": "MicroPython 官方命令行工具，负责文件传输、REPL 与设备挂载。"
+    },
+    {
+      "name": "esptool",
+      "url": "https://docs.espressif.com/projects/esptool/",
+      "description": "ESP 芯片的烧录与串口工具，MicroPython 部署常用。"
+    },
+    {
       "name": "gpiozero",
       "url": "https://gpiozero.readthedocs.io/",
       "description": "树莓派 GPIO 的高层封装，传感器与电机控制简单。"
+    },
+    {
+      "name": "lgpio",
+      "url": "https://pypi.org/project/lgpio/",
+      "description": "树莓派的现代 GPIO 库，Pi 5 上 gpiozero 的底层实现。"
+    },
+    {
+      "name": "RPi.GPIO",
+      "url": "https://pypi.org/project/RPi.GPIO/",
+      "description": "树莓派 GPIO 的经典库，老项目仍在用。"
+    },
+    {
+      "name": "python-periphery",
+      "url": "https://github.com/vsergeev/python-periphery",
+      "description": "Linux 下统一的 GPIO、I2C、SPI、PWM 与串口访问，纯 Python。"
+    },
+    {
+      "name": "smbus2",
+      "url": "https://smbus2.readthedocs.io/",
+      "description": "I2C/SMBus 通信库，读传感器与扩展板常用。"
     },
     {
       "name": "pyserial",
@@ -34,14 +69,9 @@
       "description": "USB 设备访问库，基于 libusb。"
     },
     {
-      "name": "RPi.GPIO",
-      "url": "https://pypi.org/project/RPi.GPIO/",
-      "description": "树莓派 GPIO 的经典库，老项目仍在用。"
-    },
-    {
-      "name": "esptool",
-      "url": "https://docs.espressif.com/projects/esptool/",
-      "description": "ESP 芯片的烧录与串口工具，MicroPython 部署常用。"
+      "name": "pymodbus",
+      "url": "https://pymodbus.readthedocs.io/",
+      "description": "Modbus RTU/TCP 协议栈，连接 PLC 与工业传感器。"
     }
   ]
 }

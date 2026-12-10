@@ -34,6 +34,11 @@
       "description": "HTML/XML 解析库，容错强、上手快。"
     },
     {
+      "name": "pyquery",
+      "url": "https://pyquery.readthedocs.io/",
+      "description": "jQuery 风格的 HTML 解析，选择器写起来顺手。"
+    },
+    {
       "name": "lxml",
       "url": "https://lxml.de/",
       "description": "高性能 XML/HTML 解析，XPath 与 CSS 选择器都支持。"
@@ -57,6 +62,11 @@
       "name": "trafilatura",
       "url": "https://trafilatura.readthedocs.io/",
       "description": "网页正文抽取，自动去掉导航与广告。"
+    },
+    {
+      "name": "feedparser",
+      "url": "https://feedparser.readthedocs.io/",
+      "description": "RSS/Atom 订阅解析，抓取资讯源的基础工具。"
     }
   ]
 }

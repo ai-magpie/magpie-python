@@ -1,8 +1,13 @@
 {
   "id": "build",
   "title": "构建与分发",
-  "description": "打成 wheel、发上 PyPI，或压成单文件与桌面安装包。",
+  "description": "项目脚手架、wheel 构建、PyPI 发布与单文件打包。",
   "items": [
+    {
+      "name": "cookiecutter",
+      "url": "https://cookiecutter.readthedocs.io/",
+      "description": "从模板生成项目骨架，统一团队目录与配置。"
+    },
     {
       "name": "build",
       "url": "https://build.pypa.io/",
@@ -19,9 +24,19 @@
       "description": "历史最久、使用最广的构建后端，兼容性最好。"
     },
     {
+      "name": "setuptools-scm",
+      "url": "https://setuptools-scm.readthedocs.io/",
+      "description": "从 Git 标签推导版本号，构建时自动写入包元数据。"
+    },
+    {
       "name": "hatchling",
       "url": "https://hatch.pypa.io/latest/",
       "description": "Hatch 的现代构建后端，纯 Python 项目配置简洁。"
+    },
+    {
+      "name": "flit",
+      "url": "https://flit.pypa.io/",
+      "description": "极简的纯 Python 构建与发布工具，PEP 621 配置开箱即用。"
     },
     {
       "name": "maturin",
@@ -32,6 +47,16 @@
       "name": "scikit-build-core",
       "url": "https://scikit-build-core.readthedocs.io/",
       "description": "CMake 项目的构建后端，C/C++ 扩展打包更顺。"
+    },
+    {
+      "name": "meson-python",
+      "url": "https://meson-python.readthedocs.io/",
+      "description": "Meson 的 Python 构建后端，编译型科学计算项目常用。"
+    },
+    {
+      "name": "Cython",
+      "url": "https://cython.org/",
+      "description": "把带静态类型的 Python 代码编译成 C 扩展，性能与 C 互操作兼得。"
     },
     {
       "name": "cibuildwheel",

@@ -54,6 +54,16 @@
       "description": "带标签的多维数组，气候与地球科学常用。"
     },
     {
+      "name": "Zarr",
+      "url": "https://zarr.dev/",
+      "description": "分块压缩数组存储，云上与并行读写的现代格式。"
+    },
+    {
+      "name": "h5py",
+      "url": "https://docs.h5py.org/",
+      "description": "HDF5 文件读写，大规模科学数据的经典容器。"
+    },
+    {
       "name": "Pint",
       "url": "https://pint.readthedocs.io/",
       "description": "物理单位与量纲计算，避免单位换算错误。"

@@ -29,6 +29,16 @@
       "description": "原生异步 ORM，适合 asyncio 服务。"
     },
     {
+      "name": "Beanie",
+      "url": "https://beanie-odm.dev/",
+      "description": "MongoDB 的异步 ODM，基于 Pydantic 的文档模型。"
+    },
+    {
+      "name": "databases",
+      "url": "https://www.encode.io/databases/",
+      "description": "异步数据库工具包，SQLAlchemy Core 语法配 async 驱动。"
+    },
+    {
       "name": "Alembic",
       "url": "https://alembic.sqlalchemy.org/",
       "description": "SQLAlchemy 的数据库迁移工具，版本化 schema 变更。"
@@ -42,6 +52,21 @@
       "name": "asyncpg",
       "url": "https://magicstack.github.io/asyncpg/",
       "description": "高性能异步 PostgreSQL 驱动，绕过 libpq。"
+    },
+    {
+      "name": "PyMySQL",
+      "url": "https://pymysql.readthedocs.io/",
+      "description": "纯 Python 的 MySQL 驱动，轻量、易部署。"
+    },
+    {
+      "name": "oracledb",
+      "url": "https://python-oracledb.readthedocs.io/",
+      "description": "Oracle 官方 Python 驱动，支持同步与异步。"
+    },
+    {
+      "name": "pyodbc",
+      "url": "https://pypi.org/project/pyodbc/",
+      "description": "ODBC 数据库驱动，SQL Server 等企业库常用。"
     },
     {
       "name": "PyMongo",

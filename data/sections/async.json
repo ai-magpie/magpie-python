@@ -25,7 +25,7 @@
     },
     {
       "name": "Uvicorn",
-      "url": "https://www.uvicorn.org/",
+      "url": "https://uvicorn.dev/",
       "description": "轻量 ASGI 服务器，FastAPI 部署的默认选择。"
     },
     {
@@ -44,6 +44,11 @@
       "description": "老牌 WSGI 服务器，pre-fork 模型稳定。"
     },
     {
+      "name": "waitress",
+      "url": "https://docs.pylonsproject.org/projects/waitress/",
+      "description": "纯 Python 的 WSGI 服务器，跨平台部署省心。"
+    },
+    {
       "name": "websockets",
       "url": "https://websockets.readthedocs.io/",
       "description": "WebSocket 服务端与客户端，API 简洁、协议正确。"
@@ -57,6 +62,11 @@
       "name": "gevent",
       "url": "https://www.gevent.org/",
       "description": "基于 greenlet 的协程网络库，老牌高并发方案。"
+    },
+    {
+      "name": "aiofiles",
+      "url": "https://github.com/Tinche/aiofiles",
+      "description": "异步文件读写，避免阻塞事件循环。"
     }
   ]
 }

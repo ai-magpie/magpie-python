@@ -29,14 +29,29 @@
       "description": "基于 PyTorch 的可微视觉算子，训练管线内直接用。"
     },
     {
+      "name": "MediaPipe",
+      "url": "https://mediapipe.dev/",
+      "description": "Google 的实时视觉管线，人脸、姿态与手部关键点开箱即用。"
+    },
+    {
       "name": "Ultralytics",
       "url": "https://docs.ultralytics.com/",
       "description": "YOLOv5/v8/YOLO11 等 Ultralytics 系模型的官方库。"
     },
     {
+      "name": "SAM 2",
+      "url": "https://github.com/facebookresearch/sam2",
+      "description": "Meta 的可提示分割模型，图像与视频都能分割。"
+    },
+    {
       "name": "Detectron2",
       "url": "https://detectron2.readthedocs.io/",
       "description": "Facebook 的检测与分割框架，模型库与训练流程完整。"
+    },
+    {
+      "name": "Open3D",
+      "url": "https://pypi.org/project/open3d/",
+      "description": "3D 数据处理库，点云、网格与 RGB-D 管线。"
     },
     {
       "name": "EasyOCR",

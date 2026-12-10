@@ -34,6 +34,11 @@
       "description": "增强的交互式解释器，补全、历史与魔法命令。"
     },
     {
+      "name": "ptpython",
+      "url": "https://github.com/prompt-toolkit/ptpython",
+      "description": "基于 prompt_toolkit 的 REPL，补全、语法高亮与 vi 键位齐全。"
+    },
+    {
       "name": "Spyder",
       "url": "https://www.spyder-ide.org/",
       "description": "面向科学计算的 IDE，变量浏览器与绘图面板顺手。"
@@ -47,6 +52,11 @@
       "name": "Zed",
       "url": "https://zed.dev/",
       "description": "Rust 写的高性能编辑器，通过 LSP 支持 Python 补全与诊断。"
+    },
+    {
+      "name": "Neovim",
+      "url": "https://neovim.io/",
+      "description": "终端里的现代 Vim，LSP、treesitter 与插件生态支撑完整 Python 工作流。"
     }
   ]
 }

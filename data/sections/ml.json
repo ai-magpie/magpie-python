@@ -39,9 +39,19 @@
       "description": "可解释的时间序列预测，趋势与季节性自动拆解。"
     },
     {
+      "name": "sktime",
+      "url": "https://www.sktime.net/",
+      "description": "统一的时间序列工具包，预测、分类与标注。"
+    },
+    {
       "name": "Optuna",
       "url": "https://optuna.org/",
       "description": "超参数优化框架，剪枝与分布式搜索好用。"
+    },
+    {
+      "name": "PyCaret",
+      "url": "https://pycaret.gitbook.io/docs/",
+      "description": "低代码 AutoML，预处理、调参与模型对比一条龙。"
     },
     {
       "name": "SHAP",
@@ -49,9 +59,19 @@
       "description": "模型解释工具，特征贡献可视化。"
     },
     {
+      "name": "LIME",
+      "url": "https://lime-ml.readthedocs.io/",
+      "description": "局部可解释性，解释单条预测的特征贡献。"
+    },
+    {
       "name": "imbalanced-learn",
       "url": "https://imbalanced-learn.org/",
       "description": "类别不平衡的采样与集成方法，兼容 sklearn。"
+    },
+    {
+      "name": "Feature-engine",
+      "url": "https://feature-engine.trainindata.com/",
+      "description": "特征工程工具箱，缺失值、编码与变换按 sklearn 风格组合。"
     }
   ]
 }

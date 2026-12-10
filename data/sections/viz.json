@@ -34,6 +34,16 @@
       "description": "面向浏览器的交互可视化，大数据量流式更新。"
     },
     {
+      "name": "Datashader",
+      "url": "https://datashader.org/",
+      "description": "大数据量栅格化渲染，百万点图也能交互。"
+    },
+    {
+      "name": "hvPlot",
+      "url": "https://hvplot.holoviz.org/",
+      "description": "pandas/xarray 的一行式交互绘图，HoloViz 生态入口。"
+    },
+    {
       "name": "HoloViz Panel",
       "url": "https://panel.holoviz.org/",
       "description": "把 notebook 分析变成可交互的数据应用。"
@@ -62,6 +72,21 @@
       "name": "PyGWalker",
       "url": "https://github.com/Kanaries/pygwalker",
       "description": "把 DataFrame 变成 Tableau 式拖拽分析界面。"
+    },
+    {
+      "name": "PyVista",
+      "url": "https://pyvista.org/",
+      "description": "VTK 的 Python 封装，3D 可视化与网格分析。"
+    },
+    {
+      "name": "ydata-profiling",
+      "url": "https://docs.profiling.ydata.ai/",
+      "description": "一行代码生成数据画像报告，EDA 快速摸底。"
+    },
+    {
+      "name": "Graphviz",
+      "url": "https://graphviz.readthedocs.io/",
+      "description": "Graphviz 的 Python 接口，代码生成关系图与流程图。"
     }
   ]
 }

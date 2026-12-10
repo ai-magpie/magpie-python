@@ -24,14 +24,29 @@
       "description": "高性能序列化与校验，JSON 与 MessagePack 都支持。"
     },
     {
+      "name": "dacite",
+      "url": "https://pypi.org/project/dacite/",
+      "description": "从 dict 构造 dataclass，嵌套与类型转换简单。"
+    },
+    {
       "name": "orjson",
       "url": "https://github.com/ijl/orjson",
       "description": "极快的 JSON 库，正确处理 datetime 与 numpy。"
     },
     {
+      "name": "PyYAML",
+      "url": "https://pyyaml.org/",
+      "description": "YAML 读写，配置文件与多行文本的常用选择。"
+    },
+    {
       "name": "jsonschema",
       "url": "https://python-jsonschema.readthedocs.io/",
       "description": "JSON Schema 校验，配置文件与 API 契约常用。"
+    },
+    {
+      "name": "fastjsonschema",
+      "url": "https://pypi.org/project/fastjsonschema/",
+      "description": "高性能 JSON Schema 校验，编译成 Python 函数。"
     },
     {
       "name": "Cerberus",
@@ -42,6 +57,16 @@
       "name": "pydantic-settings",
       "url": "https://docs.pydantic.dev/latest/concepts/pydantic_settings/",
       "description": "用 Pydantic 管理配置，环境变量与密钥文件都能读。"
+    },
+    {
+      "name": "python-dotenv",
+      "url": "https://pypi.org/project/python-dotenv/",
+      "description": "从 .env 加载环境变量，本地配置与密钥管理常用。"
+    },
+    {
+      "name": "email-validator",
+      "url": "https://pypi.org/project/email-validator/",
+      "description": "邮箱地址校验，语法、DNS 与国际化域名。"
     },
     {
       "name": "typeguard",

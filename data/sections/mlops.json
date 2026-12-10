@@ -34,9 +34,19 @@
       "description": "层次化配置管理，实验参数组合与覆盖。"
     },
     {
+      "name": "Metaflow",
+      "url": "https://metaflow.org/",
+      "description": "ML 工作流编排，把数据、训练与部署串成可复现的流。"
+    },
+    {
       "name": "BentoML",
       "url": "https://www.bentoml.com/",
       "description": "把模型打包成可部署的服务，支持多框架。"
+    },
+    {
+      "name": "MLServer",
+      "url": "https://mlserver.readthedocs.io/",
+      "description": "多模型推理服务器，支持 V2 协议与自适应批处理。"
     },
     {
       "name": "vLLM",
@@ -62,6 +72,11 @@
       "name": "llama-cpp-python",
       "url": "https://github.com/abetlen/llama-cpp-python",
       "description": "llama.cpp 的 Python 绑定，本地跑 GGUF 模型。"
+    },
+    {
+      "name": "Ollama",
+      "url": "https://ollama.com/",
+      "description": "本地运行开源大模型的运行时，一条命令拉取与推理。"
     }
   ]
 }

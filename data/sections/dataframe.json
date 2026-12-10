@@ -34,6 +34,11 @@
       "description": "Spark 的 Python API，大规模批处理与 SQL 分析。"
     },
     {
+      "name": "Daft",
+      "url": "https://www.getdaft.io/",
+      "description": "Rust 写的分布式 DataFrame，支持多模态数据与惰性执行。"
+    },
+    {
       "name": "Modin",
       "url": "https://modin.readthedocs.io/",
       "description": "用并行后端加速 pandas，接口基本不变。"
@@ -42,6 +47,16 @@
       "name": "Ibis",
       "url": "https://ibis-project.org/",
       "description": "统一的多后端 DataFrame API，一份代码跑多种 SQL 引擎。"
+    },
+    {
+      "name": "sqlglot",
+      "url": "https://sqlglot.com/",
+      "description": "SQL 解析与方言转换，跨数据库改写查询。"
+    },
+    {
+      "name": "Narwhals",
+      "url": "https://narwhals-dev.github.io/narwhals/",
+      "description": "在 pandas、Polars 与 PyArrow 之间提供统一 API 的轻量兼容层。"
     },
     {
       "name": "cuDF",

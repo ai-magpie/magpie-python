@@ -9,6 +9,11 @@
       "description": "基于类型注解的 CLI 框架，FastAPI 作者出品。"
     },
     {
+      "name": "cyclopts",
+      "url": "https://cyclopts.readthedocs.io/",
+      "description": "基于类型注解的新式 CLI 框架，参数校验与子命令写法简洁。"
+    },
+    {
       "name": "Click",
       "url": "https://click.palletsprojects.com/",
       "description": "组合式命令行框架，子命令与参数校验成熟。"
@@ -42,6 +47,11 @@
       "name": "prompt_toolkit",
       "url": "https://python-prompt-toolkit.readthedocs.io/",
       "description": "构建交互式命令行，补全、历史与快捷键齐全。"
+    },
+    {
+      "name": "plumbum",
+      "url": "https://plumbum.readthedocs.io/",
+      "description": "shell 组合子与 CLI 工具集，命令调用与管道更 Pythonic。"
     },
     {
       "name": "tqdm",

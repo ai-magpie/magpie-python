@@ -39,9 +39,29 @@
       "description": "下载与分析 OpenStreetMap 路网，城市网络研究常用。"
     },
     {
+      "name": "PySAL",
+      "url": "https://pysal.org/",
+      "description": "空间统计分析库族，空间权重、自相关与空间回归。"
+    },
+    {
+      "name": "H3",
+      "url": "https://h3geo.org/",
+      "description": "Uber 的六边形网格索引，全球空间聚合与可视化。"
+    },
+    {
       "name": "Folium",
       "url": "https://python-visualization.github.io/folium/",
       "description": "用 Leaflet 做交互地图，notebook 里直接出图。"
+    },
+    {
+      "name": "leafmap",
+      "url": "https://leafmap.org/",
+      "description": "交互地图与地理空间分析，notebook 里快速出图。"
+    },
+    {
+      "name": "geemap",
+      "url": "https://geemap.org/",
+      "description": "Google Earth Engine 的 Python 接口，遥感数据探索。"
     },
     {
       "name": "Cartopy",

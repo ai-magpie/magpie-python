@@ -14,6 +14,11 @@
       "description": "官方包安装器，虚拟环境里最基础的那条命令。"
     },
     {
+      "name": "Python Packaging User Guide",
+      "url": "https://packaging.python.org/",
+      "description": "PyPA 的打包用户指南，安装、依赖管理与 pyproject 规范的权威说明。"
+    },
+    {
       "name": "pip-tools",
       "url": "https://pip-tools.readthedocs.io/",
       "description": "从 requirements 编译锁文件，保持依赖可复现。"
@@ -44,6 +49,11 @@
       "description": "跨语言二进制包管理器，科学计算与非 Python 依赖常用。"
     },
     {
+      "name": "conda-forge",
+      "url": "https://conda-forge.org/",
+      "description": "社区维护的 conda 包频道，科学计算与二进制依赖的主要来源。"
+    },
+    {
       "name": "pixi",
       "url": "https://pixi.sh/",
       "description": "基于 conda 生态的现代环境与任务管理器，锁文件可复现。"
@@ -57,6 +67,11 @@
       "name": "pipx",
       "url": "https://pipx.pypa.io/",
       "description": "把 CLI 工具装进独立环境，避免污染项目依赖。"
+    },
+    {
+      "name": "venv",
+      "url": "https://docs.python.org/3/library/venv.html",
+      "description": "标准库自带的虚拟环境，隔离依赖无需额外工具。"
     },
     {
       "name": "virtualenv",

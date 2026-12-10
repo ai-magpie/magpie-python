@@ -1,8 +1,13 @@
 {
   "id": "files",
   "title": "文件与文档处理",
-  "description": "Excel、Word、PPT、PDF 的读写、抽取与格式转换。",
+  "description": "本地与云端文件的读写、文档解析与格式转换。",
   "items": [
+    {
+      "name": "fsspec",
+      "url": "https://filesystem-spec.readthedocs.io/",
+      "description": "统一本地、S3、HDFS 等文件系统接口，数据读写不必关心存储。"
+    },
     {
       "name": "openpyxl",
       "url": "https://openpyxl.readthedocs.io/",
@@ -34,6 +39,11 @@
       "description": "PDF 文本与表格抽取，带坐标信息。"
     },
     {
+      "name": "camelot-py",
+      "url": "https://camelot-py.readthedocs.io/",
+      "description": "PDF 表格抽取，lattice 与 stream 两种模式。"
+    },
+    {
       "name": "PyMuPDF",
       "url": "https://pymupdf.readthedocs.io/",
       "description": "高性能 PDF 渲染、解析与编辑。"
@@ -42,6 +52,16 @@
       "name": "ReportLab",
       "url": "https://docs.reportlab.com/",
       "description": "程序化生成 PDF，报表、发票与排版都可控。"
+    },
+    {
+      "name": "WeasyPrint",
+      "url": "https://weasyprint.org/",
+      "description": "HTML/CSS 转 PDF，报表与网页排版直接输出。"
+    },
+    {
+      "name": "pypandoc",
+      "url": "https://pypi.org/project/pypandoc/",
+      "description": "Pandoc 的 Python 封装，Markdown、DOCX、PDF 等格式互转。"
     },
     {
       "name": "Unstructured",

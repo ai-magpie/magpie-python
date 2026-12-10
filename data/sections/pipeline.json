@@ -24,16 +24,6 @@
       "description": "面向数据科学项目的管道框架，约定目录与可复现实验。"
     },
     {
-      "name": "dbt",
-      "url": "https://docs.getdbt.com/",
-      "description": "SQL 转换工作流，模型、测试与文档一体化。"
-    },
-    {
-      "name": "dlt",
-      "url": "https://dlthub.com/",
-      "description": "Python 数据加载库，把 API 与数据库同步进仓库。"
-    },
-    {
       "name": "Flyte",
       "url": "https://flyte.org/",
       "description": "Kubernetes 原生的数据与 ML 工作流编排。"
@@ -42,6 +32,31 @@
       "name": "Luigi",
       "url": "https://luigi.readthedocs.io/",
       "description": "老牌批处理管道库，任务依赖与可视化简单直接。"
+    },
+    {
+      "name": "Mage",
+      "url": "https://www.mage.ai/",
+      "description": "数据管道编排，notebook 式开发与调度部署。"
+    },
+    {
+      "name": "dbt",
+      "url": "https://docs.getdbt.com/",
+      "description": "SQL 转换工作流，模型、测试与文档一体化。"
+    },
+    {
+      "name": "SQLMesh",
+      "url": "https://sqlmesh.readthedocs.io/",
+      "description": "SQL 转换与版本化，虚拟环境式管理数据模型。"
+    },
+    {
+      "name": "dlt",
+      "url": "https://dlthub.com/",
+      "description": "Python 数据加载库，把 API 与数据库同步进仓库。"
+    },
+    {
+      "name": "OpenLineage",
+      "url": "https://openlineage.io/",
+      "description": "数据血缘开放标准，Airflow/Spark 等集成。"
     },
     {
       "name": "Great Expectations",

@@ -14,6 +14,16 @@
       "description": "给 pdb 加上 IPython 的补全与语法高亮。"
     },
     {
+      "name": "pudb",
+      "url": "https://github.com/inducer/pudb",
+      "description": "全屏终端调试器，代码、变量与堆栈同屏查看。"
+    },
+    {
+      "name": "debugpy",
+      "url": "https://github.com/microsoft/debugpy",
+      "description": "实现调试适配协议 DAP，VS Code 与多编辑器远程调试的底层。"
+    },
+    {
       "name": "py-spy",
       "url": "https://github.com/benfred/py-spy",
       "description": "无需改代码的采样分析器，可直接看运行中进程。"

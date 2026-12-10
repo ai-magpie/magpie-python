@@ -1,7 +1,7 @@
 {
   "id": "corelib",
   "title": "语言核心与通用库",
-  "description": "标准库之外最常用的通用件：数据类、函数式、日期、缓存与重试。",
+  "description": "标准库内外最常用的通用件：数据类、类型注解、函数式、日期、缓存与重试。",
   "items": [
     {
       "name": "dataclasses",
@@ -12,6 +12,11 @@
       "name": "attrs",
       "url": "https://www.attrs.org/",
       "description": "更完整的类样板库，校验、转换与槽位一并支持。"
+    },
+    {
+      "name": "typing-extensions",
+      "url": "https://typing-extensions.readthedocs.io/",
+      "description": "为旧版本 Python 回移新版类型注解特性，实验语法也在这里先行。"
     },
     {
       "name": "more-itertools",
@@ -34,6 +39,16 @@
       "description": "类型安全的容器与 Result/Maybe，把错误收进返回类型。"
     },
     {
+      "name": "boltons",
+      "url": "https://boltons.readthedocs.io/",
+      "description": "标准库之外的通用工具集，字典、迭代器与字符串都有补强。"
+    },
+    {
+      "name": "glom",
+      "url": "https://glom.readthedocs.io/",
+      "description": "声明式地取值与重组嵌套数据，深层字典访问不必层层判断。"
+    },
+    {
       "name": "python-dateutil",
       "url": "https://dateutil.readthedocs.io/",
       "description": "datetime 的实用扩展，解析、时区与相对时间计算。"
@@ -54,6 +69,11 @@
       "description": "带 TTL 与 LRU 的缓存容器，进程内缓存的首选小工具。"
     },
     {
+      "name": "diskcache",
+      "url": "https://grantjenks.com/docs/diskcache/",
+      "description": "基于 SQLite 的磁盘缓存，可设容量上限，进程重启后仍然有效。"
+    },
+    {
       "name": "tenacity",
       "url": "https://tenacity.readthedocs.io/",
       "description": "重试装饰器，指数退避与异常过滤开箱即用。"
@@ -62,6 +82,26 @@
       "name": "sortedcontainers",
       "url": "https://grantjenks.com/docs/sortedcontainers/",
       "description": "有序容器实现，SortedList/SortedDict 补上标准库缺口。"
+    },
+    {
+      "name": "regex",
+      "url": "https://github.com/mrabarnett/mrab-regex",
+      "description": "标准库 re 的增强替代品，支持可变长后行断言与 Unicode 属性。"
+    },
+    {
+      "name": "humanize",
+      "url": "https://python-humanize.readthedocs.io/",
+      "description": "把数字、时间差与文件大小转成人类可读的表述。"
+    },
+    {
+      "name": "RapidFuzz",
+      "url": "https://rapidfuzz.github.io/RapidFuzz/",
+      "description": "高性能模糊字符串匹配，替代 fuzzywuzzy。"
+    },
+    {
+      "name": "Babel",
+      "url": "https://babel.pocoo.org/",
+      "description": "国际化与本地化工具，日期、数字与翻译管理。"
     }
   ]
 }

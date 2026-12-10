@@ -19,6 +19,11 @@
       "description": "面向 RAG 的数据框架，索引、检索与查询引擎。"
     },
     {
+      "name": "Haystack",
+      "url": "https://haystack.deepset.ai/",
+      "description": "生产级 RAG 与搜索框架，组件化流水线。"
+    },
+    {
       "name": "DSPy",
       "url": "https://dspy.ai/",
       "description": "用程序化方式优化 LLM 提示与流水线。"
@@ -34,19 +39,19 @@
       "description": "OpenAI 官方的多 Agent 编排 SDK，轻量、可追踪。"
     },
     {
-      "name": "LiteLLM",
-      "url": "https://docs.litellm.ai/",
-      "description": "多供应商 LLM 统一调用与代理层，成本与限流可统一管理。"
-    },
-    {
-      "name": "Agno",
-      "url": "https://www.agno.com/",
-      "description": "轻量多 Agent 框架，强调记忆、知识与工具集成。"
+      "name": "AutoGen",
+      "url": "https://microsoft.github.io/autogen/",
+      "description": "微软的多 Agent 对话与协作框架，支持工具调用与人在回路。"
     },
     {
       "name": "CrewAI",
       "url": "https://www.crewai.com/",
       "description": "角色化多 Agent 协作框架，任务分工与流程直观。"
+    },
+    {
+      "name": "Agno",
+      "url": "https://www.agno.com/",
+      "description": "轻量多 Agent 框架，强调记忆、知识与工具集成。"
     },
     {
       "name": "Semantic Kernel",
@@ -59,9 +64,9 @@
       "description": "Hugging Face 的轻量 Agent 框架，代码即动作。"
     },
     {
-      "name": "Haystack",
-      "url": "https://haystack.deepset.ai/",
-      "description": "生产级 RAG 与搜索框架，组件化流水线。"
+      "name": "LiteLLM",
+      "url": "https://docs.litellm.ai/",
+      "description": "多供应商 LLM 统一调用与代理层，成本与限流可统一管理。"
     },
     {
       "name": "Instructor",
@@ -72,6 +77,21 @@
       "name": "Outlines",
       "url": "https://dottxt-ai.github.io/outlines/",
       "description": "约束 LLM 输出格式，保证 JSON、正则与语法合法。"
+    },
+    {
+      "name": "Guardrails AI",
+      "url": "https://pypi.org/project/guardrails-ai/",
+      "description": "给 LLM 输出加校验与约束，拦截不合规内容。"
+    },
+    {
+      "name": "Ragas",
+      "url": "https://docs.ragas.io/",
+      "description": "RAG 评估框架，检索质量与生成忠实度可量化。"
+    },
+    {
+      "name": "Mem0",
+      "url": "https://mem0.ai/",
+      "description": "给 Agent 加长期记忆，抽取、存储与检索用户偏好。"
     },
     {
       "name": "MCP Python SDK",
