@@ -280,7 +280,7 @@ API 参考、教程与文档站，让库和项目能被别人用起来。
 - [AnyIO](https://anyio.readthedocs.io/) — 跨 asyncio 与 Trio 的异步抽象，库作者常用。
 - [Trio](https://trio.readthedocs.io/) — 结构化并发的异步库，取消与超时语义清晰。
 - [uvloop](https://github.com/MagicStack/uvloop) — 基于 libuv 的事件循环，替换 asyncio 默认实现提速。
-- [Uvicorn](https://www.uvicorn.org/) — 轻量 ASGI 服务器，FastAPI 部署的默认选择。
+- [Uvicorn](https://uvicorn.dev/) — 轻量 ASGI 服务器，FastAPI 部署的默认选择。
 - [Granian](https://github.com/emmett-framework/granian) — Rust 写的 HTTP 服务器，支持 ASGI、WSGI 与 RSGI。
 - [Hypercorn](https://hypercorn.readthedocs.io/) — 支持 HTTP/2 与 WebSocket 的 ASGI/WSGI 服务器。
 - [Gunicorn](https://gunicorn.org/) — 老牌 WSGI 服务器，pre-fork 模型稳定。
